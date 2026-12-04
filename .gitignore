@@ -1,0 +1,19 @@
+# Source PDFs stay local; they are tracked by sources/manifest.yaml (sha256)
+sources/**/*.pdf
+Directives/**/*.pdf
+
+# Build output
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

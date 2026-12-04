@@ -1,0 +1,17 @@
+# One entry per source PDF. Filled in by tools/convert_pdfs.py, then checked by a person.
+# status: in_force | amended | repealed   (drafts are not allowed)
+documents: []
+# Example:
+#  - id: directive-1009-2024
+#    number: "1009/2024"
+#    title: "Directive on Licensing, Operation and Supervision of Securities Exchanges, ..."
+#    type: directive            # directive | proclamation
+#    issued: 2024-07-16
+#    legal_basis: "Capital Market Proclamation No. 1248/2021"
+#    status: in_force
+#    amends: []
+#    repealed_by: null
+#    applies_to: [securities-exchange, derivatives-exchange, otc-market]
+#    file: some-file-name.pdf
+#    sha256: ""
+#    verified_by: ""            # ECMA reviewer who proofread the Markdown against the PDF

@@ -1,0 +1,11 @@
+# Evaluation questions, written and checked with ECMA staff.
+# kind: obligation | threshold | deadline | definition | not_covered (trap: the right answer is "not covered")
+questions: []
+# Example:
+#  - id: q001
+#    kind: threshold
+#    provider: securities-dealer
+#    question: "What is the minimum paid-up capital for a securities dealer?"
+#    expected_citations: ["Directive No. XXXX/2024, Art. N"]
+#    expected_answer: "..."
+#    reviewed_by: ""
