@@ -10,7 +10,9 @@ documents:
   issued: 2024-07
   legal_basis: NOW, THEREFORE, this Directive is issued in accordance with Article 31(5), Article 32(2), and Article 108 (2) of the Capital Market Proclamation No. 1248/2021
   status: in_force
-  applies_to: []
+  applies_to:
+  - exchanges
+  - over-the-counter-markets
   source_file: Directive-on-Licensing-Operation-and-Supervision-of-Securities-Excahnges-Derivatives-Exchanges-and-the-Over-The-Counter-Market-No.-1009-2024.pdf
   sha256: 3899fb609ded47cba2eb1df338e395cf127ead47c9e8339e512f54d4d6415ada
   pages: 53
@@ -29,7 +31,10 @@ documents:
   issued: 2024-11
   legal_basis: Now, therefore, the Authority hereby issues this Directive on the Public Offering and Trading of Securities in accordance with Articles 75, 76, 77, and 108(2) of the Proclamation.
   status: in_force
-  applies_to: []
+  applies_to:
+  - issuers
+  - transaction-advisors
+  - underwriters
   source_file: Directive on Public Offering and Trading of Securities 1030 -2024.pdf
   sha256: 7b1a11639b0a5596c15f3d17cae53fefde62acc0332a49cd64b17f083b9388f1
   pages: 107
@@ -48,7 +53,10 @@ documents:
   issued: 2024-11
   legal_basis: Now, Therefore, the Authority hereby issues the following Recognition of Self-Regulatory Organizations Directive in accordance with Part Three and Article 108(2) of the Proclamation
   status: in_force
-  applies_to: []
+  applies_to:
+  - self-regulatory-organizations
+  - exchanges
+  - securities-depositories
   source_file: DIRECTIVE ON RECOGNITION AND SUPERVISION OF SELF REGULATORY ORGANIZATIONS.pdf
   sha256: 237d5d7e10c8ab6aaf7ada8cee998476588fbbff9bc51bfe697c86e6e1d12253
   pages: 19
@@ -67,7 +75,10 @@ documents:
   issued: 2025-03
   legal_basis: NOW THEREFORE, the Authority hereby issues the following Directive on the Dematerialization of Securities in accordance with Articles 6/3, 43/3 and 108/2 of the Capital Market Proclamation No.1248/2021
   status: in_force
-  applies_to: []
+  applies_to:
+  - issuers
+  - securities-depositories
+  - securities-depository-members
   source_file: DIRECTIVE ON DEMATERIALIZATION OF PUBLICLY OFFERED SECURITIES.pdf
   sha256: c00be3728eb2ebc9ff1e1601162c5b0a631093d1fce4fb7266dbd29a81be7d9b
   pages: 21
@@ -87,11 +98,10 @@ documents:
   legal_basis: NOW, THEREFORE, this Directive is issued in accordance with Article 86(4), 87(1) and (2), 90(3) and 108(2) of the Capital Markets Proclamation No. 1248/2021
   status: in_force
   applies_to:
-  - collective-investment-scheme
-  - cis-operator
-  - cis-custodian
-  - investment-adviser
-  - etf-authorized-participant
+  - collective-investment-schemes
+  - cis-operators
+  - custodians
+  - etf-authorized-participants
   source_file: DIRECTIVE ON OPERATION OF COLLECTIVE INVESTMENT.pdf
   sha256: 043a795d1fa66da6e6ffc2633d6ed5066e09e5e1596a5fd0b7067dcb3cd45bb1
   pages: 137
@@ -110,7 +120,9 @@ documents:
   issued: 2024-01
   legal_basis: Now, therefore, the Authority hereby issues the following Capital Market Service Providers Licensing and Supervision Directive in accordance with Articles 55(1), 55(9), 55(10), 58(1) (c) and 108 (2) of the Capital Market Proclamation No.1248/2021
   status: in_force
-  applies_to: []
+  applies_to:
+  - capital-market-service-providers
+  - appointed-representatives
   source_file: CMSP-Licensing-and-Supervision-Directive-No-980-2024.pdf
   sha256: 613ae978ee8cafd8ff66c463d4f4dc0001856c33a6d7de6c454bebbfba61459e
   pages: 150
@@ -129,7 +141,13 @@ documents:
   issued: 2024-03
   legal_basis: NOW, THEREFORE, the Authority hereby issues this Fee Directive in accordance with its rights under Article108(2 of the Capital Market Proclamation No.1248/2021.
   status: in_force
-  applies_to: []
+  applies_to:
+  - capital-market-service-providers
+  - exchanges
+  - over-the-counter-markets
+  - securities-depositories
+  - issuers
+  - collective-investment-schemes
   source_file: ECMA-Fee-Directive-No.996_2024-English.pdf
   sha256: 9eeff20e7dfa7fa1ea56e41a8cd7b580680bdf6c498b0307db700ab01a1583e1
   pages: 10

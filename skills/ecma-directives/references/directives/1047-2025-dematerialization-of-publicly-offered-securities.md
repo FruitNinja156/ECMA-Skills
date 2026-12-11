@@ -94,7 +94,7 @@ In this Directive unless the context otherwise requires:
 
 (1) This Directive shall apply to publicly offered and traded securities including but not limited to Publicly offered Securities issued by a State-Owned Enterprise or Regional States which are not fully guaranteed by the government.
 
-(2) Notwithstanding sub article | of this Article. this Directive shall apply to other securities, the issuers of which authorize the Securities Depository and Clearing services provider to act as their transfer agents.
+(2) Notwithstanding sub article 1 of this Article, this Directive shall apply to other securities, the issuers of which authorize the Securities Depository and Clearing services provider to act as their transfer agents.
 
 <a id="pa-2"></a>
 ## Part II — Dematerialization and Registration of Securities
@@ -104,7 +104,7 @@ In this Directive unless the context otherwise requires:
 
 (1) Publicly offered securities and other securities referred under article 3/2 of this directive, shall be dematerialized and registered with the Central Security Depository.
 
-(2) As per sub article | of this article publicly offered securities shall not be registered with the Central Securities Depository and traded until such securities are registered with the Authority.
+(2) As per sub article 1 of this article publicly offered securities shall not be registered with the Central Securities Depository and traded until such securities are registered with the Authority.
 
 <a id="art-5"></a>
 #### Article 5 — Legal Nature of Dematerialized Securities
@@ -115,7 +115,7 @@ In this Directive unless the context otherwise requires:
 
 (3) Transfer of ownership of dematerialized securities shall be done through electronic book entries in the Central Security Depository system.
 
-(4) The electronic register maintained by the Central Security Depository shall serve as the authoritative source of ownership information. documenting the identification details of shareholders, quantities issued and securities held by Security Holders and other information as required by the rules of the Securities Depository.
+(4) The electronic register maintained by the Central Security Depository shall serve as the authoritative source of ownership information, documenting the identification details of shareholders, quantities issued and securities held by Security Holders and other information as required by the rules of the Securities Depository.
 
 (5) Dematerialized Securities of the same issue shall be fungible whereby the securities of the same class, same issuance, and right issued by the same issuer are interchangeable in the market without affecting their value.
 
@@ -135,7 +135,9 @@ In this Directive unless the context otherwise requires:
 
 - d) the status of the dematerialization process up on request.
 
-(2) The notifications required under Sub-Articles (1) above shall be published in a newspaper of wide circulation in Ethiopia both in Amharic and English languages. 3)In addition to publishing a newspaper the issuer may also send notice via SMS, electronic mail. issuer’s website, or other additional medium of communication of its choice.
+(2) The notifications required under Sub-Articles (1) above shall be published in a newspaper of wide circulation in Ethiopia both in Amharic and English languages.
+
+(3) In addition to publishing a newspaper the issuer may also send notice via SMS, electronic mail. issuer’s website, or other additional medium of communication of its choice.
 
 <a id="art-7"></a>
 #### Article 7 — Migration of Shareholders Data to Central Security Depository Issuers Account and Reconciliation
@@ -148,7 +150,7 @@ In this Directive unless the context otherwise requires:
 
 - a) Total number of securities issued and the amount of capital they represent;
 
-- b) Details of Securities Holders including their names, contact details. unique identifier, percentage of holding, and number of holdings: and
+- b) Details of Securities Holders including their names, contact details, unique identifier, percentage of holding, and number of holdings: and
 
 - c) For pledged securities, the names of the Pledgee and the Pledgor and all pledge details that are specified on the pledge contract.
 
@@ -179,7 +181,7 @@ In this Directive unless the context otherwise requires:
 
 - a) Segregated client accounts opened in the name of a Beneficial Owner.
 
-- b) Nominee accounts opened in the name of at/ authorized nominee for convenience and administrative purposes; or | py,
+- b) Nominee accounts opened in the name of an authorized nominee for convenience and administrative purposes; or
 
 - c) Omnibus accounts opened in the name of a Securities Depository Member or a Nominee.
 
@@ -268,7 +270,7 @@ In this Directive unless the context otherwise requires:
 
 (1) Ten years after the declaration of dematerialization date by the Authority, securities represented by physical certificates that remain unclaimed or un-reclaimed since the date of dematerialization shall be transferred to a Special Account managed by the Authority.
 
-(2) Securities holders referred to under Sub-Article | of this Article may claim their securities by providing evidence of their legal or beneficial ownership to the Authority.
+(2) Securities holders referred to under Sub-Article 1 of this Article may claim their securities by providing evidence of their legal or beneficial ownership to the Authority.
 
 (3) The securities specified under Sub-Article 1 of this Article and their related benefits shall not be transferred out of the Special Fund without the approval of the Authority.
 
@@ -299,7 +301,7 @@ In this Directive unless the context otherwise requires:
 
 (1) Without prejudice to the provisions of this Directive, an issuer may maintain an electronic shadow register of issued securities
 
-(2) An issuer that chooses to maintain a shadow register, as per sub article | of this article, shall have a system that facilitates continuous reconciliation and update of its electronic shadow register with the Central Security Depository’s record or otherwise have access to view and print shareholders’ records from the Central Security Depository in accordance with the rules and regulation of the Securities Depository.
+(2) An issuer that chooses to maintain a shadow register, as per sub article 1 of this article, shall have a system that facilitates continuous reconciliation and update of its electronic shadow register with the Central Security Depository’s record or otherwise have access to view and print shareholders’ records from the Central Security Depository in accordance with the rules and regulation of the Securities Depository.
 
 <a id="art-17"></a>
 #### Article 17 — Statement of Accounts
@@ -327,9 +329,9 @@ In this Directive unless the context otherwise requires:
 <a id="art-19"></a>
 #### Article 19 — Power of Authority to Conduct Inspections
 
-(1) The Authority shall have the power to conduct onsite and off-site supervision and inspections, with or without prior notice on any issuer, a Securities Depository. or a Securities Depository Member with access to all necessary information, books. and records.
+(1) The Authority shall have the power to conduct onsite and off-site supervision and inspections, with or without prior notice on any issuer, a Securities Depository. or a Securities Depository Member with access to all necessary information, books, and records.
 
-(2) In the course of its inspections, the Authority may engage external auditors. law enforcement personnel, or other relevant authorities as deemed appropriate
+(2) In the course of its inspections, the Authority may engage external auditors, law enforcement personnel, or other relevant authorities as deemed appropriate
 
 (3) During an inspection conducted by the Authority, every director, manager, partner, secretary, officer or any employee of the Securities Depository, issuer or a Securities Depository Member shall be obliged to produce all the necessary information, records, or documents in their custody.
 
@@ -360,7 +362,7 @@ The Authority will oversee and ensure that issuers. a Securities Depository, inv
 <a id="art-23"></a>
 #### Article 23 — Administrative Measures
 
-The Authority shall have the power to impose any or a combination of the following administrative measures, in addition to the fine stated under sub-section II below. for non-compliance with or violation of any provisions of this Directive:
+The Authority shall have the power to impose any or a combination of the following administrative measures, in addition to the fine stated under sub-section II below, for non-compliance with or violation of any provisions of this Directive:
 
 - a) issue a public or private warning
 
@@ -374,7 +376,7 @@ The Authority shall have the power to impose any or a combination of the followi
 
 - f) order a corrective measure;
 
-- g) blacklist a Securities Depository Member. capital market service provider, issuer, director(s), company secretary, senior management, representative, promoter, or anyone responsible for violation of this Directive, or
+- g) blacklist a Securities Depository Member, capital market service provider, issuer, director(s), company secretary, senior management, representative, promoter, or anyone responsible for violation of this Directive, or
 
 - h) any other measure the Authority prescribes from time to time.
 
@@ -396,7 +398,7 @@ The Authority shall have the power to impose any or a combination of the followi
 
 (4) Any issuer who fails to submit a status report to the Authority within the prescribed time and form on the dematerialization process will be subject to a fine of Birr 30,000.00 (thirty thousand) to 40,000.00(Forty thousand) and an additional Birr 2,000.00 (two thousand) for everyday of default.
 
-(5) Where the Securities Depository fails to provide every issuer with a monthly report on changes to its register or fail to grant issuers access to its system to view changes to its register, it will be subject to a fine of Birr 50,000.00 (Fifty thousand)~ 100,000.00 (hundred thousand) and an additional Birr 5,000.00 (five thousand) for everyday of default.
+(5) Where the Securities Depository fails to provide every issuer with a monthly report on changes to its register or fail to grant issuers access to its system to view changes to its register, it will be subject to a fine of Birr 50,000.00 (Fifty thousand) – 100,000.00 (hundred thousand) and an additional Birr 5,000.00 (five thousand) for everyday of default.
 
 <a id="art-26"></a>
 #### Article 26 — Penalties for Non-Compliance with Addressing Errors and Complaints
@@ -443,7 +445,7 @@ No law or customary practice, inconsistent with this Directive, shall have an ef
 
 This Directive shall come into force on the date of its registration with the Ministry of Justice and uploading it onto the official website of the Authority.
 
-DONE IN ADDIS ABABA ON THE 5" DAY OF "H 4025  
+DONE IN ADDIS ABABA ON THE 5th DAY OF MARCH 2025  
 HANA TEHELKU  
 DIRECTOR GENERAL  
 ETHIOPIAN CAPITAL MARKET AUTHORITY

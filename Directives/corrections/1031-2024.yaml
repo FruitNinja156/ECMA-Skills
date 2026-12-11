@@ -12,3 +12,36 @@
   replace: "ETHIOPIAN CAPITAL MARKET AUTHORITY"
 - meta:
     short_title: "Recognition and Supervision of Self-Regulatory Organizations Directive Number 1031/2024"
+- find: "conduct of members of the SRO. including Anti-Money Laundering/Combat{n"
+  delete: true
+  note: p6, Art. 6(1)(e), line read out of order; restored below
+- find: "other document governing fe"
+  replace: "other document governing the conduct of members of the SRO, including Anti-Money Laundering/Combating"
+  note: p6, Art. 6(1)(e)
+- find: "in compliance with/|"
+  replace: "in compliance with"
+- find: "{has violated"
+  replace: "has violated"
+- find: "ce. provide the Authority"
+  replace: "c. provide the Authority"
+- find: "has failed to commence operations within one (1) year from the date the"
+  replace: "has failed to commence operations within one (1) year from the date the notice of recognition was published pursuant to the provisions of Article 8 of this Directive;"
+  note: p17, two lines hidden by signature (checked against page image)
+- find: "recorded form"
+  replace: "recorded format."
+  note: p14 (checked against page image)
+- find: "penetration tests are conducted on a semi-annual"
+  replace: "penetration tests are conducted on a semi-annual basis."
+  note: p15 (checked against page image)
+- find: "has violated any provision"
+  replace: "f. has violated any provision"
+  note: p9 (checked against page image)
+- find: "é. has failed to meet"
+  replace: "e. has failed to meet"
+- find: "ce. Closing or changing"
+  replace: "c. Closing or changing"
+  note: p14 (checked against page image)
+- find: "ec. Any other reports"
+  replace: "c. Any other reports"
+- find: "[he Authority"
+  replace: "The Authority"

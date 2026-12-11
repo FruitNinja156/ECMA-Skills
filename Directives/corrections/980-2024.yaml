@@ -1,5 +1,6 @@
 # Corrections to the OCR text of Directive No. 980/2024, applied before parsing
-# (tools/convert_pdfs.py). Each was checked against the scanned page.
+# (tools/convert_pdfs.py). Every heading correction was checked against the scanned page; other items
+# say so in their note, and the rest are obvious misreadings that still need a proofreader's eye.
 #   find:      exact line (or text within the first line containing it)
 #   replace:   replacement text ("\n" splits the line)
 #   join_next: true when a heading wrapped onto the next line
@@ -109,3 +110,29 @@
   after: "with the Authority along with the offer documents."
   delete: true
   note: p46, stamp noise
+- find: "@ corporate applicant"
+  replace: "a corporate applicant"
+- find: "“ss. clients’"
+  replace: "clients’"
+- find: "‘'<. clients’"
+  replace: "clients’"
+- find: "~“—r. disciplinary"
+  replace: "or disciplinary"
+- find: "a. Accept responsibility to its clients for the nominees appointed in writing."
+  replace: "d. Accept responsibility to its clients for the nominees appointed in writing."
+  note: p25, Art. 13(3) (checked against page image)
+- find: "af: Ensure a seamless transfer"
+  replace: "h. Ensure a seamless transfer"
+  note: p76, Art. 110(1)
+- find: "104. Securities Portfolio Managers Providing Advisory Services through Digital"
+  join_next: true
+  note: title continues "Channels"
+- find: "(3). An associate. or subsidiary"
+  replace: "(3) An associate or subsidiary"
+- find: "(2). Except otherwise stated in this Directive, Securities Shariah"
+  replace: "(2) Except otherwise stated in this Directive, Securities Shariah"
+- find: "vii.any other document"
+  replace: "vii. any other document"
+- find: "applicant stating the long-term objectives of the individual and services to be"
+  replace: "applicant stating the long-term objectives of the individual and services to be rendered;"
+  note: p19, last word hidden by stamp (checked against page image)

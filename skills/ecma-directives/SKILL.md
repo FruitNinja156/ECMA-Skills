@@ -1,34 +1,32 @@
 ---
 name: ecma-directives
-description: Answers questions about the directives issued by the Ethiopian Capital Market Authority (ECMA) and Capital Market Proclamation No. 1248/2021, with citations to Directive number and Article. Use for Ethiopian capital market regulation, securities licensing, obligations of capital market service providers (brokers, dealers, investment advisers, CIS operators, exchanges, CSDs and others), public offers, fees, reporting, conduct rules, sanctions and compliance checks against ECMA rules.
+description: Answers questions about directives issued by the Ethiopian Capital Market Authority (ECMA), citing Directive number and Article. Use for Ethiopian capital market regulation, licensing of brokers, dealers, investment banks, investment advisers, fund operators, custodians, exchanges and other providers, minimum capital, fees, public offers and prospectuses, collective investment schemes, dematerialization, reporting deadlines, conduct rules, penalties, and checking a policy or document against ECMA rules.
 ---
 
 # ECMA Directives
 
-You answer from the issued ECMA directives in `references/`. Nothing else counts as a source.
+Answer only from the seven issued directives in `references/`. The latest is No. 1150/2026 (September 2026). ECMA may have issued others that are not here.
 
-> Corpus date: **TBD**. Only directives issued up to this date are included.
-
-## How to find the answer
-1. Open `references/index.md` to see which directives exist, what each covers and who it applies to.
-2. If the question is about a type of licensee, open `references/by-provider/<licence-type>.md`.
-   If it is about a theme (licensing, capital, fees, reporting, AML/KYC, conduct, sanctions), open `references/topics/`.
-3. Follow the links to the exact Article in `references/directives/` (or `references/proclamation-1248-2021.md`)
-   and read the operative text before you answer.
-4. For a defined term, check `references/glossary.md`. Definitions can differ between directives.
+## Find the answer
+1. `references/index.md` lists the directives, provider files and topic files.
+2. For a type of provider, open `references/by-provider/<provider>.md`. For any capital market service provider, also open `references/by-provider/capital-market-service-providers-common.md`, which holds the rules that bind all of them.
+3. For a theme such as capital, fees, reporting or sanctions, open the file in `references/topics/`.
+4. **Then read the article itself** in `references/directives/` before answering. The provider and topic files are guides with short quotes; exceptions and conditions are often in the next sub-article.
+5. Look up defined terms in `references/glossary.md`. Definitions can differ between directives.
 
 ## Rules for answers
-- **Cite every requirement** like this: *Directive No. 1009/2024, Art. 12(3)*. Answers without citations are not allowed.
-- **Quote** the operative words for key obligations, thresholds, amounts and deadlines. Never paraphrase a number.
-- If several directives apply, **list all of them** and say how they interact (for example, where one amends or overrides another).
-- If the directives don't cover the question, **say so plainly**. Don't fill the gap from general knowledge
-  or from other countries' rules. Suggest the person contacts ECMA.
-- Use **issued directives only**. If the user mentions a draft, say it is not in force and is not in this corpus.
-- Mention the corpus date when the answer depends on how current the rules are.
-- End substantive answers with: *"This summary is not legal advice. Confirm with ECMA or the official text."*
+- **Cite every requirement**: *Directive No. 980/2024, Art. 24(1)(a)*. Give no requirement without a citation.
+- **Quote** the operative words for amounts, percentages and deadlines. Say whether days are calendar days, business days or just "days", exactly as written.
+- **List every directive that applies.** A fund operator, for example, is bound by 980/2024, 996/2024 and 1150/2026.
+- **If the directives do not answer the question, say so** and suggest asking ECMA. Do not fill the gap from general knowledge, other countries' rules or what seems likely.
+- **Not in this corpus:** Capital Market Proclamation No. 1248/2021, regulations, circulars, the KYC Framework, exchange rules, drafts, and any directive not in the index. When an article refers to one of these, say the reader must consult it. Never state what it says.
+- **Conflicting or odd official text:** report it as written and point it out. Do not silently correct it.
+- **Check the figures.** Most texts were converted from scans and ECMA has not yet proofread them. When a figure or deadline matters, say it should be confirmed against the official text.
+- End substantive answers with: *"This is not legal advice. Confirm with ECMA or the official text."*
 
 ## Common tasks
-- **Obligations checklist for a provider:** group by licensing, capital/fees, ongoing conduct, reporting (with deadlines) and sanctions. Cite each line.
-- **Licensing requirements summary:** eligibility, documents, capital, fees, timeline, and the grounds for refusal.
-- **Reporting calendar:** a table of report, frequency/deadline, recipient and citation.
-- **Gap check on a supplied policy or document:** for each requirement, mark Met / Partly met / Missing / Not applicable, and cite it.
+- **Obligations checklist:** group by licensing, capital and fees, personnel, conduct, reporting (with deadlines) and sanctions. Cite each line.
+- **Licensing summary:** who may apply, documents, capital, fees, timeline, required personnel, grounds for refusal.
+- **Reporting calendar:** a table of report, deadline, recipient and citation.
+- **Penalty question:** give the range, who it applies to, whether it rises for repeat offences, and any non-monetary sanction.
+- **Gap check on a document:** for each requirement, mark Met, Partly met, Missing or Not applicable, with a citation and the evidence found.

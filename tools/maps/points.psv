@@ -1,0 +1,294 @@
+# Key provisions behind references/by-provider/ and references/topics/.
+# One per line:  directive|article|sub-article|who|topic|plain statement|verbatim quote
+# - who: comma-separated provider keys from maps.yaml ("cmsp" = every capital market service provider)
+# - topic: a topic key from maps.yaml
+# - quote: must occur word for word in that article; tools/validate.py checks it. Never put "|" in a field.
+
+# ---------- Directive 980/2024: rules for every capital market service provider ----------
+980|4||cmsp|licensing|No regulated activity without the right Services License.|No person shall carry out regulated capital market activities unless it has been issued the applicable Services License by the Authority.
+980|6|(4)|cmsp|licensing|An application left idle for 60 consecutive calendar days can be terminated.|fails or neglects to continue with the processing of the application for a period of sixty (60) consecutive calendar days
+980|7|(8)|cmsp|licensing|An application counts as filed only once complete and confirmed by the Authority.|will only be considered as having been filed when all complete document(s)/information have been submitted and the Authority confirms the application
+980|8|(1)|cmsp|fees|A non-refundable application fee is due when filing.|A non-refundable application fee, evidence of which shall be provided at the date of filing the application
+980|8|(2)|cmsp|fees|A non-refundable licensing fee is due once the license is approved.|A non-refundable Capital Market Service Provider Licensing Fee, upon approval of the License
+980|9|(3)(a)(ix)|cmsp|capital|Business organizations need a fidelity guarantee of at least 20% of total shareholder's fund before the pre-certification inspection.|provide evidence that it has obtained a fidelity guarantee of at least twenty percent (20%) of its total shareholder’s fund
+980|9|(3)(b)(vi)|cmsp|capital|Individuals need a fidelity guarantee of at least 20% of net worth before the pre-certification inspection.|provide evidence that it has obtained a fidelity guarantee of at least twenty percent (20%) of net worth
+980|10|(2)|cmsp|licensing|An applicant must be heard before a license is refused.|Every applicant shall be provided with an opportunity to be heard by the Authority before a decision to refuse to grant a license.
+980|11|(1)|cmsp|licensing|The Authority communicates an inspection date within 15 business days of a complete application or of the representatives passing their examination and interviews, whichever is last.|the Authority shall within fifteen (15) business days of the occurrence of the following, whichever occurs last, communicate a pre-certification inspection date to the applicant
+980|11|(2)|cmsp|licensing|The inspection takes place no later than 10 business days after that notice.|The pre-certification inspection date shall not be later than ten (10) business days after notifying the applicant of the pre-certification inspection date.
+980|12|(1)|cmsp|conduct|Providers may do only what they are licensed to do.|Capital Market Service Providers shall be restricted to performing the functions and engaging in the provision of services for which they are licensed.
+980|13|(1)|broker,dealer,ib,custodian|clients|Only brokers, dealers, investment banks and custodians may run nominee accounts.|Only the following categories of Capital Market Service Provider shall be eligible to act as nominees and in this regard, operate nominee accounts
+980|13|(2)(b)|broker,dealer,ib,custodian|approvals|A no-objection from the Authority is needed before keeping a nominee account.|Obtain a no-objection from the Authority in advance, in the format specified by the Authority
+980|14|(3)|cmsp|reporting|Prove the 20% fidelity guarantee within one month of financial year end.|shall not later than one (1) month after the end of a financial year provide the Authority with evidence that it has obtained a fidelity guarantee of at least twenty percent (20%)
+980|15|(2)|cmsp|people|Share companies and private limited companies need at least three Appointed Representatives, including a Chief Compliance Officer and a General Manager/CEO.|shall at minimum have three (3) Appointed Representatives including the following
+980|15|(3)|cmsp|people|Partnerships and one-person private limited companies need at least two Appointed Representatives.|shall at minimum have two (2) Appointed Representatives including the following
+980|16|(2)|cmsp|people|A Police Clearance Certificate is needed for every director, Appointed Representative and other employee.|All Capital Market Service Providers shall obtain a Police Clearance Certificate, issued by the applicable regulatory authority, for each of its Directors, Appointed Representatives and other employees.
+980|16|(4)|cmsp|licensing|Join a recognized Self-Regulatory Organization within six months of licensing, where applicable.|within six (6) months of being issued a Services License, become and remain a member of an association recognized as a Self-Regulatory Organization by the Authority, where applicable
+980|17|(2)|cmsp|reporting|The Chief Compliance Officer reports violations to the Authority immediately and independently.|The Chief Compliance Officer shall immediately and independently report to the Authority any violation of, or non-compliance with, this Directive, the Proclamation or any other relevant law
+980|17|(4)|cmsp|approvals|Prior approval is needed to dismiss or reassign a Chief Compliance Officer.|shall seek and obtain the prior approval of the Authority before the dismissal or reassignment of a Chief Compliance Officer
+980|17|(5)|cmsp|people|The Chief Compliance Officer post may never be vacant.|Under no circumstances shall the position of a Chief Compliance Officer be vacant
+980|18|(1)|cmsp|approvals|Prior approval is needed for changes in shareholding or partnership structure, business name, Appointed Representatives and directors.|Every Capital Market Service Provider shall seek and obtain the prior approval of the Authority before
+980|18|(2)(a)|cmsp|approvals|Notify at least 5 business days before reassigning an Appointed Representative (other than a Chief Compliance Officer).|Not later than five (5) business days prior to the reassignment of an Appointed Representative, excluding a Chief Compliance Officer
+980|18|(2)(b)|cmsp|approvals|Notify of a resignation at least 5 business days before it takes effect or within 10 business days of receiving it, whichever is first.|or within ten (10) business days of receipt of a notice of resignation from the Appointed Representative or Director (or its equivalent), whichever occurs first
+980|18|(2)(c)|cmsp|approvals|Notify within 5 business days after dismissing an Appointed Representative or removing a director.|Not later than five (5) business days after the dismissal of an Appointed Representative or removal of a director (or its equivalent)
+980|19|(1)|cmsp|approvals|A no-objection letter is needed before relocating the head office.|shall seek and obtain a no-objection letter from the Authority before relocating its head office
+980|19|(2)|cmsp|approvals|Prior approval is needed to open a branch.|shall seek and obtain the prior approval of the Authority before the establishment of a new branch office
+980|19|(3)(a)|cmsp|approvals|Give at least 30 calendar days' notice before closing or relocating a branch.|give the Authority not less than thirty (30) calendar days’ notice of its intention to close or relocate the branch office with reasons
+980|20|(6)|cmsp|records|Keep records for ten years, or until any client dispute is resolved if later.|shall maintain the records, books and accounts for ten (10) years from the day of preparation thereof, or until any dispute between the Capital Market Service Provider and a client is resolved, whichever is later
+980|21||cmsp|aml|Comply with the KYC Framework and AML/CFT legislation.|shall ensure compliance with the provisions of the KYC Framework for Capital Market Services Providers and any other applicable
+980|22|(2)|cmsp|clients|Never mix client money or assets with the firm's own.|Under no circumstance shall a Capital Market Service Provider commingle its monies and/or assets with that of a client.
+980|22|(4)|cmsp|clients|Providers that receive client funds keep separate client and operational bank accounts.|shall, at minimum, maintain two (2) bank accounts
+980|23|(1)|cmsp|reporting|Report any violation of the Directive within 24 hours of becoming aware of it.|shall report to the Authority any violations of this Directive within twenty-four (24) hours of becoming aware of such violation
+980|23|(2)(a)|cmsp|reporting|Report dealings above the set threshold within 24 hours.|Within twenty-four (24) hours, disclose to the Authority any dealings in a security valued above the threshold set
+980|23|(2)(b)|cmsp|reporting|Report suspected market manipulation or insider dealing within 24 hours.|Report any suspected market manipulation or insider dealing to the Authority within twenty-four (24) hours
+980|23|(2)(c)|cmsp|reporting|Report material information within 24 hours.|on its business or function or on the integrity of the capital market within twenty-four (24) hours
+980|23|(3)|broker,dealer,subbroker,ib,ciso,pm,custodian|reporting|Providers that manage client assets or provide brokerage send each client quarterly transaction and portfolio reports.|Quarterly reports showing all transactions on behalf of the client including the Statement of account for the period
+980|24|(1)(a)|cmsp|reporting|Business organizations file quarterly financial statements within 30 days of quarter end.|Quarterly Financial Statements within thirty (30) days after the end of the quarter
+980|24|(1)(b)|cmsp|reporting|Business organizations file audited annual financial statements within 90 calendar days of year end.|within ninety (90) calendar days after the end of a financial year
+980|24|(4)|ia,shariah|reporting|Individual license holders file annual reports instead.|Every individual who has been issued a Services License, excluding Appointed Representatives, shall file annual reports to the Authority
+980|26|(2)(c)|cmsp|conduct|Run vulnerability and penetration tests twice a year on technology relied on.|Vulnerability assessment and penetration tests are conducted on a semi-annual basis
+980|26|(3)|cmsp|approvals|Notify the Authority in writing before materially changing a system.|shall provide prior written notification to the Authority before making material variations to an existing system
+980|29||cmsp|capital|All providers except Securities Market Makers contribute to the Compensation Fund.|all Capital Market Service Providers, excluding Securities Market Makers, shall contribute to the Compensation Fund
+980|30|(1)|cmsp|licensing|Renew the license every year; apply at least one month before expiry.|applications for such renewal must be made to the Authority not later than one (1) month before the expiry of the existing license
+980|31|(1)|cmsp|sanctions|The Authority may warn, fine, suspend, revoke, order dismissals, blacklist and order restitution.|The Authority shall have powers to impose any or a combination of the following administrative measures for misconducts
+980|32|(4)(e)|cmsp|sanctions|A license can be suspended if the licensed activity does not start within 12 months.|Carry out the activity for which it was licensed within twelve (12) months following the granting or renewal of the Services License
+980|32|(5)(a)|cmsp|sanctions|On suspension, notify all clients within 2 business days.|Within two (2) business days of the suspension, notify all its clients via their registered email addresses
+980|33|(4)|cmsp|sanctions|Before revocation, a provider has 30 business days to object in writing.|within thirty (30) business days of receipt of the Authority's letter
+980|34|(1)|cmsp|conduct|The provider answers for its Appointed Representatives and employees.|shall be responsible for all the actions of its Appointed Representatives and employees conducted in the name of the Capital Market Service Provider
+980|35||cmsp|sanctions|Decisions can be appealed to the Capital Market Administrative Tribunal.|may appeal to the Capital Market Administrative Tribunal in accordance with the Proclamation
+980|36|(2)|cmsp|exit|Give at least three months' notice before relinquishing a license.|required to give the Authority at least three (3) months’ notice, unless this requirement is waived by the Authority
+980|36|(3)(d)|cmsp|exit|Give clients or the public one month's notice in an Amharic and an English newspaper.|a minimum of one (1) month notice of its intention to relinquish its Services License and/or exit the market in two (2) physical newspapers
+980|131|(1)|cmsp|capital|No provider may operate below its minimum capital.|except where it meets the minimum capital requirements as stipulated herein for its licensed function
+980|132|(1)|cmsp|capital|Minimum paid-up capital is fully paid in cash into a licensed commercial bank.|shall be fully paid in cash deposited in a licensed commercial bank in Ethiopia
+980|135|(2)|cmsp|capital|Holders of several licenses need the sum of the capital for each.|shall be an aggregate of the Net-shareholders’ funds for all the Service Licenses applied for
+980|138|(2)|broker,dealer,subbroker,ib,ciso,crowd,mm,custodian,pm,cra,appraisal|capital|Liquid assets must be at least 40% of total assets.|The liquid assets of a Capital Market Service Provider shall make up at least forty percent (40%) of its total assets.
+980|138|(3)|ia,robo,shariah,ar|capital|The 40% liquidity ratio does not apply to this license type.|shall not apply to the following categories of Capital Market Service Providers
+
+# ---------- Directive 980/2024: rules for one license type ----------
+980|38||broker,dealer,subbroker|licensing|Only a share company or private limited company may apply.|Only a share company or private limited company that has a valid certificate of commercial registration and/or investment permit
+980|39|(1)|broker,dealer|licensing|The Authority may ask for an Approval-In-Principle for trading membership.|provide evidence of obtaining an Approval-In-Principle for a trading membership from a securities exchange or over-the-counter trading facility
+980|39|(2)|subbroker|licensing|File the agreement with each sponsoring broker or dealer.|submit a copy of the agreement with each sponsoring Securities Broker or Securities Dealer
+980|40|(1)|broker|conduct|May trade on an exchange or OTC facility on behalf of clients.|Sale and purchase of securities on a licensed securities exchange or over-the-counter trading facility on behalf of clients
+980|40|(2)|dealer|conduct|May trade for its own account and on behalf of clients.|for its own proprietary account
+980|40|(4)|subbroker|clients|May not hold or manage investor funds.|Under no circumstance shall a Securities Digital Sub-Broker engage in the maintenance or management of investors’ funds.
+980|41||broker,dealer|people|Needs a licensed Trader as an Appointed Representative.|have a Trader licensed by the Authority as an Appointed Representative
+980|42|(1)|broker,dealer|clients|No discretion over a client account without written authorization.|without first obtaining written authorization from the client
+980|43|(1)(c)|broker,dealer|exit|On exit, clients get up to 14 days after the one-month notice to move accounts.|within a maximum period of fourteen (14) days after the end of the one (1) month notice
+980|44|(1)|subbroker|people|Needs a Chief Compliance Officer, a General Manager/CEO and a Chief Digital or Technology Officer.|Chief Digital Officer or Chief Technology Officer
+980|44|(3)|subbroker|clients|Client funds sit in a joint client bank account with the sponsor.|shall not directly keep custody of client funds, and all funds relating to the clients of a Securities Digital Sub-Broker shall be kept in a joint client bank account
+980|44|(5)|subbroker,broker,dealer|conduct|Sponsor and sub-broker are jointly and severally liable.|shall be jointly and severally liable for the action or inactions of the Securities Digital Sub-Broker
+980|44|(6)|subbroker,broker,dealer|approvals|Give at least 10 business days' notice before ending a sponsorship agreement.|not later than ten (10) business days prior to the effective date of the termination, notify the Authority and clients in writing
+980|45||ib|licensing|Only a share company or private limited company may apply.|shall be eligible to apply for an Investment Bank License
+980|46|(2)|ib|approvals|Needs prior approval to act as a broker if this was not declared at licensing.|shall be required to obtain the prior approval of the Authority before providing a service in this regard
+980|47||ib|conduct|Non-deposit taking; may broke, deal, advise, underwrite and arrange mergers.|Investment Banks shall be a non-deposit taking financial institutions and shall perform the following functions
+980|48|(2)|ib|offers|Every underwriting mandate needs a written agreement filed with the Authority.|A copy of the underwriting agreement shall be filed with the Authority along with the offer documents.
+980|49|(1)|ib|people|Needs a licensed Trader if it acts as a broker.|Where an Investment Bank acts as a broker, such an Investment Bank shall, in addition to the provisions of Article 15 (2) of this Directive, have a Trader licensed by the Authority
+980|49|(2)|ib|people|At least one Appointed Representative must be skilled in corporate finance.|shall be skilled in corporate finance activities
+980|52|(1)|ia|licensing|Companies, partnerships and individuals aged 18 or over with a Research Officer's competency may apply.|possesses the competency requirements for a Research Officer as specified in the Competency Framework
+980|52|(2)|robo|licensing|Companies and partnerships only; must prove the technology is viable.|demonstrate the viability of the technology to the Authority based on international standards
+980|52|(3)|shariah|licensing|Companies, partnerships and individuals aged 18 or over with a Shariah Officer's competency may apply.|possesses the competency requirements for a Securities Shariah Officer
+980|53||robo|licensing|Independent vulnerability and penetration test needed before inspection.|shall provide evidence that a vulnerability assessment and penetration test has been carried out on its applicable systems
+980|54|(2)(a)|robo,ia|conduct|Only a licensed Robo Adviser may give automated advice through digital channels.|shall provide automated investment advisory services via digital channels
+980|54|(2)(b)|ia,robo|clients|May not hold or manage investor funds.|shall not engage in the maintenance or management of investors’ funds
+980|55|(2)|shariah|clients|May not hold or manage investor funds.|Engage in the maintenance or management of investors’ funds
+980|56|(2)(a)|ia,robo,shariah|conduct|Advertisements may not use testimonials.|Use or refer to testimonials (which include any statement of a client's experience or endorsement)
+980|57|(1)|ia|people|A firm needs a licensed Research Officer.|have a Research Officer licensed by the Authority as an Appointed Representative
+980|58|(1)|robo|people|Needs a Research Officer and a Chief Digital Officer.|have the following Appointed Representatives
+980|59||shariah|people|A firm needs a licensed Securities Shariah Officer.|have a Securities Shariah Officer licensed by the Authority as an Appointed Representative
+980|61||ciso|licensing|Only a share company or private limited company may apply.|shall be eligible to apply for a Collective Investment Scheme Operator License
+980|62|(2)(c)|ciso|clients|May not keep custody of scheme assets or funds.|Keep custody of collective investment scheme assets or funds
+980|63|(1)|ciso|people|Needs a licensed Investment Manager.|have an Investment Manager licensed by the Authority as an Appointed Representative
+980|65|(5)|ciso|approvals|Prior approval is needed to appoint or replace a custodian.|shall seek and obtain the prior approval of the Authority before the appointment or replacement of a Securities Custodian
+980|68||crowd|licensing|Only a share company or private limited company may apply.|Only a share company or a private limited company that has a valid certificate of commercial registration or investment permit
+980|70|(2)|crowd|conduct|May not advise, solicit, pay for solicitation, or hold investments or investor funds.|Holding investments or possessing or handling investor funds
+980|71||crowd|conduct|The firm, its representatives, executives and employees may not hold 5% or more of a fundraiser on its portal.|shall have substantial interest of five percent (5%) or more ownership interest in a Fundraiser using its crowdfunding portal
+980|74|(1)|crowd|clients|A licensed custodian holds a separate account for each funding round.|appoint a Securities Custodian licensed by the Authority to maintain a separate account for each funding round
+980|75|(2)|crowd|reporting|File monthly transaction reports within 15 calendar days of month end.|Within fifteen (15) calendar days after the end of the month, submit to the Authority
+980|78||custodian|licensing|Only a share company or private limited company may apply.|shall be eligible to apply for a Securities Custodian License
+980|79||custodian|licensing|A sample custodial agreement must accompany the application.|shall provide a sample of a custodial agreement to be executed by its clients
+980|81||custodian|conduct|May not delegate except to a licensed custodian or a depository with the client's written consent.|A Securities Custodian shall not assign or delegate its functions as a Securities Custodian to any other person unless
+980|82|(1)(b)|custodian|clients|Ending a client agreement needs the Authority's approval and at least 5 business days' notice.|shall be for a minimum of five (5) business days
+980|82|(3)(b)|custodian|clients|After termination, transfer assets within 2 business days of the client's instruction.|Within two (2) business days of receipt of the information
+980|83|(2)|custodian|conduct|Custody must be segregated from any other business.|All activities relating to its business as Securities Custodian of securities shall be separate and segregated from all other activities
+980|86|(2)|custodian|clients|Keep a separate custody account for each client and never mix clients' assets.|shall not commingle the assets of one client with those of another client
+980|88|(1)(a)|mm|licensing|Must already be a licensed Securities Dealer.|Has been licensed to perform the function of a Securities Dealer by the Authority
+980|89|(1)|mm|licensing|Needs a market making agreement with the exchange.|shall enter into a market making agreement with a licensed securities exchange where it intends to do market making
+980|89|(6)|mm|licensing|The Authority processes a complete application within 30 business days.|shall be processed by the Authority within thirty (30) business days of receipt of a complete application
+980|30|(6)|mm|licensing|No annual license renewal.|A Securities Market Maker shall not be subject to an annual renewal of a Services License.
+980|91|(1)|mm|people|Needs a licensed Authorized Market Maker Trader.|have an Authorized Market Maker Trader licensed by the Authority as an Appointed Representative
+980|92|(2)|mm|conduct|Market making must be separated from broking and dealing.|shall have infrastructures and controls in place to ensure separation of the securities broking and/or dealing activities from the market making activities
+980|93||mm|capital|No contribution to the Compensation Fund.|Securities Market Makers shall not be required to contribute to the Compensation Fund.
+980|94|(1)|cra|licensing|Only a share company or private limited company may apply; foreign agencies follow Article 95(2).|shall be eligible to apply for a Credit Rating Agency License
+980|97||cra|conduct|May not rate securities of its promoters, shareholders or their debtors, associates or subsidiaries.|A Credit Rating Agency shall not rate a security issued by any of the following
+980|100|(4)|cra|reporting|Publish rating changes within 5 business days.|Within five (5) business days from the date the rating changes, disclose to the public information on changes in earlier ratings
+980|101||pm|licensing|Only a share company or private limited company may apply.|shall be eligible to apply for a Portfolio Management License
+980|105|(1)|pm|people|Needs a licensed Research Officer.|have a Research Officer licensed by the Authority as an Appointed Representative
+980|107|(1)(b)|pm|approvals|Notify at least 10 business days before delegating.|not later than ten (10) business days prior to the delegation of its function
+980|107|(4)|pm|approvals|Notify changes to a delegation within 5 business days.|within five (5) business days of the occurrence of such a change
+980|108|(3)|pm|approvals|Advertisements need prior approval, assumed after 10 days without a disapproval notice.|if the Authority does not send a notice of disapproval within ten (10) days of submission
+980|109|(1)|pm|clients|A licensed, independent custodian must hold the portfolios.|shall appoint a Securities Custodian who shall be responsible for holding the portfolios
+980|111||appraisal|licensing|Only a share company or private limited company may apply.|shall be eligible to apply for a Securities Appraisal Firm License
+980|113|(2)|appraisal|conduct|May not manage client assets or do brokerage.|Engage in the management of clients’ funds or assets
+980|114|(1)|appraisal|people|Needs a licensed Appraisal Officer.|have an Appraisal Officer licensed by the Authority as an Appointed Representative
+980|115|(2)|appraisal|conduct|Review valuation policies every year.|shall be reviewed annually by the Securities Appraisal Firm
+980|118|(2)(d)|appraisal|conduct|Independence is lost if over 40% of appraisal revenue comes from one client group.|obtains more than forty percent (40%) of its total revenues from all appraisal activities from a client
+980|119|(1)(e)|appraisal|approvals|Advertisements need prior approval.|Be publicized without the prior approval of the Authority
+980|120|(2)|ar|licensing|Must be sponsored by a licensed provider or an applicant.|shall be sponsored by a licensed Capital Market Service Provider or an applicant for a Capital Market Service Provider License
+980|121|(2)|ar|licensing|Needs CISI level three or equivalent, a licensing examination and an interview.|Chartered Institute for Securities & Investment (CISI) level three qualification or its equivalent
+980|122|(1)|ar|licensing|The Authority gives an examination and interview date within 15 business days of a complete application.|within fifteen (15) business days of receiving a complete application
+980|123||ar|licensing|Renewed every year by the sponsor, with its own renewal.|shall be renewed annually by the sponsoring Capital Market Service Provider
+980|124|(1)(b)|ar|sanctions|Can be suspended or revoked if the sponsor's license is.|Where the Services License of the sponsoring Capital Market Service Provider has been suspended or revoked
+980|125|(2)|ar|licensing|Must reapply after two or more years with an employer outside the capital market.|to an employer outside the capital market for a period of two (2) years or more
+980|126|(4)(a)|cmsp|people|Acting roles must be filled permanently within six months.|within six (6) months of appointment
+980|127|(3)|ar|people|At least one relevant CPE program each financial year.|shall be required to complete a minimum of one (1) CPE program relevant to their role within a financial year
+
+# ---------- Directive 996/2024: fees ----------
+996|16|(1)|cmsp,exchange,otc,csd,issuer,scheme|fees|Application fees are paid when filing.|All Application Fees shall be payable at the time of filing the application.
+996|16|(3)|cmsp,exchange,otc,csd|fees|Renewal fees are paid before renewal.|All License renewal fees shall be payable prior to renewal of the license by the Authority.
+996|17||cmsp|fees|Each license held carries its own fees.|Applicants for multiple licenses shall pay all applicable fees for each license.
+996|19|(1)|cmsp,exchange,otc,csd,issuer,scheme|records|Keep fee payment records for at least ten years.|shall maintain accurate records and information of fee payments for a minimum of ten years
+996|8||ar|fees|A transfer fee of Birr 5,000 applies when changing provider.|Where an Appointed Representative changes appointment from one Capital Market Service Provider to another, it shall pay a Transfer Fee
+996|9||exchange,otc,csd|fees|Application fee: Birr 500,000.|shall pay a non-refundable one-time application fee as follows
+996|10||exchange,otc,csd|fees|Licensing fee: Birr 1,500,000.|shall pay a non-refundable one-time license fee as follows
+996|11||exchange,otc,csd|fees|Annual renewal fee: 1% of gross revenue.|shall pay an annual license renewal fee of 1% of its gross revenue
+996|12||issuer|fees|Shares: Birr 300,000 application fee plus 0.1% of the value offered.|0.1% of the total value of Share Securities offered
+996|13|(1)|issuer|fees|Corporate bonds: Birr 150,000 application fee plus 0.05% of the value offered.|0.05% of the total value of the Bond Securities offered
+996|13|(2)|issuer|fees|Municipal bonds: Birr 50,000 application fee plus 0.025% of the value offered.|0.025% of the total value of the Bond Securities offered
+996|14||scheme|fees|Collective investment schemes: Birr 150,000 application fee plus 0.1% of the value offered.|0.1% of the total value of the Collective Investment Scheme Securities or Units offered
+996|15||exchange,otc,broker,dealer|fees|The Authority charges 0.005% (fixed income) or 0.15% (shares) on each transaction's value.|0.15% of the value of the transaction
+996|4|(2)|cmsp,exchange,otc,csd|reporting|All Regulated Persons submit annual transactional record reports.|All Regulated Persons shall submit annual transactional record reports to the Authority
+
+# ---------- Directive 1009/2024: exchanges and the over-the-counter market ----------
+1009|7|(5)|exchange,otc|licensing|The Authority says within 30 calendar days whether an application is complete.|whether an Application is complete or not within thirty (30) consecutive Calendar days
+1009|7|(7)|exchange,otc|licensing|A decision follows within 60 calendar days of a complete application.|Within sixty (60) consecutive Calendar days from the submission of a complete application
+1009|9|(2)|exchange,otc|licensing|Renew every year; apply at least one month before expiry.|not later than one (1) month before expiry of the existing license
+1009|11|(1)|exchange|licensing|An exchange must qualify as a Self-Regulatory Organization.|shall meet the requirements for a Self-Regulatory Organization
+1009|13|(1)|exchange|capital|Minimum paid-up capital: Birr 500 million.|The minimum paid-up capital for the Exchange License shall be Five Hundred Million (500,000,000) Birr.
+1009|13|(6)|exchange|capital|Cash and liquid assets must be at least 20% of total assets.|shall make up at least twenty percent (20 %) of its total assets
+1009|15||exchange|conduct|May not trade for its own account.|nor engage in any transactions for its own account on any trading platform, market, or facility it operates
+1009|23|(2)|exchange|conduct|Surveillance, membership, halts and listing decisions may not be outsourced.|the execution of the following tasks shall not be outsourced to third parties
+1009|23|(6)|exchange|approvals|Outsourcing needs a written no-objection first.|obtain a written no-objection confirmation from the Authority
+1009|25|(6)|exchange|reporting|Severe trading interruptions are published and reported immediately.|shall immediately make public and report to the Authority and its members when it encounters any severe trading interruption
+1009|26|(3)(c)|exchange|approvals|Trading halt parameters need prior written approval.|obtain prior written approval of the Authority to establish or modify the parameters for halting trading
+1009|29|(5)|exchange|records|Keep records of measures against disorderly trading for ten years.|for a minimum of ten (10) years
+1009|39|(4)|exchange|reporting|Prove technology and security compliance at least once a year.|shall provide the Authority with evidence of compliance with this Article at least annually
+1009|40|(4)|exchange|conduct|Trading should resume within two hours of a disruptive incident.|with the aim that trading can be resumed within the two hours of a disruptive incident
+1009|41|(3)|exchange|conduct|Risk-assess members at least once a year.|At least once a year or when considered necessary by the Authority, the Exchange shall conduct a risk-based assessment of its members
+1009|50|(5)(a)|exchange|approvals|Each listing needs the Authority's prior written confirmation.|obtain prior written confirmation from the Authority that it approves of such listing or admission to trading
+1009|54|(1)|exchange|reporting|Confirm compliance at least once a year.|shall provide an annual confirmation of compliance with the provisions of this Directive, at least once a year
+1009|55|(2)|exchange|reporting|Provide information on prohibited trading practices within 24 hours.|shall provide the relevant information within twenty-four (24) hours
+1009|56|(1)(a)|exchange,otc|reporting|Quarterly financial statements within 30 days of quarter end.|quarterly Financial Statements within thirty (30) days after the end of the quarter
+1009|56|(1)(b)|exchange,otc|reporting|Audited annual financial statements within four months of year end.|annual Audited Financial Statements within four (4) months after the end of a financial year
+1009|58|(1)|otc|capital|Minimum paid-up capital: Birr 25 million.|The minimum paid-up capital required for Over-the-Counter Market license shall be Twenty-five million (25,000,000) Birr.
+1009|58|(6)|otc|capital|Cash and liquid assets must be at least 40% of total assets.|shall make up at least 40% of its total assets
+1009|60|(1)|otc|conduct|Only Registered Persons may use the market.|The use of an Over-the-Counter Market shall be limited to Registered Persons
+1009|63|(1)|otc,broker,dealer|conduct|When trading as a Registered Person, OTC trading covers securities not traded on an exchange.|only those securities that are not traded on a licensed Securities Exchange
+1009|66|(1)(a)|otc|reporting|Publish transactions by the end of the business day.|be made public no later than the end of the business day that a transaction is executed
+1009|67|(1)|otc,broker,dealer|clients|When trading as a Registered Person, disclose and agree fees with the customer before an OTC trade.|unless the various fees involved in effecting such transaction have been disclosed and explained to the customer and the customer has agreed to such fees
+1009|68|(1)|otc|reporting|File an Annual Compliance Report.|in an Annual Compliance Report or as determined by the Authority
+1009|69|(3)(a)|otc|exit|Apply at least three months before relinquishing the license.|be submitted at least three (3) months prior to the proposed effective date of relinquishment
+
+# ---------- Directive 1031/2024: self-regulatory organizations ----------
+1031|4||sro|licensing|No entity may act as an SRO without recognition.|no entity shall operate as an SRO in the Ethiopian Capital Market without recognition from the Authority as an SRO
+1031|10|(1)|sro|licensing|The Authority decides within 15 days of a complete application.|within fifteen (15) days, upon receiving a complete application
+1031|12||sro|conduct|May admit only licensed capital market service providers.|Admit only licensed Capital Market Service Providers as members
+1031|16|(2)|sro|people|At least one-third of the board must be Independent Directors.|The Independent Directors shall make up at least one-third (1/3) of the Board of Directors.
+1031|18|(5)|sro|people|The Chief Compliance Officer post may be vacant for at most one business day.|be vacant for more than one (1) business day
+1031|19|(2)|sro|approvals|Membership changes take effect if the Authority does not object within 15 days.|where the Authority does not express its objection within fifteen (15) days after receipt of the notification
+1031|20|(1)|sro|approvals|Prior notification is needed for head office and branch changes.|Every SRO shall give a prior written notification to the Authority before
+1031|21|(4)|sro|records|Keep records for ten years.|An SRO shall keep its records for ten (10) years from the day of preparation or receipt thereof
+1031|22|(1)(a)|sro|reporting|Report violations within 24 hours.|within twenty-four (24) hours of becoming aware of such violation
+1031|22|(2)(a)|sro|reporting|Quarterly inspection, surveillance and disciplinary reports within 30 days of quarter end.|within thirty (30) days after the end of the quarter
+1031|23|(2)(c)|sro|conduct|Run vulnerability and penetration tests twice a year.|Vulnerability assessment and penetration tests are conducted on a semi-annual basis
+1031|28|(1)(a)|sro|sanctions|Recognition can be withdrawn if operations do not start within a year.|has failed to commence operations within one (1) year from the date the notice of recognition was published
+1031|29||sro|sanctions|Decisions can be appealed to the Capital Market Administrative Tribunal.|may appeal to the Capital Market Administrative Tribunal
+
+# ---------- Directive 1047/2025: dematerialization ----------
+1047|4|(1)|issuer,csd|demat|Publicly offered securities must be dematerialized and registered with the Central Securities Depository.|shall be dematerialized and registered with the Central Security Depository
+1047|4|(2)|issuer|demat|Register with the Authority first; only then with the depository.|shall not be registered with the Central Securities Depository and traded until such securities are registered with the Authority
+1047|6|(1)|issuer|demat|Notify all security holders of the process.|Issuers shall notify all their Security Holders
+1047|7|(2)|issuer|demat|Reconcile the register before submitting it.|it shall reconcile its register to capture details of all its Securities Holders and their ownership interests
+1047|8|(3)|dmember|clients|Depository members keep their own assets apart from clients'.|A Securities Depository Member shall segregate its assets from the assets of its clients.
+1047|9|(6)|issuer|records|Mark paper certificates as dematerialized and store them for at least ten years.|store them for a minimum of 10 (ten) years since the day of dematerialization
+1047|12|(2)|issuer|demat|Resolve errors within 10 working days.|within 10 (ten) working days from the day it receives the complaint
+1047|12|(5)|issuer|reporting|Report complaints within five working days of month end.|shall report all complaints and their final resolution to the Authority within five
+1047|13|(6)(a)|issuer|demat|Notify holders within a month of the dematerialization declaration.|within a month of the declaration date
+1047|18|(1)|csd|reporting|Monthly dematerialization status report within seven days of month end.|not later than seven (7) days after the end of every month
+1047|24|(2)|dmember|sanctions|Failing to send securities to the issuer for reconciliation: Birr 500,000 to 1,000,000 plus Birr 50,000 a day.|a Securities Depository Member who fails to send the securities to an issuer for reconciliation
+1047|9|(3)|dmember|clients|Pass deposited certificates to the issuer for verification.|Securities Depository Members shall submit them to the issuer for verification and confirmation
+1047|24|(1)|issuer|sanctions|Failing to reconcile the register: Birr 500,000 to 1,000,000 plus Birr 50,000 a day.|will be subject to a fine not less than 500,000.00 (five hundred thousand) and not exceeding 1,000,000.00 (one million)
+1047|25|(1)|issuer|sanctions|Failing to notify holders: Birr 100,000 to 500,000 plus Birr 30,000 a day.|will be subject to a fine not less than Birr 100,000.00 (one hundred thousand) and not exceeding Birr 500,000.00 (five hundred thousand) and an additional Birr 30,000.00
+1047|27||issuer,csd|sanctions|False or misleading information: Birr 500,000 to 1,000,000.|not less than Birr 500,000.00 (five hundred thousand) and not exceeding 1,000,000.00 (one million)
+1047|29||dmember|sanctions|Failing to segregate client assets: Birr 100,000 to 500,000 plus Birr 10,000 a day.|Any Securities Depository Member who fails to segregate assets from the assets of its clients
+
+# ---------- Directive 1030/2024: public offers and trading ----------
+1030|4||issuer|offers|No public offer, listing or trading without registering the securities.|without the prior registration of the Security by the Authority
+1030|34||issuer|offers|No public sale without an approved prospectus, unless exempt.|without a Prospectus that has been approved by the Authority
+1030|33|(1)|issuer|offers|The issuer must retain a Transaction Advisor.|shall retain the service of a Transaction Advisor who is in good standing with the Authority
+1030|46|(2)|issuer|offers|Registration statements are reviewed within 20 business days; 30 for an initial public offer.|shall be reviewed within 20 (twenty) business days. In the case of an Initial Public Offer, this time frame shall be 30 (thirty) business days
+1030|52|(2)|issuer|offers|Publish the prospectus within 30 calendar days of approval and at least 10 before the offer opens.|within 30 (thirty) calendar days of the approval and at least 10 (ten) calendar days before the Offer to the public is scheduled to start
+1030|56|(2)|issuer|offers|A prospectus lasts at most six months.|a Prospectus shall not be effective for a time-period greater than 6 (six) months
+1030|57|(1)|issuer|offers|The offer period may not exceed 90 calendar days.|shall not be for more than 90 (ninety) calendar days
+1030|53|(3)|issuer|approvals|File advertisements at least 3 business days before publication.|shall be submitted to the Authority not later than 3 (three) business days prior to the publication
+1030|61|(3)|issuer|offers|Refund subscribers of a terminated offer within 15 business days of approval.|within 15 (fifteen) business days after the approval of the termination by the Authority
+1030|62|(1)|issuer|offers|At most 15% of the offer size may be kept on oversubscription.|an Issuer may retain an amount representing not more than 15 (fifteen) percent of the Offer size
+1030|74|(1)|issuer|reporting|File the allotment report within 30 calendar days of the offer closing.|Within 30 (thirty) calendar days or such other time as may be determined by the Authority following the closing of a Public Offer
+1030|64|(1)|issuer,ib,ia|records|Keep offer documents for ten years.|shall retain all documents generated in connection with an offer for 10 (ten) years after the conclusion of the Offer
+1030|49|(2)|issuer|demat|Register new securities with the depository within 5 business days.|the issuer shall register such securities at the Central Securities Depository within five (5) business days
+1030|26|(1)|issuer|offers|A shelf registration lasts three years.|A Shelf Registration shall be valid for a period of 3 (three) years from the date of its approval.
+1030|138|(2)|issuer|reporting|Disclose material current information within 24 hours.|shall be disclosed within twenty four (24) hours of the occurrence or identification of an event or information
+1030|141|(1)|issuer|reporting|Semi-annual financial statements within 45 calendar days.|not later than 45 (forty-five) calendar days after the end of half-year
+1030|142|(1)|issuer|reporting|Audited annual financial statements within 90 calendar days.|not later than 90 (ninety) Calendar days after the end of its financial year
+1030|143|(1)|issuer|reporting|Annual Report within four months of year end.|not later than 4 (four) months after the end of its financial year
+1030|146|(1)|issuer|offers|Private placement exemption: up to 50 investors and Birr 100 million.|shall not be more than 50 (fifty) persons, and the aggregate amount to be raised in a private placement shall not exceed Birr 100,000,000
+1030|147|(1)|issuer|offers|Qualified investor exemption: up to 100 investors unless approved.|shall be limited to not more than 100 (one hundred) Qualified Investors
+1030|148|(1)|issuer|offers|Small offering exemption: up to Birr 10 million.|if the total amount to be raised by the Issuer is not more than Birr 10,000,000 (ten million)
+1030|149|(2)|issuer|reporting|Notify an exempt offer within 10 business days of its close.|shall be submitted within 10 (ten) business days of the close of an Offer
+1030|150||issuer,broker,dealer|conduct|Publicly offered or held securities trade only on a licensed exchange or OTC market.|shall be prohibited other than through a Licensed Securities Exchange or Over-the-Counter Market
+1030|54|(3)|ib|offers|Only an Investment Bank may underwrite a public offer.|the Offer shall be underwritten by an Investment Bank
+1030|54|(6)(c)|ib|reporting|Underwriters report quarterly on unsold securities.|Underwriters shall submit quarterly reports to the Authority with respect to the undisposed securities
+1030|54|(7)|ib|approvals|Give at least 5 business days' notice to end an underwriting agreement.|shall give not less than 5 (five) business days’ notice to the Authority
+1030|33|(3)|ib,ia|offers|As Transaction Advisor: guide the issuer, coordinate the registration statement and file it.|filing of the Registration Statements with the Authority
+1030|154|(3)|issuer,ib,ia|sanctions|Unauthorized publication of an offer: 0.1% to 1% of capital raised (issuer); 10% to 25% of the agreed fee (Transaction Advisor).|from 0.1% to 1% of the total capital raised or to be raised by the publication if it is an issuer
+1030|155|(3)|issuer,ib,ia,exchange|sanctions|Unauthorized activities: 10% to 20% of money raised (issuer); 15% to 25% of the fee (Transaction Advisor) or of the gain (exchange).|from 10% to 20% of the total money raised or to be raised through the trading, issuing or listing if it is an issuer
+1030|156|(2)|ib,ia|sanctions|Late offer filings: Birr 1 to 3 million for the lead Transaction Advisor; Birr 100,000 for others.|if it is by the lead Transaction Advisor
+1030|157|(2)|issuer|sanctions|Late ongoing disclosures: Birr 10,000 to 20,000 plus Birr 1,000 a day.|with an additional 1,000 Birr for every day of default
+
+# ---------- Directive 1150/2026: collective investment schemes ----------
+1150|6||scheme,ciso|licensing|Every scheme must be registered.|Every Scheme shall be registered by the Authority in accordance with this Directive.
+1150|7|(1)|scheme|licensing|Every scheme needs a licensed Operator at all times.|Every Scheme shall have an Operator at all times who is duly licensed by the Authority
+1150|4|(1)|scheme|licensing|A public scheme must be a share company or a unit investment company.|A Public Scheme shall be established as a Share Company or a Unit Investment Company.
+1150|31|(2)|scheme,ciso|licensing|Applications are reviewed within 30 business days.|shall be reviewed within Thirty (30) business days
+1150|33|(2)|scheme,ciso|licensing|Renew every year; the Operator applies at least one month before expiry.|shall be made by the Operator not later than one (1) month before its expiry date
+1150|10|(1)|scheme,ciso|scheme|Invest at least 30% of paid-up capital within six months.|A Scheme shall invest at least thirty percent (30%) of its total paid up capital within Six (6) months
+1150|12|(1)|scheme,ciso|scheme|Borrowing is capped at 20% of net asset value (40% for a REIF if permitted).|Total borrowing by the Scheme shall not exceed 20% of its net asset value.
+1150|17|(1)|scheme,ciso|scheme|Money market fund: at most 20% in one entity.|A Money Market Fund shall not invest more than twenty percent (20%) of the Scheme’s assets in a single entity.
+1150|19|(2)|scheme,ciso|scheme|Mutual fund: at most 20% in one entity.|A Mutual Fund shall not invest more than twenty percent (20%) of the Scheme’s assets in single entity.
+1150|20|(1)|scheme,ciso|scheme|REIF: at least 80% in income generating real estate and 90% of distributable profit paid out.|distribute at least ninety percent (90%) of its Distributable Profit to its security holders
+1150|23|(1)|scheme,ciso|scheme|ETF: at least 80% in the tracked index or basket.|where it invests at least eighty percent (80%) of its net asset value in the assets comprising the tracked index
+1150|40|(1)|ciso|approvals|Give at least 30 days' notice of proposed changes to a scheme.|The Operator shall provide at least Thirty (30) days’ written notice to the Authority for any proposed changes to the Scheme
+1150|43|(1)|ciso|scheme|The Operator may contribute at most 10% of scheme capital.|such contribution shall not exceed ten percent (10%) of the total capital of the Scheme
+1150|49|(1)|ciso|records|Keep scheme books and records for at least ten years.|for a minimum of ten (10) years
+1150|50||ciso|reporting|Tell the Authority within 24 hours of false information, violations or extraordinary resolutions.|The Operator shall notify the Authority immediately, and in writing within (24) twenty-four hours
+1150|51|(1)|ciso|approvals|Outsourcing needs the board's written approval and the Authority's specific approval.|with prior written approval of the Board and with the specific approval of the Authority
+1150|53|(1)(a)|ciso|exit|Resignation needs six months' written notice to the board.|by providing six months’ written notice to the Board
+1150|57|(2)|custodian|licensing|A commercial bank may act as custodian with its regulator's no-objection and the Authority's approval.|a commercial bank may serve as a Custodian to a Scheme subject to obtaining a no-objection
+1150|57|(6)|custodian|people|Needs a Chief Custodial Services Officer as an Appointed Representative.|shall have a Chief Custodial Services Officer licensed by the Authority as an Appointed Representative
+1150|59|(5)|custodian|clients|Forward notices received as registered holder to the Operator within 24 hours.|The Custodian must, within 24 hours, forward to the Operator, all notices of meetings
+1150|60|(1)|custodian|clients|Segregate scheme assets from its own, the Operator's and other schemes'.|The Custodian shall ensure the property and assets entrusted to it are segregated from
+1150|63||custodian|reporting|Tell the Authority within 24 hours of false information or Operator breaches.|shall submit a written notification within (24) twenty-four hours
+1150|74|(3)|scheme,ciso|offers|No public sale of units or shares without an approved prospectus.|without a Prospectus that has been approved by the Authority
+1150|95|(1)|scheme,ciso|offers|An alternative investment fund may not invite the public to subscribe.|shall not issue any document or Advertisement inviting offers from the public
+1150|98|(4)|ciso|approvals|File advertisements at least 3 business days before publication.|not later than three (3) business days prior to the date of publication
+1150|103|(3)|scheme,ciso|reporting|Annual Report within 90 calendar days; semi-annual within 45.|an Annual Report within 90 (Ninety) calendar days after the end of the financial year
+1150|128|(4)|custodian,ciso|clients|Redemptions are paid within 5 business days of the instruction.|shall, within Five (5) business days, pay to the unitholder the redemption price
+1150|132|(5)|scheme,ciso|scheme|A redemption suspension may not exceed 28 business days unless re-authorized.|A suspension shall not exceed 28 business days, unless re-authorized by the Authority
+1150|138|(1)|ciso|reporting|Unit investment companies: monthly report of units issued and redeemed.|together with any material changes affecting issuance or redemptions on monthly basis
+1150|140|(1)|mm|conduct|At least one Authorized Participant of an ETF must be a Securities Market Maker.|provided that at least one Authorized Participant shall act as a Securities Market Maker
+1150|156|(2)|scheme,ciso|reporting|Compliance report at least twice a year.|shall provide the Authority a compliance report at least semi-annually
+1150|158|(2)|ciso|sanctions|Operator breaches: Birr 100,000 to 2,000,000.|may impose an administrative fine of 100,000 Birr to 2,000,000 Birr
+1150|158|(3)|custodian|sanctions|Custodian breaches: Birr 100,000 to 2,000,000.|Where a Custodian commits the violation under Sub-Article (1)
+1150|159|(1)|ciso|sanctions|Late public offer filings: Birr 1 to 3 million.|may impose an administrative fine of 1,000,000 Birr to 3,000,000 Birr
+1150|160|(1)|scheme,ciso|sanctions|Late ongoing disclosures: Birr 10,000 plus Birr 1,000 a day.|may impose an administrative fine of 10,000 Birr, together with an additional 1,000 Birr for each day of default
+1150|161|(1)|ciso|sanctions|Failing an Operator duty: Birr 10,000 to 100,000 plus Birr 1,000 to 10,000 a day.|may impose an administrative fine of 10,000 Birr to 100,000 Birr
+1150|167|(1)|scheme,ciso,custodian|sanctions|Late redemption payment: Birr 100,000 to 1,000,000 plus Birr 10,000 a day.|may impose an administrative fine of 100,000 Birr to 1,000,000 Birr, together with an additional 10,000 Birr for each day of default
+1150|170||scheme,ciso,custodian|sanctions|Any other breach: Birr 50,000 to 300,000.|the Authority may impose a fine of fifty thousand (50,000) Birr to three hundred thousand (300,000) Birr

@@ -1,0 +1,108 @@
+# Provider and topic definitions for tools/build.py.
+#   file:     output name in references/by-provider/
+#   cmsp:     true for capital market service providers under Directive 980/2024
+#   capital:  row label(s) in Directive 980/2024, Schedule One
+#   fee:      row label(s) in Directive 996/2024, Articles 5-7 (official spelling differs from 980)
+#   articles: the parts of each directive written for this provider
+#   note:     extra guidance shown at the top of the file
+providers:
+  broker:
+    {name: Securities Broker, file: securities-broker, cmsp: true, capital: [Securities Broker], fee: [Securities Broker],
+     articles: {980: [38-43, 170], 1009: [60, 63, 65-67]}}
+  dealer:
+    {name: Securities Dealer, file: securities-dealer, cmsp: true, capital: [Securities Dealer], fee: [Securities Dealer],
+     articles: {980: [38-43, 170], 1009: [60, 63, 65-67]}}
+  subbroker:
+    {name: Securities Digital Sub-Broker, file: securities-digital-sub-broker, cmsp: true, capital: [Securities Digital Sub-Broker], fee: [Securities Digital Sub-Broker],
+     articles: {980: [38-40, 44]}}
+  ib:
+    {name: Investment Bank, file: investment-bank, cmsp: true, capital: [Investment Bank (within a banking group), Investment Bank (not part of a banking group)],
+     fee: [Investment Bank (Within a Banking Group), Investment Bank (Not Part of a Banking Group)],
+     articles: {980: [45-51, 171], 1030: [33, 54-55, 66-72, 154-156]},
+     note: "The Transaction Advisor rules of Directive 1030/2024 apply only to an Investment Bank approved as a Transaction Advisor (Directive 1030/2024, Art. 2(53))."}
+  ia:
+    {name: Securities Investment Adviser, file: securities-investment-adviser, cmsp: true, capital: [Securities Investment Adviser (Corporate), Securities Investment Adviser (Individual)],
+     fee: [Securities Investment Advisor (Corporate), Securities Investment Advisor (Individual)],
+     articles: {980: [52, 54, 56, 57, 172], 1030: [33, 154-156]},
+     note: "Directive 996/2024 spells this license \"Securities Investment Advisor\". The Transaction Advisor rules of Directive 1030/2024 apply only to a company approved as a Transaction Advisor (Directive 1030/2024, Art. 2(53))."}
+  robo:
+    {name: Securities Robo Adviser, file: securities-robo-adviser, cmsp: true, capital: [Securities Robo Adviser], fee: [Securities Robo Adviser],
+     articles: {980: [52-54, 56, 58, 60, 172]}}
+  shariah:
+    {name: Securities Shariah Adviser, file: securities-shariah-adviser, cmsp: true, capital: [Securities Shariah Adviser (Corporate), Securities Shariah Adviser (Individual)],
+     fee: [Securities Sharia Adviser (Corporate), Securities Sharia Adviser (Individual)],
+     articles: {980: [52, 55-56, 59, 173], 1150: [68]},
+     note: "Directive 996/2024 spells this license \"Securities Sharia Adviser\"."}
+  ciso:
+    {name: Collective Investment Scheme Operator, file: collective-investment-scheme-operator, cmsp: true, capital: [Collective Investment Scheme Operator], fee: [Collective Investment Scheme Operator],
+     articles: {980: [61-67, 174], 1150: [42-56, 110, 138, 157-170]},
+     note: "The operator's license is under Directive 980/2024; running a scheme is under Directive 1150/2026. See also collective-investment-scheme.md."}
+  crowd:
+    {name: Crowdfunding Intermediary, file: crowdfunding-intermediary, cmsp: true, capital: [Crowdfunding Intermediary], fee: [Crowdfunding Intermediary],
+     articles: {980: [68-77, 176]}}
+  mm:
+    {name: Securities Market Maker, file: securities-market-maker, cmsp: true, capital: [Securities Market Maker], fee: [],
+     articles: {980: [88-93, 177], 1009: [36], 1150: [140, 142]},
+     note: "Directive 996/2024 sets no fee for this license type. Article 89(4) of Directive 980/2024 exempts applicants from its Articles 7, 8 and 9. A market maker must also hold a Securities Dealer license, so read securities-dealer.md too."}
+  custodian:
+    {name: Securities Custodian, file: securities-custodian, cmsp: true, capital: [Securities Custodian], fee: [Securities Custodian],
+     articles: {980: [13, 78-87, 175], 1150: [57-65, 111, 139]}}
+  pm:
+    {name: Securities Portfolio Manager, file: securities-portfolio-manager, cmsp: true, capital: [Securities Portfolio Manager], fee: [Securities Portfolio Manager],
+     articles: {980: [101-110, 179]}}
+  cra:
+    {name: Credit Rating Agency, file: credit-rating-agency, cmsp: true, capital: [Credit Rating Agency], fee: [Credit Rating Agency],
+     articles: {980: [94-100, 178], 1030: [22]},
+     note: "A foreign credit rating agency is exempt from Articles 7, 8 and 9 of Directive 980/2024 and follows Article 95(2) instead."}
+  appraisal:
+    {name: Securities Appraisal Firm, file: securities-appraisal-firm, cmsp: true, capital: [Securities Appraisal Firm], fee: [Securities Appraisal Firm],
+     articles: {980: [111-119, 180], 1150: [116-118]}}
+  ar:
+    {name: Appointed Representative, file: appointed-representative, cmsp: true, capital: [], fee: [Appointed Representative],
+     articles: {980: [34, 120-130, 155-157, 161]},
+     note: "Appointed Representatives are individuals sponsored by a licensed provider. The firm-level rules in capital-market-service-providers-common.md bind the sponsor. Qualification and experience requirements per role are in Directive 980/2024, Schedule Two."}
+  exchange:
+    {name: Securities or Derivatives Exchange, file: securities-exchange, articles: {1009: [1-56, 70-72], 1031: [1-31], 996: [9-11]},
+     note: "An exchange must also be recognized as a Self-Regulatory Organization; read self-regulatory-organization.md too."}
+  otc:
+    {name: Over-the-Counter Market, file: over-the-counter-market, articles: {1009: [1-10, 56-72], 996: [9-11]}}
+  csd:
+    {name: Securities Depository and Clearing Company, file: securities-depository, articles: {1047: [4-5, 7-9, 14-15, 17-20, 25, 27], 1031: [3], 996: [9-11]},
+     note: "This corpus has no directive on licensing a securities depository. It covers the depository's role in dematerialization, its fees, and its position as a Self-Regulatory Organization (Directive 1031/2024, Art. 3(2)). For licensing, say it is not covered and refer to ECMA."}
+  dmember:
+    {name: Securities Depository Member, file: securities-depository-member, articles: {1047: [2, 8-9, 19-24, 29]},
+     note: "A Securities Depository Member is an entity licensed or authorized by the Authority and appointed by the Securities Depository (Directive 1047/2025, Art. 2(8)). A broker, dealer, custodian or bank is bound by these rules only if it has been appointed as a member."}
+  sro:
+    {name: Self-Regulatory Organization, file: self-regulatory-organization, articles: {1031: [3-31]}}
+  issuer:
+    {name: Issuer of securities, file: issuer, articles: {1030: [3-8, 33-41, 45-65, 73-76, 135-158], 1047: [4, 6-7, 9-13, 16, 21-28], 996: [12-13]},
+     note: "Contents of a prospectus are in Directive 1030/2024, Chapter Four (Articles 77-134)."}
+  scheme:
+    {name: Collective Investment Scheme, file: collective-investment-scheme, articles: {1150: [4-41, 73-109, 113-155, 156-170], 996: [14]},
+     note: "For the licensed operator's own duties see collective-investment-scheme-operator.md."}
+
+topics:
+  licensing: {name: Licensing and registration, file: licensing}
+  capital: {name: "Capital, guarantees and liquidity", file: capital}
+  fees: {name: Fees, file: fees}
+  people: {name: Governance and required personnel, file: people-and-governance}
+  approvals: {name: Approvals and notifications, file: approvals-and-notifications}
+  reporting: {name: Reporting and disclosure deadlines, file: reporting-calendar}
+  records: {name: Record keeping, file: record-keeping}
+  clients: {name: Client money and assets, file: client-assets}
+  aml: {name: KYC and anti-money laundering, file: kyc-aml}
+  conduct: {name: Permitted activities and conduct, file: conduct}
+  offers: {name: Public offers and exemptions, file: public-offers}
+  demat: {name: Dematerialization of securities, file: dematerialization}
+  scheme: {name: Investment limits for schemes, file: scheme-investment-limits}
+  exit: {name: Leaving the market, file: exit}
+  sanctions: {name: Sanctions and appeals, file: sanctions}
+
+# Pointers added at the end of a topic file.
+topic_notes:
+  sanctions: "Fines for capital market service providers are set out offence by offence in [Directive No. 980/2024, Schedule Three](../directives/{980}#sch-3)."
+  capital: "Minimum capital for each service license is in [Directive No. 980/2024, Schedule One](../directives/{980}#sch-1)."
+  fees: "Fee schedules for service providers are in [Directive No. 996/2024, Articles 5 to 8](../directives/{996}#art-5)."
+  people: "Qualification, experience and skill requirements for each role are in [Directive No. 980/2024, Schedule Two](../directives/{980}#sch-2-table-2)."
+  aml: "The directives require compliance with the KYC Framework but do not contain it. The Framework itself is not in this corpus."
+  conduct: "The full Code of Conduct is [Directive No. 980/2024, Part Twenty](../directives/{980}#art-158) (Articles 158 to 180)."

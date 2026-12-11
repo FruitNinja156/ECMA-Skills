@@ -757,7 +757,7 @@ No Person shall sell, offer, or solicit the sale of Securities to the public wit
 
 (2) The persons responsible shall include:
 
-- a) the Issuer of the Securities to which the Prospectus relate$;
+- a) the Issuer of the Securities to which the Prospectus relates;
 
 - b) each person who is a member of the Board of Directors and named in the Prospectus as a Director or as having agreed to become a Director of that Company either immediately or at a future time;
 
@@ -872,7 +872,7 @@ Where the Authority is in doubt as to the veracity and accuracy of the informati
 
 (5) The final draft of the Registration Statement submitted to the Authority shall be accompanied by:
 
-- a) list indicating how the disclosure requirements of the Registration Statement and any additional requests by the Authority have been complied with; an
+- a) list indicating how the disclosure requirements of the Registration Statement and any additional requests by the Authority have been complied with; and
 
 - b) any other information requested by the Authority for review and approval.
 
@@ -1006,7 +1006,7 @@ Statement Information or documents prescribed as part of the Registration Statem
 
 (10) Advertisements disseminated to potential investors shall be amended where:
 
-- a) supplement to the . is subsequently published in accordance with Article 58 of this Directive, o
+- a) supplement to the . is subsequently published in accordance with Article 58 of this Directive, or
 
 - b) a significant new factor, material mistake, or material inaccuracy mentioned in the supplement renders the previously disseminated advertisement materially inaccurate or misleading.
 
@@ -1595,7 +1595,7 @@ The regulatory environment in which the Issuer operates its business, and the ke
 <a id="art-101"></a>
 #### Article 101 — Management and Board of Directors
 
-(1) A brief profile of each of the following persons shall be included in the Prospectus, including their full names, nationality, function in the issuer or group, educational qualifications, skills, and experience. for at least the preceding five years, relevant business interests and activities, and any other information the Authority may require from time to time:
+(1) A brief profile of each of the following persons shall be included in the Prospectus, including their full names, nationality, function in the issuer or group, educational qualifications, skills, and experience, for at least the preceding five years, relevant business interests and activities, and any other information the Authority may require from time to time:
 
 - a) the Board of Directors, alternate Directors, and proposed Directors of the Issuer, including the date of appointment and expiration of the current term of office of members of the Board of Directors and the period during which the person has served in that office;
 
@@ -1942,7 +1942,7 @@ The following information regarding the terms and conditions of the Offer of Sec
 
 (3) The risk factors shall be presented in a clear, focused, and concise form, and the presentation of risk factors across categories (depending on their nature) should aid investors in navigating the section.
 
-- a) Categories should be identified through the use of appropriate headings. The number of categories must be proportionate to the size and complexity of the transaction and t risk to the Issuer and its subsidiaries or guarantor in the case of a Debt Security, wh¢r relevant. Categories should be further divided into sub-categories in cases where sub-categorization can be justified on the basis of the particular Prospectus, but not if there is no obvious need for subcategories and it compromises comprehensibility.
+- a) Categories should be identified through the use of appropriate headings. The number of categories must be proportionate to the size and complexity of the transaction and t risk to the Issuer and its subsidiaries or guarantor in the case of a Debt Security, where relevant. Categories should be further divided into sub-categories in cases where sub-categorization can be justified on the basis of the particular Prospectus, but not if there is no obvious need for subcategories and it compromises comprehensibility.
 
 - b) In each category, the most material risks, considering the negative impact on the Issuer, the Securities and the Offer, and the probability of such risk materializing shall be set out first followed by other risks.
 
@@ -2116,7 +2116,7 @@ A Prospectus relating to an offer by a Preferred Right of Subscription shall be 
 
 (2) The matters which require disclosure include:
 
-- a) Matters relating to management and corporate governance such as} 5
+- a) Matters relating to management and corporate governance such as:
 
   - i) appointment, resignation, dismissal or death of a member of the Board of Directors or key management or personnel;
 
@@ -2160,9 +2160,7 @@ A Prospectus relating to an offer by a Preferred Right of Subscription shall be 
 
 - e) matters pertaining to the External Auditors or financial statements of the Issuer, such as:
 
-  - i) changes to the Issuer’s External Auditor and the reasons for such changes; or
-
-  - iii) changes in significant accounting practices;
+  - i) changes to the Issuer’s External Auditor and the reasons for such changes; or ili, changes in significant accounting practices;
 
 - f) matters pertaining to the Issuer’s capital structure and ownership, including but not limited to:
 
@@ -2300,7 +2298,7 @@ A Prospectus relating to an offer by a Preferred Right of Subscription shall be 
 
 - h) any other information the Authority may require from time to time.
 
-(4) The Issuer shall provide an Internal Control report from the Board of Directors and the External Auditor in accordance with the standard it has adopted and applicable to the Issuer; or explicitly state in its Annual Report tHat these reports have not been provided, indicating the reasons why it has not been provide ee they
+(4) The Issuer shall provide an Internal Control report from the Board of Directors and the External Auditor in accordance with the standard it has adopted and applicable to the Issuer; or explicitly state in its Annual Report tHat these reports have not been provided, indicating the reasons why it has not been provided.
 
 (5) The Issuer shall provide a corporate governance report from the Board of Directors which provides information on the Issuer’s corporate governance arrangements in accordance with the standards it has adopted and applicable to the Issuer addressing matters including:
 
@@ -2446,7 +2444,7 @@ The Authority shall have powers to impose any or a combination of the following 
 <a id="art-154"></a>
 #### Article 154 — Unauthorized Publication
 
-(1) Unauthorized publications in relation to the Public Offer of securities shall be|prohibited.
+(1) Unauthorized publications in relation to the Public Offer of securities shall be prohibited.
 
 (2) Unauthorized publications in this regard include, but are not limited to, the following:
 
@@ -2559,7 +2557,7 @@ No law or customary practice inconsistent with this Directive shall have an effe
 
 This Directive shall come into force on the date of its registration with the Ministry of Justice and its uploading on the official website of the Authority.
 
-DONE IN ADDIS ABABA ON THE 13" DAY OF NOVEMBER 2(24  
+DONE IN ADDIS ABABA ON THE 13th DAY OF NOVEMBER 2024  
 HANA TEHELKU  
 DIRECTOR GENERAL  
 ETHIOPIAN CAPITAL MARKET AUTHORITY

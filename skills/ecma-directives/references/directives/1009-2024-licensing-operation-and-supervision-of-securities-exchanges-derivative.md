@@ -63,7 +63,7 @@ In this Directive, unless the context otherwise requires:
 
 (8) “Calendar Days” means consecutive days including Saturdays, Sundays and public holidays in Ethiopia.
 
-(9) "Co-location" means an agreement to place automated trading systems or arrangements near or next to the Exchange's trading platform or system: ~ "oe
+(9) "Co-location" means an agreement to place automated trading systems or arrangements near or next to the Exchange's trading platform or system:
 
 (10) "Direct Electronic Access" means any type of electronic connection to a Securities Exchange that allows the client of the Exchange members to place, buy, or sell orders for securities with limited intervention of such member.
 
@@ -130,7 +130,9 @@ The documents required shall include the following information:
 
 - a) a corporate or organizational structure chart;
 
-- b) details on the ownership/shareholder of the Applicant; and ¢c) details of the proposed Board of directors and senior management.
+- b) details on the ownership/shareholder of the Applicant; and
+
+- c) details of the proposed Board of directors and senior management.
 
 (4) Information on the business operations and activities:
 
@@ -144,7 +146,7 @@ The documents required shall include the following information:
 
 - a) the information necessary to evidence compliance with the requirements for an Exchange license or an Over-The-Counter Market license as set out in this Directive; and
 
-- b) ifthe application is submitted on behalf of Licensed Securities Exchange to obtain a license for purposes of undertaking or providing new or additional activities and services, provide all the relevant details of such activity or service to enable assessment under the requirements of the relevant Directive.
+- b) if the application is submitted on behalf of Licensed Securities Exchange to obtain a license for purposes of undertaking or providing new or additional activities and services, provide all the relevant details of such activity or service to enable assessment under the requirements of the relevant Directive.
 
 (6) Any other documents required by the Authority
 
@@ -223,7 +225,7 @@ Every Applicant shall pay fees as specified in the Authority's Fee Directive.
 
 - b) demonstrate that it can carry out its functions as a Self-Regulatory Organization in accordance with Part Three of the Proclamation and the directives issued thereunder.
 
-(2) The Applicant, upon fulfilling the provisions set out in the Proclamation and_ this Directive, shall be granted an Exchange License for the purposes of establishing or operating a Securities Exchange or a Derivatives Exchange.
+(2) The Applicant, upon fulfilling the provisions set out in the Proclamation and this Directive, shall be granted an Exchange License for the purposes of establishing or operating a Securities Exchange or a Derivatives Exchange.
 
 (3) Upon granting an Exchange License and in accordance with Article 23 of the Proclamation:
 
@@ -244,7 +246,7 @@ Every Applicant shall pay fees as specified in the Authority's Fee Directive.
 
 - c) sufficient and appropriate human resources and technological skills;
 
-- d) appropriate trading infrastructure, technology, and-systems;
+- d) appropriate trading infrastructure, technology, and systems;
 
 - e) adequate and effective operational policies, and procedures;
 
@@ -273,7 +275,7 @@ Every Applicant shall pay fees as specified in the Authority's Fee Directive.
 
 (5) The Exchange shall maintain capital consisting of cash or Liquid Assets which are sufficient:
 
-- a) to enable the Exchange to carry on its current and proposed operations and activities including its operational costs and any capital expenditure?
+- a) to enable the Exchange to carry on its current and proposed operations and activities including its operational costs and any capital expenditure;
 
 - b) to cover a forward-looking period of at least one year taking into account the risk scenarios assessed: and
 
@@ -345,7 +347,7 @@ The Exchange shall not execute trade orders using its own capital whether held a
 
 The Authority may object the appointment of the Chief Executive Officer if:
 
-(1) the appointee does not possess the appropriate qualifications. knowledge, skills, and experience to manage the Exchange; or
+(1) the appointee does not possess the appropriate qualifications, knowledge, skills, and experience to manage the Exchange; or
 
 (2) the appointee fails to meet the Fit and Proper requirements set out in the Authority's Directive for Recognition of Self-Regulatory Organizations.
 
@@ -356,7 +358,7 @@ The Authority may object the appointment of the Chief Executive Officer if:
 
 (2) Notwithstanding the job title or designation used by the Exchange, the personnel responsible for the oversight and management of technology related matters of the Exchange and of matters pertaining to listing and de-listing of securities shall be identified as Senior Personnel as per sub-article (1) of this Article.
 
-(3) Personnel identified as a Senior Personnel of the Exchange Shall?
+(3) Personnel identified as a Senior Personnel of the Exchange shall:
 
 - a) possess the appropriate qualifications, knowledge, skills and experience; and
 
@@ -386,11 +388,11 @@ The Authority may object the appointment of the Chief Executive Officer if:
 
 (1) The Exchange shall adopt a sound risk management framework for the comprehensive management and oversight of the risks related to the Exchange.
 
-(2) The adequacy and effectiveness of the risk management arrangements implemented by the Exchange shall be assessed within the framework of the specific;requirements set out in this Directive, and as part of the ongoing obligations and supervisory arrangements of the Exchange as set out in this Directive.
+(2) The adequacy and effectiveness of the risk management arrangements implemented by the Exchange shall be assessed within the framework of the specific requirements set out in this Directive, and as part of the ongoing obligations and supervisory arrangements of the Exchange as set out in this Directive.
 
 (3) The Exchange shall have a risk and compliance unit responsible for independent oversight of the Exchange.
 
-(4) ‘The responsibilities of the risk and compliance unit includes the following:
+(4) The responsibilities of the risk and compliance unit includes the following:
 
 - a) oversight of the Exchange's implementation and adherence of the requirements and obligations as set out in the Proclamation and this Directive; and
 
@@ -417,7 +419,7 @@ The Authority may object the appointment of the Chief Executive Officer if:
 
 (1) The Exchange may outsource the execution of one or more tasks to a third-party service provider provided that the outsourcing:
 
-- a) does not result in any restriction onto the responsibility of the Exchange towards the Authority;
+- a) does not result in any restriction on to the responsibility of the Exchange towards the Authority;
 
 - b) does not result in the delegation of responsibilities of the senior management of the Exchange;
 
@@ -504,7 +506,7 @@ The Authority may object the appointment of the Chief Executive Officer if:
 <a id="art-26"></a>
 #### Article 26 — Trading Platforms or Systems-Capabilities
 
-(1) Without prejudice to Article'33(1) and (2) of the Proclamation, the Exchange shall temporarily halt or constrain trading if there is a significant price movement in securities on the market during a short period and, in exceptional cases, shall cancel, vary, or correct any transaction.
+(1) Without prejudice to Article 33(1) and (2) of the Proclamation, the Exchange shall temporarily halt or constrain trading if there is a significant price movement in securities on the market during a short period and, in exceptional cases, shall cancel, vary, or correct any transaction.
 
 (2) The Exchange shall have in place effective systems, procedures, and arrangements to address disorderly trading conditions, and for these purposes, the Exchange shall be able to:
 
@@ -518,13 +520,13 @@ The Authority may object the appointment of the Chief Executive Officer if:
 
 (3) For purposes of sub-article (2) of this Article, the Exchange shall:
 
-- a) ensure that the parameters for halting trading are appropriately calibrated in a way that it takes into account the liquidity of different asset classes and sub-classes. the nature of the market model and the types of users, and is sufficient to avoid significant disruptions to the orderliness of trading;
+- a) ensure that the parameters for halting trading are appropriately calibrated in a way that it takes into account the liquidity of different asset classes and sub-classes, the nature of the market model and the types of users, and is sufficient to avoid significant disruptions to the orderliness of trading;
 
 - b) provide the parameters for halting trading to the Authority and any material changes to those parameters in a consistent and comparable manner: and
 
 - c) obtain prior written approval of the Authority to establish or modify the parameters for halting trading, or actually halt or constrain trading.
 
-(4) The Exchange shall be able to identify orders generated by Algorithmic Trading, the different algorithms used-for the creation of orders, and the relevant persons initiating those orders, and such information shall be made available to the Authority upon request.
+(4) The Exchange shall be able to identify orders generated by Algorithmic Trading, the different algorithms used for the creation of orders, and the relevant persons initiating those orders, and such information shall be made available to the Authority upon request.
 
 <a id="art-27"></a>
 #### Article 27 — Trading Platform or System: Conditions for Use
@@ -556,11 +558,11 @@ The Authority may object the appointment of the Chief Executive Officer if:
 
 - a) to implement appropriate arrangements and systems to identify significant risks to its operation; and
 
-- b) to manage and ‘mitigate effectively the risks to which it is exposed.
+- b) to manage and mitigate effectively the risks to which it is exposed.
 
 (2) The Exchange shall:
 
-- a) implement robust arrangements fora sound management of its technical operations, which includes establishing effective contingency plans to address potential system disruptions; and
+- a) implement robust arrangements for a sound management of its technical operations, which includes establishing effective contingency plans to address potential system disruptions; and
 
 - b) have effective arrangements to facilitate the efficient and timely finalization of the transactions executed under its systems.
 
@@ -585,7 +587,7 @@ The Authority may object the appointment of the Chief Executive Officer if:
 
 - a) request information on the business organizational arrangements, systems, and trading controls of any member or user of Sponsored Access;
 
-- b) suspend access to the trading system at the initiative of the Exchange itself, when requested by a member, the Securities Depository and Clearing Company or the Authorized Central Securities Depository if so provided in their rules, or when ordered by the Authority; , oY 9
+- b) suspend access to the trading system at the initiative of the Exchange itself, when requested by a member, the Securities Depository and Clearing Company or the Authorized Central Securities Depository if so provided in their rules, or when ordered by the Authority;
 
 - c) operate a halt functionality to cancel unexecuted orders submitted by a member or by a user of Sponsored Access under the following circumstances:
 
@@ -617,7 +619,7 @@ The Authority may object the appointment of the Chief Executive Officer if:
 
   - iii) reporting and transparency obligations;
 
-  - iv) dispute resolution procedures; and 2 \ / *
+  - iv) dispute resolution procedures; and
 
   - v) measures to minimize erroneous trades.
 
@@ -670,7 +672,7 @@ The Authority may object the appointment of the Chief Executive Officer if:
 
 (3) The Exchange shall ensure that:
 
-- a) mechanisms to halt or constrain trading are tested before implementation and periodically thereafter when the capacity and performance of trading systems are reviewed; oP
+- a) mechanisms to halt or constrain trading are tested before implementation and periodically thereafter when the capacity and performance of trading systems are reviewed;
 
 - b) technology and skilled human resources are allocated to deal with design, maintenance, and monitoring the mechanisms implemented to halt or constrain trading; and
 
@@ -726,7 +728,7 @@ The Authority may object the appointment of the Chief Executive Officer if:
 
 (3) The agreements made under sub-article (1) of this Article shall:
 
-- a) require the members to post firm quotes at competitive prices with the result of providing liquidity to the market on a_regular and predictable basis, where such a requirement is appropriate to the nature and scale of the trading on that trading platform or system; and ii — fn
+- a) require the members to post firm quotes at competitive prices with the result of providing liquidity to the market on a regular and predictable basis, where such a requirement is appropriate to the nature and scale of the trading on that trading platform or system; and
 
 - b) specify at least the following:
 
@@ -743,7 +745,7 @@ The Authority may object the appointment of the Chief Executive Officer if:
 
 (1) The Exchange shall ensure that:
 
-- a) its fee structure, including trade execution fees, ancillary fees, and’ any rebates, are transparent, fair, and non-discriminatory;
+- a) its fee structure, including trade execution fees, ancillary fees, and any rebates, are transparent, fair, and non-discriminatory;
 
 - b) it does not create incentives to place, modify, or cancel orders or to execute transactions in a way that contributes to disorderly trading conditions or market abuse; and
 
@@ -780,7 +782,7 @@ The Exchange shall ensure that it has mechanisms in place to protect the data an
 <a id="art-40"></a>
 #### Article 40 — Business Continuity
 
-(1) The Exchange shall establish.a=business continuity plan to implement effective business continuity procedures and arrangements and shall have an appropriate back-up site.
+(1) The Exchange shall establish a business continuity plan to implement effective business continuity procedures and arrangements and shall have an appropriate back-up site.
 
 (2) The business continuity plan shall contain detailed procedures and arrangements for handling disruptive incidents including where critical operational functions become unavailable; procedures for relocating the trading system to a back-up site and operating the trading system from that site; and arrangements to back-up critical business data.
 
@@ -854,7 +856,7 @@ The Exchange shall ensure that it has mechanisms in place to protect the data an
 
 - d) is supported by staff with sufficient knowledge.
 
-(4) The Exchange shall: f
+(4) The Exchange shall:
 
 - a) ensure effective separation of the testing environment from the main trading facilities for the conformance testing;
 
@@ -882,7 +884,7 @@ The Exchange shall ensure that it has mechanisms in place to protect the data an
 
 (2) An Exchange shall make Rules relating to matters for which it has regulatory or supervisory functions.
 
-(3) The Rules under sub-article (2) of this Article include Rules on sanctions and disciplinary powers to be exercised in connection with the function delegated to it, procedures for dispute resolution, and procedures’ to. address potential conflict of interest and cooperate with the Authority to investigate and enforce laws and regulations; and Rules governing or relating to Listing Requirements.
+(3) The Rules under sub-article (2) of this Article include Rules on sanctions and disciplinary powers to be exercised in connection with the function delegated to it, procedures for dispute resolution, and procedures to address potential conflict of interest and cooperate with the Authority to investigate and enforce laws and regulations; and Rules governing or relating to Listing Requirements.
 
 <a id="art-45"></a>
 #### Article 45 — Membership Rules
@@ -914,7 +916,7 @@ The Exchange shall ensure that it has mechanisms in place to protect the data an
 
 - a) the legal and regulatory requirements;
 
-- b) rules relating to transactions-on the market or market segment; and
+- b) rules relating to transactions on the market or market segment; and
 
 - c) the rules and procedures for the clearing and settlement of transactions concluded on the trading platform or system.
 
@@ -935,7 +937,7 @@ The Exchange shall ensure that it has mechanisms in place to protect the data an
 
 (4) The Exchange shall set appropriate standards regarding technology, risk controls and thresholds on trading through Direct Electronic Access and shall distinguish, and if necessary, stop orders or trading by a person using Direct Electronic Access separately from other orders or trading by the member.
 
-(5) The Exchange shall require a legally binding contract between the member and his client for the provision of Direct Electronic Access and shall have arrangements in place to suspend or terminate the provision of Direct Electronic Access by a member to a client in the case of non-compliance-with this-Article.
+(5) The Exchange shall require a legally binding contract between the member and his client for the provision of Direct Electronic Access and shall have arrangements in place to suspend or terminate the provision of Direct Electronic Access by a member to a client in the case of non-compliance with this Article.
 
 <a id="art-48"></a>
 #### Article 48 — Trading Rules
@@ -966,7 +968,7 @@ The Exchange shall ensure that its Rules on co-location services are transparent
 
 - a) verify that an issuer of securities seeking permission to list or deal in securities on its trading platform or system meets and complies with the Rules established by the Exchange, and
 
-- b) regularly review the-issuer’s ongoing compliance with such Rules.
+- b) regularly review the issuer’s ongoing compliance with such Rules.
 
 (5) Notwithstanding the verification undertaken in accordance with sub-article (4) of this Article, the Exchange shall:
 
@@ -992,7 +994,7 @@ The Exchange shall ensure that its Rules on co-location services are transparent
 
 (2) The Exchange shall monitor orders sent, including cancellations, and the transactions undertaken by its members to identify:
 
-- a) infringements of the Rules of the Exchange; ff Zs OP!
+- a) infringements of the Rules of the Exchange;
 
 - b) disorderly trading conditions;
 
@@ -1036,7 +1038,7 @@ The Exchange shall inform the Authority immediately of any disciplinary action i
 
 - i) evidence of compliance with business continuity arrangements under Article 40;
 
-- j) the list of members or participants and the membership risk assessment under Article
+- j) the list of members or participants and the membership risk assessment under Article 41;
 
 - k) any changes or updates to the Rules of the Exchange under Article 44; and
 
@@ -1133,7 +1135,7 @@ The Exchange shall inform the Authority immediately of any disciplinary action i
 
 (4) The amount of capital reflected in the Memorandum of Association, as applicable, and the Commercial Registration Certificate, shall equal or exceed the minimum capital required pursuant to this Article.
 
-(5) The Over-the-Counter Market shall maintain capital consisting of cash or Liquid Assets which are sufficient;\oP'"" ©
+(5) The Over-the-Counter Market shall maintain capital consisting of cash or Liquid Assets which are sufficient;'"" ©
 
 - a) to enable it to carry on its current and proposed operations and activities, including its operational costs and any capital expenditure;
 
@@ -1165,7 +1167,7 @@ An Over-The-Counter Market License obtained pursuant to this Directive shall spe
 
 - b) persons or category of persons specifically approved by the Authority to buy, sell or deal in securities in relevant market.
 
-(2) The Over-the-Counter Market shall-maintain a list of Registered Persons and update such list as appropriate. //.”
+(2) The Over-the-Counter Market shall maintain a list of Registered Persons and update such list as appropriate.
 
 (3) The Registered Persons shall incorporate in their customer agreements and in the pro-forma agreement between and among themselves, provisions for the settlement of disputes as set out in Article 111 of the Proclamation.
 
@@ -1192,7 +1194,7 @@ An Over-The-Counter Market License obtained pursuant to this Directive shall spe
 
   - i) how a person may participate in the Quotation System;
 
-  - ii) how a person accepted to participate in the: system ‘may submit a quotation for publication; ui ff <N\/
+  - ii) how a person accepted to participate in the system may submit a quotation for publication;
 
   - iii) how a person accepted to participate in the system may view the quotation of other participants and act as a counterparty to a published quote;
 
@@ -1245,7 +1247,7 @@ An Over-The-Counter Market License obtained pursuant to this Directive shall spe
 
 (1) The Over-the-Counter Market shall have internal rules and procedures for buying, selling or dealing in Derivatives or Derivative Contracts or Eligible Contracts including Repurchase Agreements, if relevant. Such internal rules and procedures, and any amendments thereto, shall require the approval of the Authority prior to having force or effect.
 
-(2) Any contract purchased or sold in the Over -the-Counter Market shall be structured to enable orderly and accurate pricing and shall have effective settlement procedures.
+(2) Any contract purchased or sold in the Over-the-Counter Market shall be structured to enable orderly and accurate pricing and shall have effective settlement procedures.
 
 <a id="art-65"></a>
 #### Article 65 — Information Required Prior to Quotation
@@ -1276,7 +1278,7 @@ An Over-The-Counter Market License obtained pursuant to this Directive shall spe
 <a id="art-67"></a>
 #### Article 67 — Disclosure of fees
 
-(1) A Registered Person shall not execute a transaction in an Over -the -Counter Market unless the various fees involved in effecting such transaction have been disclosed and explained to the customer and the customer has agreed to such fees.
+(1) A Registered Person shall not execute a transaction in an Over-the-Counter Market unless the various fees involved in effecting such transaction have been disclosed and explained to the customer and the customer has agreed to such fees.
 
 (2) The transaction fees shall be presented in the form of a confirmation advice and in a clear and understandable manner.
 
@@ -1306,7 +1308,7 @@ An Over-The-Counter Market License obtained pursuant to this Directive shall spe
 
 - a) be submitted at least three (3) months prior to the proposed effective date of relinquishment; and
 
-- b) include a Board of Directors resolution approving the decision to relinquish the license and a special resolution of the shareholders in a general meeting approving the decision of the Board of Directors to exit the market. y =
+- b) include a Board of Directors resolution approving the decision to relinquish the license and a special resolution of the shareholders in a general meeting approving the decision of the Board of Directors to exit the market.
 
 (4) Following the effective date of the relinquishment, dealing in securities shall not be permitted on the Over-the-Counter Market which relinquished the license.
 
@@ -1328,7 +1330,7 @@ No Directive or customary practice inconsistent with this Directive shall have a
 
 This Directive shall come into force on the date of its registration with the Ministry of Justice and its uploading on the official website of the Authority.
 
-DONE IN ADDIS ABABA ON THE 16" DAY OF JULY 2024  
+DONE IN ADDIS ABABA ON THE 16th DAY OF JULY 2024  
 DR. BROOK TAYE  
 DIRECTOR GENERAL  
 ETHIOPIAN CAPITAL MARKET AUTHORITY

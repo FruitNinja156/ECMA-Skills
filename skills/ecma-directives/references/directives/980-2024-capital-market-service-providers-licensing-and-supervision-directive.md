@@ -269,7 +269,7 @@ The following have been designated by the Authority as Capital Market Service Pr
 
 - e) Board resolution or Partners’ approval relating to the decision to obtain the Services License;
 
-- f) List of individuals and entities with significant influence in the applicant business organization; A Business Plan which shall contain corporate profile of the applicant; the Business Strategy and Objectives of the applicant stating the long term objectives of the business organization and services to be rendered; Board charter of the applicant, where applicable; Address of the applicant’s registered ~~. office and proposed Head Office (if different from its registered office); and any other office the applicant intends to operate from Organogram of the applicant Clearly delineating the reporting lines.;
+- f) List of individuals and entities with significant influence in the applicant business organization; A Business Plan which shall contain corporate profile of the applicant; the Business Strategy and Objectives of the applicant stating the long term objectives of the business organization and services to be rendered; Board charter of the applicant, where applicable; Address of the applicant’s registered  office and proposed Head Office (if different from its registered office); and any other office the applicant intends to operate from Organogram of the applicant Clearly delineating the reporting lines.;
 
 - g) Undertaking by the applicant and its proposed Appointed Representatives that it will comply with the Code of Conduct for Capital Market Service Providers, their Employees and Persons with Significant Influence and other capital market laws and Directives;
 
@@ -319,7 +319,7 @@ The following have been designated by the Authority as Capital Market Service Pr
 
 - i) Evidence of compliance with any other regulatory and supervisory requirements specified by the Authority in this Directive or any other law as may be in effect at the time of filing the application;
 
-- j) A Business Plan which shall contain the Business Strategy and Objectives of the applicant stating the long-term objectives of the individual and services to be
+- j) A Business Plan which shall contain the Business Strategy and Objectives of the applicant stating the long-term objectives of the individual and services to be rendered;
 
 - k) Applicant's home address, work address and any other office the applicant intends to operate from; and
 
@@ -329,7 +329,7 @@ The following have been designated by the Authority as Capital Market Service Pr
 
 (4) An applicant that is a share company or a private limited company shall be required to have a Board of Directors that will be responsible for its governance in line with the provisions of Article 15(4) of this Directive.
 
-(5) All questions on the application form(s) shall be answered truthfully and correctly, and an undertaking to this effect sworn by the Company Secretary or General Manager of @ corporate applicant, or by the individual applicant. This shall be provided as part of the application process.
+(5) All questions on the application form(s) shall be answered truthfully and correctly, and an undertaking to this effect sworn by the Company Secretary or General Manager of a corporate applicant, or by the individual applicant. This shall be provided as part of the application process.
 
 (6) The individual applicant or a business organization's proposed Appointed Representatives may be required to undergo an interview session with representatives of the Authority.
 
@@ -472,7 +472,7 @@ Every applicant for a Services License shall pay such fees and, in such manner, 
 
 - c) Ensure that instructions carried out on the nominee accounts are done only in accordance with clients’ instructions: and
 
-- a) Accept responsibility to its clients for the nominees appointed in writing.
+- d) Accept responsibility to its clients for the nominees appointed in writing.
 
 <a id="art-14"></a>
 #### Article 14 — Capital Requirement
@@ -582,9 +582,9 @@ Every applicant for a Services License shall pay such fees and, in such manner, 
 
 - a) give the Authority not less than thirty (30) calendar days’ notice of its intention to close or relocate the branch office with reasons; and
 
-- b) provide evidence that its clients and the public have been given a minimum of ==thirty (30) calendar days’ notice of its intention to close or relocate its office. ‘Notifications shall be made via the electronic mail addresses of clients, publication on the website of the Capital Market Service Provider, and publications in two (2) physical newspapers (one (1) in Amharic and one (1) in English) of wide circulation in Ethiopia.
+- b) provide evidence that its clients and the public have been given a minimum of  thirty (30) calendar days’ notice of its intention to close or relocate its office. Notifications shall be made via the electronic mail addresses of clients, publication on the website of the Capital Market Service Provider, and publications in two (2) physical newspapers (one (1) in Amharic and one (1) in English) of wide circulation in Ethiopia.
 
-(4) — All branch offices of a Capital Market Service Provider shall be managed by an Appointed Representative.
+(4) All branch offices of a Capital Market Service Provider shall be managed by an Appointed Representative.
 
 (5) All Capital Market Service Providers shall display, in a conspicuous place, the Services License issued by the Authority in their head offices and branches.
 
@@ -609,7 +609,7 @@ Every applicant for a Services License shall pay such fees and, in such manner, 
 
 (5) A Capital Market Service Provider shall maintain proper and adequate records of all its transactions and provide the Authority with information regarding how and where the books of account, records and documents are kept.
 
-(6) A Capital Market Service Provider shall maintain the records, books and accounts for ten (10) years from the day of preparation thereof, or until any dispute between the Capital Market Service Provider and a client is resolved, whichever is later, during which they should be _ available for review upon request.
+(6) A Capital Market Service Provider shall maintain the records, books and accounts for ten (10) years from the day of preparation thereof, or until any dispute between the Capital Market Service Provider and a client is resolved, whichever is later, during which they should be available for review upon request.
 
 <a id="art-21"></a>
 #### Article 21 — Know Your Customer (KYC)
@@ -640,7 +640,7 @@ Every Capital Market Service Provider shall ensure compliance with the provision
 
 (1) A Capital Market Service Provider and its employees shall report to the Authority any violations of this Directive within twenty-four (24) hours of becoming aware of such violation and propose the appropriate remedy thereto.
 
-(2) ‘A Capital Market Service Provider shall:
+(2) A Capital Market Service Provider shall:
 
 - a) Within twenty-four (24) hours, disclose to the Authority any dealings in a security valued above the threshold set on executed single deal or multiple deals on behalf of its clients; and
 
@@ -671,7 +671,7 @@ Every Capital Market Service Provider shall ensure compliance with the provision
 
 - c) Any other periodic report within the period stipulated may be required by the Authority.
 
-(2) The Audited Financial Statements shall include an opinion from an external auditor ~~approved by the Authority, reporting on the following where applicable:
+(2) The Audited Financial Statements shall include an opinion from an external auditor  approved by the Authority, reporting on the following where applicable:
 
 - a) Whether the minimum capital has been maintained during its financial year;
 
@@ -885,7 +885,7 @@ A Capital Market Service Provider which is not satisfied with the decision of th
 
 (3) The Capital Market Service Provider pursuant to Sub-Article (1) of this Article shall:
 
-- a) Inthe case of a share company or private limited company:
+- a) In the case of a share company or private limited company:
 
   - i) provide a Board resolution approving the decision of the Capital Market Service Provider to exit the market or relinquish its Services License; and
 
@@ -1009,7 +1009,7 @@ Securities Brokers and Securities Dealers shall, in addition to the provisions o
 
 - g) Transfer to the client's target Securities Broker or Dealer or to the succeeding Securities Broker or Dealer, the schedule prepared by the Securities Broker pursuant to Sub-Article (1) (e) of this Article; and
 
-- h) Ensure a seamless transfer of all the required documents pertaining to its “ss. clients’ accounts and assets to the succeeding Securities Broker.
+- h) Ensure a seamless transfer of all the required documents pertaining to its clients’ accounts and assets to the succeeding Securities Broker.
 
 (2) The Securities Broker shall be required to notify the Central Securities Depository of its intention to exit the market. Such notice shall be accompanied by the application filed with the Authority.
 
@@ -1036,7 +1036,7 @@ Securities Brokers and Securities Dealers shall, in addition to the provisions o
 
 (5) The Sponsoring Securities Broker or Securities Dealer and the Securities Digital Sub-Broker shall be jointly and severally liable for the action or inactions of the Securities Digital Sub-Broker, including the actions or inactions of the Securities Digital Sub-Broker’s Appointed Representatives and employees.
 
-(6) Where the agreement referenced in Article 39 (2) of this Directive is to be = terminated the Sponsoring Securities Broker or Securities Dealer and the Digital Sub-Broker shall, not later than ten (10) business days prior to the effective date of the termination, notify the Authority and clients in writing of the termination, setting
+(6) Where the agreement referenced in Article 39 (2) of this Directive is to be  terminated the Sponsoring Securities Broker or Securities Dealer and the Digital Sub-Broker shall, not later than ten (10) business days prior to the effective date of the termination, notify the Authority and clients in writing of the termination, setting
 
 - a) the reasons for the termination; and
 
@@ -1213,7 +1213,9 @@ In addition to the requirements specified under Article 7 (1) of this Directive 
 
 - c) ensure that the applicable Shariah rulings, principles and concepts endorsed by the applicable body in Ethiopia are complied with: and
 
-- d) apply ijtihad (intellectual reasoning) to ensure all aspects relating to the Islamic capital market Securities follow Shariah principles. (2). Except otherwise stated in this Directive, Securities Shariah Advisers shall not;
+- d) apply ijtihad (intellectual reasoning) to ensure all aspects relating to the Islamic capital market Securities follow Shariah principles.
+
+(2) Except otherwise stated in this Directive, Securities Shariah Advisers shall not:
 
 - a) Engage in the maintenance or management of investors’ funds; or
 
@@ -1638,7 +1640,7 @@ A Securities Custodian who intends to use a nominee account shall comply with th
 
 - g) Transfer to the client's target Securities Custodian or the succeeding Securities Custodian, the schedule prepared by the Securities Custodian pursuant to Sub- Article (1) (e) of this Article; and
 
-- h) Ensure a seamless transfer of all the required documents pertaining to its ‘'<. clients’ accounts and assets to the succeeding Securities Custodian.
+- h) Ensure a seamless transfer of all the required documents pertaining to its clients’ accounts and assets to the succeeding Securities Custodian.
 
 (2) The Securities Custodian shall be required to notify the Central Securities Depository of its intention to exit the market. Such notice shall accompany the application filed with the Authority.
 
@@ -1754,7 +1756,9 @@ Securities Market Makers shall not be required to contribute to the Compensation
 
   - v) profile of the foreign credit rating agency and its equivalent of Senior Executive Officers;
 
-  - vi) sample of the standard contract between the applicant and its clients for credit rating services; and vii.any other document or information as may be specified by the Authority from time to time.
+  - vi) sample of the standard contract between the applicant and its clients for credit rating services; and
+
+  - vii) any other document or information as may be specified by the Authority from time to time.
 
 - c) The applicable regulatory authority referenced in Sub-Article (2) (b) (iii) of this Article shall have established a regulatory and supervisory framework in accordance with the principles of and standards set out by the International Organization of Securities Commissions (IOSCO).
 
@@ -1774,7 +1778,9 @@ A Credit Rating Agency shall not rate a security issued by any of the following:
 
 (1) Its promoters and shareholders:
 
-(2) A debtor of its promoters and shareholders; or (3). An associate. or subsidiary of its promoters and shareholders.
+(2) A debtor of its promoters and shareholders; or
+
+(3) An associate or subsidiary of its promoters and shareholders.
 
 <a id="art-98"></a>
 #### Article 98 — Credit Rating Services Contract
@@ -1838,13 +1844,11 @@ A Securities Portfolio Manager shall perform the following functions:
 (5) Other activities as defined by the Authority from time to time.
 
 <a id="art-104"></a>
-#### Article 104 — Securities Portfolio Managers Providing Advisory Services through Digital
-
-Channels
+#### Article 104 — Securities Portfolio Managers Providing Advisory Services through Digital Channels
 
 (1) A Securities Portfolio Manager that intends to provide automated investment advisory services via digital channels shall be required to comply with the stipulated requirements for Securities Robo Advisers as contained under this Directive, and any other Directives or instruments issued by the Authority from time to time.
 
-(2) Where a Securities Portfolio Manager does not specify to the Authority, at the time of obtaining a Services License, that it intends to provide automated advisory services through digital channels, such a Securities Portfolio Manager shall be required to obtain.the prior approval of the Authority before providing a service in this regard.
+(2) Where a Securities Portfolio Manager does not specify to the Authority, at the time of obtaining a Services License, that it intends to provide automated advisory services through digital channels, such a Securities Portfolio Manager shall be required to obtain the prior approval of the Authority before providing a service in this regard.
 
 <a id="art-105"></a>
 #### Article 105 — Appointed Representatives of Securities Portfolio Managers
@@ -1885,7 +1889,7 @@ A Securities Portfolio Manager shall enter into a bilateral written agreement wi
 
 (1) A Securities Portfolio Manager shall not assign or delegate its functions as a Securities Portfolio Manager to any other person unless such person is a licensed Securities Portfolio Manager and:
 
-- a) Has the written consent of the client to do SO; and
+- a) Has the written consent of the client to do so; and
 
 - b) Has notified the Authority, in writing, of its intention to delegate, not later than ten (10) business days prior to the delegation of its function.
 
@@ -1958,7 +1962,9 @@ A Securities Portfolio Manager shall enter into a bilateral written agreement wi
 
 - f) Carry out all pending clients’ instructions prior to the relinquishment of the Services License. Where the Securities Portfolio Manager is not able to carry out its clients’ instructions before it exits the market, the Securities Portfolio Manager shall in writing state the procedures to be adopted in carrying out the clients’ instructions by the succeeding Securities Portfolio Manager;
 
-- g) Transfer to the client’s target Securities Portfolio Manager or the succeeding Securities Portfolio Manager, the schedule prepared by the Securities Portfolio Manager pursuant to Sub-Article (1) (e) of this Article; and af: Ensure a seamless transfer of all the required documents pertaining to its clients’ accounts and assets to the succeeding Securities Portfolio Manager.
+- g) Transfer to the client’s target Securities Portfolio Manager or the succeeding Securities Portfolio Manager, the schedule prepared by the Securities Portfolio Manager pursuant to Sub-Article (1) (e) of this Article; and
+
+- h) Ensure a seamless transfer of all the required documents pertaining to its clients’ accounts and assets to the succeeding Securities Portfolio Manager.
 
 (2) The succeeding Securities Portfolio Manager referenced in Sub-Article (1) of this Article shall conduct enhanced due diligence on the transferred clients’ accounts under their management, confirming the status of the account with the respective client.
 
@@ -2130,7 +2136,7 @@ In addition to the requirements specified under Article 7 (1) of this Directive,
 
 - e) Be publicized without the prior approval of the Authority.
 
-(2) Securities Appraisal Firms shall state that they are licensed by the Authority only for.their asset appraisal activities conducted under the Proclamation and this Directive.
+(2) Securities Appraisal Firms shall state that they are licensed by the Authority only for their asset appraisal activities conducted under the Proclamation and this Directive.
 
 <a id="pa-16"></a>
 ## Part Sixteen — Appointed Representatives
@@ -2216,7 +2222,7 @@ The Services License issued by the Authority to an Appointed Representative shal
 <a id="art-124"></a>
 #### Article 124 — Suspension and Revocation of the License Issued to an Appointed Representative
 
-(1) The=Services License of an Appointed Representative may be suspended or _revoked:
+(1) The Services License of an Appointed Representative may be suspended or _revoked:
 
 - a) for failing to adhere to the requirements of the Code of Conduct for Capital Market Service Providers, their employees and Persons with Significant Influence, or other Directives issued by the Authority; or
 
@@ -2374,7 +2380,7 @@ The components of Net-Shareholders Funds shall include:
 <a id="art-137"></a>
 #### Article 137 — Components of Partners’ Funds
 
-The components of Partners 'Funds shall include:
+The components of Partners’ Funds shall include:
 
 (1) Partners’ Paid-Up Capital
 
@@ -2786,7 +2792,7 @@ Appointed Representatives, Directors and Employees shall:
 
 (3) Disclose significant personnel or organizational changes that have occurred at the Capital Market Service Provider's office such as the changes in the directorship, shareholding structure, principal officers of the Capital Market Service Provider within the appropriate timelines etc.; and
 
-(4) Ensure that the Capital Market Service Provider, at least annually, disclose all legal ~“—r. disciplinary actions taken against it or its Appointed Representatives and/or Employees, in line with relevant disclosure requirements of the Regulatory Authorities.
+(4) Ensure that the Capital Market Service Provider, at least annually, disclose all legal or disciplinary actions taken against it or its Appointed Representatives and/or Employees, in line with relevant disclosure requirements of the Regulatory Authorities.
 
 <a id="art-165"></a>
 #### Article 165 — Disclosure to the Capital Market Service Provider
@@ -2819,7 +2825,7 @@ Appointed Representatives, Directors and Employees shall ensure that they:
 
 - b) Clarity of Disclosure. Where disclosure of any conflict of interest is included in client documentation, Capital Market Service Providers and their Employees must ensure that such disclosure is presented prominently, and worded in plain language such that it effectively communicates the relevant information.
 
-- c) Fair Treatment of Client. Capital Market Service Providers and _ their Employees must take all reasonable steps to ensure fairness to their clients before proceeding with the transaction.
+- c) Fair Treatment of Client. Capital Market Service Providers and their Employees must take all reasonable steps to ensure fairness to their clients before proceeding with the transaction.
 
 - d) Obligations During Disclosure. No disclosure shall remove or eliminate the obligation on Capital Market Service Providers, their Directors, Appointed Representatives and other Employees to comply with all relevant directives to ensure that the client's legitimate interest takes precedence in all circumstances.
 

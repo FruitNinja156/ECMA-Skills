@@ -4,7 +4,6 @@ Source `Directive on Public Offering and Trading of Securities 1030 -2024.pdf`, 
 
 - [ ] numbering | Art. 8: item xv): read as 'Xv'
 - [ ] numbering | Art. 8: item xvii): read as 'Xvii'
-- [ ] numbering | Art. 139: item iii) follows i)
 - [ ] p12 | low-confidence number 17/“Escrow | `17/“Escrow Account” means a blocked account opened in a bank licensed by the`
 - [ ] p15 | low-confidence number 42/“Professional | `42/“Professional Parties” means advisers, Experts, or anyone performing related`
 - [ ] p18 | low-confidence number 8(1)(c)(x); | `b. have audited financial statement prepared in accordance with Article 8(1)(c)(x);`

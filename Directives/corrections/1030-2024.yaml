@@ -75,3 +75,20 @@
   replace: "MANAGEMENT’S DISCUSSION"
 - meta:
     legal_basis: "Now, therefore, the Authority hereby issues this Directive on the Public Offering and Trading of Securities in accordance with Articles 75, 76, 77, and 108(2) of the Proclamation."
+- find: "wh¢r"
+  replace: "where"
+- find: "13\" DAY OF NOVEMBER 2(24"
+  replace: "13th DAY OF NOVEMBER 2024"
+- find: "corporate governance such as} 5"
+  replace: "corporate governance such as:"
+- find: "reasons why it has not been provide ee they"
+  replace: "reasons why it has not been provided."
+  note: p98 (checked against page image)
+- find: "the Issuer of the Securities to which the Prospectus relate$:"
+  replace: "the Issuer of the Securities to which the Prospectus relates;"
+- find: "58 of this Directive, o"
+  replace: "58 of this Directive, or"
+  note: p49 (checked against page image)
+- find: "have been complied with; an"
+  replace: "have been complied with; and"
+  note: p43 (checked against page image)

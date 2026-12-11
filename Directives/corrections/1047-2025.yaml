@@ -31,3 +31,17 @@
 - find: "additional Birr 5.000 for everyday"
   replace: "additional Birr 5,000 for everyday"
   note: p20 (checked against page image)
+- find: "(Fifty thousand)~ 100,000.00"
+  replace: "(Fifty thousand) – 100,000.00"
+  note: p19 (checked against page image)
+- find: "opened in the name of at/ authorized nominee"
+  replace: "opened in the name of an authorized nominee"
+  note: p10 (checked against page image)
+- find: "administrative purposes; or | py,"
+  replace: "administrative purposes; or"
+- find: "3)In addition to publishing"
+  replace: "3/ In addition to publishing"
+- find: "DAY OF \"H 4025"
+  replace: "DAY OF MARCH 2025"
+- find: "THE 5\" DAY"
+  replace: "THE 5th DAY"

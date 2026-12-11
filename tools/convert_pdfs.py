@@ -296,6 +296,12 @@ def fix_ocr_words(body: list[str]) -> list[str]:
     rx = re.compile(r"(?<![\w’'])(" + "|".join(re.escape(w) for w in sorted(words, key=len, reverse=True))
                     + r")(?![\w’'])")
     out = [rx.sub(lambda m: words[m.group(1)], l) for l in body]
+    # stray marks left by stamps and specks, and "." read for "," in mid-sentence
+    for rx_, to in ((r"(?i)\b(sub[- ]?article|article) \|", r"\1 1"), (r"[~=]+\.?\s*(?!\d)", " "), (r"(?<=\s)_+(?=\s|\w)", ""),
+                    (r"(?<=\w)\|(?=\w)|\s\|(?=\s)", " "), (r"(?<=\s)‘(?=(?:Notifications|The|Withdraw|A|Service)\s)", ""),
+                    (r"^‘(?=(?:Notifications|The|Withdraw|A|Service)\s)", ""), (r"(?<=[a-z]{3})(?<!\betc)\. (?=[a-z]{3})", ", "),
+                    (r"^(\(\d+\)) — ", r"\1 "), (r"(?<=[a-z]{3})\.(?=[a-z]{3})(?!com|org|gov)", " "), (r"\s{2,}", " ")):
+        out = [re.sub(rx_, to, l).rstrip() for l in out]
     # amounts: "1.000.00" -> "1,000.00" (commas misread as dots); stray scan marks at line end
     out = [re.sub(r"\b\d{1,3}(?:[.,\\]\d{3})+(?=\.\d\d\b)",
                   lambda m: re.sub(r"[.\\]", ",", m.group()), l) for l in out]
@@ -579,7 +585,7 @@ class Markers:
                 return "drop", None, ""
             line = re.sub(r"^\W{0,2}(?=\d{1,2}[/)] )", lambda m: "(" if "(" in m.group() else "", line)
             bare = re.match(r"^\W*(\d{1,3})\W*$", line)
-            if bare:
+            if bare and not re.search(r"[Aa]rticles?$", prev):
                 ok = int(bare.group(1)) == self.sub + 1 and re.match(rf"^[A-Z{QUOTES}]", nxt)
                 return self._sub(self.sub + 1, "", ".") if ok and not self.defs else ("drop", None, "")
         if self.defs and self.ocr:

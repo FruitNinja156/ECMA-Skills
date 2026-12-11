@@ -98,11 +98,11 @@ Without prejudice to Article 22(2) of the Proclamation, no entity shall operate 
 
 - b) A copy of the formation documents for the applicant issued by a relevant government organ;
 
-- c) Applicable incorporation documents showing the board directors. members and capital of the applicant as of the date of filing the application;
+- c) Applicable incorporation documents showing the board directors, members and capital of the applicant as of the date of filing the application;
 
-- d) Details of the functions and powers that the entity is seeking to exercise upon recognition; conduct of members of the SRO. including Anti-Money Laundering/Combat{n
+- d) Details of the functions and powers that the entity is seeking to exercise upon recognition;
 
-- e) Existing or proposed rules, policies and such other document governing fe the Financing of Terrorism (AML/CFT) procedures in compliance with/| the applicable AML/CFT legislation in Ethiopia and general international requirements, as may be in effect from time to time;
+- e) Existing or proposed rules, policies and such other document governing the conduct of members of the SRO, including Anti-Money Laundering/Combating the Financing of Terrorism (AML/CFT) procedures in compliance with the applicable AML/CFT legislation in Ethiopia and general international requirements, as may be in effect from time to time;
 
 - f) Organizational profile of the applicant;
 
@@ -114,7 +114,7 @@ Without prejudice to Article 22(2) of the Proclamation, no entity shall operate 
 
 - j) Where the applicant has operated for a period of less than twelve (12) months, but the fiscal year has ended, an Audited Financial Statement for such period;
 
-- k) Where the applicant has operated for a period of less than twelve (12) months, but the fiscal year has not ended, an unaudited Financial Statement for such period, except that. the applicant shall provide the Authority with an audited statement within three months of the end of the fiscal year;
+- k) Where the applicant has operated for a period of less than twelve (12) months, but the fiscal year has not ended, an unaudited Financial Statement for such period, except that, the applicant shall provide the Authority with an audited statement within three months of the end of the fiscal year;
 
 - l) Details of Senior Personnel who meet the fit and proper criteria for their role and function as specified by the Authority in this Directive;
 
@@ -161,7 +161,11 @@ Upon meeting the requirements outlined in Articles 6 and 7 of this Directive, th
 
 - c) has given false or misleading information;
 
-- d) during the application for recognition. has omitted a material fact or failed to mention any other information that should be submitted to the Authority: é. has failed to meet the fit and proper criteria, financial capacity and administrative resource requirements, internal organization and risk management, and other regulatory and supervisory requirements for recognition determined by the Authority: or {has violated any provision of this Directive or any other relevant legislation.
+- d) during the application for recognition, has omitted a material fact or failed to mention any other information that should be submitted to the Authority;
+
+- e) has failed to meet the fit and proper criteria, financial capacity and administrative resource requirements, internal organization and risk management, and other regulatory and supervisory requirements for recognition determined by the Authority: or
+
+- f) has violated any provision of this Directive or any other relevant legislation.
 
 (2) Every applicant shall be given an opportunity to be heard by the Authority before a decision to reject an application for recognition as an SRO.
 
@@ -170,7 +174,7 @@ Upon meeting the requirements outlined in Articles 6 and 7 of this Directive, th
 
 (1) The Authority shall communicate its decision to the applicant, in writing, within fifteen (15) days, upon receiving a complete application as specified under Article 6 of this Directive.
 
-(2) Where the Authority decides to recognize the applicant as an SRO, it shall instruct the applicant to pay the applicable recognition fée.
+(2) Where the Authority decides to recognize the applicant as an SRO, it shall instruct the applicant to pay the applicable recognition fee.
 
 <a id="pa-3"></a>
 ## Part Three — General Obligations and Responsibilities
@@ -204,7 +208,7 @@ An SRO must:
 <a id="art-13"></a>
 #### Article 13 — Power and Duties of a Self-Regulatory Organization
 
-(1) Subject to the approval of the Authority, every SRO shall have the power to develop and issue rules as per Article 24(1) of the Proclamation to govern the behavior and activities of its members and Issuers of securities. where applicable;
+(1) Subject to the approval of the Authority, every SRO shall have the power to develop and issue rules as per Article 24(1) of the Proclamation to govern the behavior and activities of its members and Issuers of securities, where applicable;
 
 (2) Every SRO shall have the powers to carry out the following functions:
 
@@ -291,7 +295,7 @@ An SRO must:
 
 (5) Under no circumstances shall the position of a Chief Compliance Officer be vacant for more than one (1) business day; and
 
-(6) An SRO shall establish a Chief Compliance Officer succession plan by internally identifying employees who can act in thal capacity immediately when the position becomes vacant.
+(6) An SRO shall establish a Chief Compliance Officer succession plan by internally identifying employees who can act in that capacity immediately when the position becomes vacant.
 
 <a id="art-19"></a>
 #### Article 19 — Material Changes
@@ -319,13 +323,15 @@ An SRO must:
 
 - a) Change its head office;
 
-- b) Establishing a new branch office: and ce. Closing or changing any of its branch offices.
+- b) Establishing a new branch office: and
+
+- c) Closing or changing any of its branch offices.
 
 (2) The change or closure of an office shall be effective where:
 
-- a) [he Authority does not express its objection within fifteen (15) days after receipt of the notification: and
+- a) The Authority does not express its objection within fifteen (15) days after receipt of the notification: and
 
-- b) The SRO gives its Members and the public a minimum of fifteen (15) days’ notice of its intention to close or change its office. Notifications shall be made via the electronic mail addresses of members, publication on the website of the SRO, and publication in two (2) widely circulated digital or paper newspapers. one (1) in Amharic and one (1) in English.
+- b) The SRO gives its Members and the public a minimum of fifteen (15) days’ notice of its intention to close or change its office. Notifications shall be made via the electronic mail addresses of members, publication on the website of the SRO, and publication in two (2) widely circulated digital or paper newspapers, one (1) in Amharic and one (1) in English.
 
 <a id="art-21"></a>
 #### Article 21 — Maintenance of Records
@@ -334,9 +340,11 @@ An SRO must:
 
 - a) keep and maintain books, records, and detailed and accurate accounts that reflect transactions or transfers of ownership of related assets of the SRO. in accordance with accounting standards set out by Accounting and Auditing Board of Ethiopia or any relevant Authority in Ethiopia;
 
-- b) maintain proper, complete, accurate and secure records of its Members: and ce. provide the Authority with information regarding how and where the books of account, records and documents are kept.
+- b) maintain proper, complete, accurate and secure records of its Members: and
 
-(2) Members’ records may be kept in a combination of printed, electronic or voice recorded form
+- c) provide the Authority with information regarding how and where the books of account, records and documents are kept.
+
+(2) Members’ records may be kept in a combination of printed, electronic or voice recorded format.
 
 (3) SROs are required to take precautions necessary to ensure that member records are not lost or destroyed and that sufficient backup of records is available outside the principal place of business.
 
@@ -353,9 +361,11 @@ An SRO must:
 
 (2) Every SRO shall submit, in the format prescribed by the Authority:
 
-- a) Quarterly reports of its inspection and examination activities, surveillance activities. disciplinary actions against members, and dispute resolution activities within thirty (30) days after the end of the quarter;
+- a) Quarterly reports of its inspection and examination activities, surveillance activities, disciplinary actions against members, and dispute resolution activities within thirty (30) days after the end of the quarter;
 
-- b) Annual reports as per Article 29 of the Proclamation: and ec. Any other reports that may be required by the Authority related to the functions of an SRO as provided for in the Proclamation or this Directive.
+- b) Annual reports as per Article 29 of the Proclamation: and
+
+- c) Any other reports that may be required by the Authority related to the functions of an SRO as provided for in the Proclamation or this Directive.
 
 <a id="art-23"></a>
 #### Article 23 — Systems and Controls
@@ -368,12 +378,12 @@ An SRO must:
 
 - b) Its digital channels have interfaces that are user-centric with the user experience prioritized; and
 
-- c) Vulnerability assessment and penetration tests are conducted on a semi-annual
+- c) Vulnerability assessment and penetration tests are conducted on a semi-annual basis.
 
 <a id="art-24"></a>
 #### Article 24 — Supervision and Inspection by the Authority
 
-(1) The Authority shall conduct off-site supervision as well as routine and special on-site inspections, with or without prior notice on SROs, with unfettered access to all necessary books. information, and records.
+(1) The Authority shall conduct off-site supervision as well as routine and special on-site inspections, with or without prior notice on SROs, with unfettered access to all necessary books, information, and records.
 
 (2) To carry out its off-site supervision or on-site examinations, the Authority may use, in addition to its stall, auditors, and law enforcement agents and other authorities as appropriate.
 
@@ -411,7 +421,7 @@ An SRO must:
 
 - c) Issue a public or private notice of censure;
 
-- d) ‘Withdraw the recognition of the SRO;
+- d) Withdraw the recognition of the SRO;
 
 - e) Remove affected Board Directors, Senior Personnel or employees;
 
@@ -432,7 +442,7 @@ An SRO must:
 
 (1) The Authority may withdraw a recognition of an SRO where:
 
-- a) The SRO has failed to commence operations within one (1) year from the date the
+- a) The SRO has failed to commence operations within one (1) year from the date the notice of recognition was published pursuant to the provisions of Article 8 of this Directive;
 
 - b) The Authority determines that the SRO is not properly performing or is able to perform the functions or duties under the Proclamation or other laws issued under the Proclamation;
 

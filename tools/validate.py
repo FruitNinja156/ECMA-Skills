@@ -136,18 +136,46 @@ def check_links(anchors: dict[str, set[str]]) -> None:
                     err(f"{where}: link {target} points to a missing anchor")
 
 
+def check_maps() -> int:
+    """Every key point must quote its article word for word and use known providers and topics."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import build
+    maps = yaml.safe_load((build.MAPS / "maps.yaml").read_text(encoding="utf-8"))
+    corpus, points = build.Corpus(), build.load_points()
+    for pt in points:
+        tag = f"points.psv line {pt.line} (Directive {pt.num}, Art. {pt.art})"
+        text = corpus.texts.get(pt.num, {}).get(pt.art)
+        if text is None:
+            err(f"{tag}: no such article")
+        elif build.normalise(pt.quote) not in build.normalise(text):
+            err(f"{tag}: quote not found in the article: {pt.quote[:70]!r}")
+        for w in pt.who:
+            if w != "cmsp" and w not in maps["providers"]:
+                err(f"{tag}: unknown provider '{w}'")
+        if pt.topic not in maps["topics"]:
+            err(f"{tag}: unknown topic '{pt.topic}'")
+        sub = re.match(r"\((\d+)\)", pt.sub)
+        if text and sub and not re.search(rf"(?m)^\({sub.group(1)}\)", text):
+            err(f"{tag}: sub-article {pt.sub} not found")
+    limit = build.ADAPTERS / "openai-gpt" / "instructions.md"
+    if limit.exists() and len(limit.read_text(encoding="utf-8")) > 8000:
+        err("adapters/openai-gpt/instructions.md is over the 8,000 character limit")
+    return len(points)
+
+
 def main() -> int:
     check_skill_md()
     docs = check_manifest()
     anchors = check_directive_files(docs)
     check_links(anchors)
+    n_points = check_maps()
     if subprocess.run([sys.executable, str(ROOT / "tools" / "build.py"), "--check"]).returncode:
         err("generated files are stale: run python tools/build.py")
     for w in warnings:
         print(f"WARN  {w}")
     for e in errors:
         print(f"ERROR {e}")
-    print(f"\n{len(docs)} document(s), {len(errors)} error(s), {len(warnings)} warning(s)")
+    print(f"\n{len(docs)} document(s), {n_points} quoted provisions checked, {len(errors)} error(s), {len(warnings)} warning(s)")
     return 1 if errors else 0
 
 
