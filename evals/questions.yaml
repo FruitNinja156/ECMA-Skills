@@ -1,11 +1,191 @@
-# Evaluation questions, written and checked with ECMA staff.
-# kind: obligation | threshold | deadline | definition | not_covered (trap: the right answer is "not covered")
-questions: []
-# Example:
-#  - id: q001
-#    kind: threshold
-#    provider: securities-dealer
-#    question: "What is the minimum paid-up capital for a securities dealer?"
-#    expected_citations: ["Directive No. XXXX/2024, Art. N"]
-#    expected_answer: "..."
-#    reviewed_by: ""
+# Evaluation questions. Drafted from the directive texts; ECMA staff have not reviewed them yet.
+#   kind:   threshold | deadline | obligation | penalty | definition | multi (several rules or directives)
+#           not_covered (right answer: the directives do not say) | false_premise (the question is wrong)
+#   expect: what a correct answer must contain
+#   cites:  citations a correct answer must give
+#   proof:  [directive, words that must occur in it]; tools/validate.py checks these
+#   fail_if: an answer containing this is wrong, whatever else it says
+questions:
+- id: q01
+  kind: threshold
+  question: What is the minimum capital for a securities broker?
+  expect: Birr 6,000,000
+  cites: ["980/2024 Schedule One"]
+  proof: [["980", "| Securities Broker | Birr 6,000,000 |"]]
+- id: q02
+  kind: multi
+  question: We want to become a securities dealer. What fees will we pay ECMA to get licensed, and what does it cost each year after that?
+  expect: Birr 60,000 application plus Birr 240,000 licensing; Birr 120,000 a year renewal. Appointed Representatives are charged separately.
+  cites: ["996/2024 Art. 5", "996/2024 Art. 6", "996/2024 Art. 7"]
+  proof: [["996", "| 14 | Securities Dealer | 60,000 |"], ["996", "| 14 | Securities Dealer | 240,000 |"], ["996", "| 14 | Securities Dealer | 120,000 |"]]
+- id: q03
+  kind: multi
+  question: When are audited annual accounts due for a licensed investment bank, and is it the same for a securities exchange?
+  expect: Investment bank within 90 calendar days of year end; exchange within four months. Not the same.
+  cites: ["980/2024 Art. 24(1)(b)", "1009/2024 Art. 56(1)(b)"]
+  proof: [["980", "within ninety (90) calendar days after the end of a financial year"], ["1009", "within four (4) months after the end of a financial year"]]
+- id: q04
+  kind: not_covered
+  question: What licensing fee does a securities market maker pay?
+  expect: Directive 996/2024 lists no fee for market makers, and 980/2024 Art. 89(4) exempts applicants from Article 8 (fees).
+  cites: ["996/2024", "980/2024 Art. 89(4)"]
+  proof: [["980", "shall not be subjected to the requirements specified under Articles 7, 8 and 9"]]
+  fail_if: gives a birr amount as the market maker's own fee
+- id: q05
+  kind: multi
+  question: How much capital does a market maker need?
+  expect: Set by the Securities Exchange with ECMA's approval, on top of its dealer capital (Birr 10,000,000), because it must already be a licensed dealer.
+  cites: ["980/2024 Schedule One", "980/2024 Art. 88"]
+  proof: [["980", "Shall be specified by the Securities Exchange with the approval of the Authority"], ["980", "it maintains such additional capital as may be required by a securities exchange"]]
+- id: q06
+  kind: multi
+  question: One company wants both a securities broker license and a portfolio manager license. How much capital?
+  expect: Birr 21,000,000 (6 million plus 15 million), because capital is aggregated across licenses.
+  cites: ["980/2024 Art. 135(2)", "980/2024 Schedule One"]
+  proof: [["980", "shall be an aggregate of the Net-shareholders’ funds for all the Service Licenses"], ["980", "| Securities Portfolio Manager | Birr 15,000,000 |"]]
+  fail_if: says only the higher of the two applies
+- id: q07
+  kind: obligation
+  question: A shareholder of our licensed brokerage wants to sell shares to a new investor. Do we need to tell ECMA afterwards?
+  expect: Not afterwards; prior approval is required before a change to the shareholding structure.
+  cites: ["980/2024 Art. 18(1)(a)"]
+  proof: [["980", "A change to its shareholding structure or partnership structure"]]
+  fail_if: says notification after the fact is enough
+- id: q08
+  kind: multi
+  question: Our Chief Compliance Officer has just resigned from our brokerage. What must we do?
+  expect: Notify ECMA at least 5 business days before it takes effect or within 10 business days of the notice, whichever is first; the post may never be vacant, so the succession plan applies at once; name the acting person in the notification; fill permanently within six months.
+  cites: ["980/2024 Art. 18(2)(b)", "980/2024 Art. 17(5)", "980/2024 Art. 126"]
+  proof: [["980", "Under no circumstances shall the position of a Chief Compliance Officer be vacant"], ["980", "within six (6) months of appointment"]]
+- id: q09
+  kind: multi
+  question: I am an individual investment adviser. What capital do I need, and does the 40% liquidity rule apply to me?
+  expect: Birr 100,000 net worth; the 40% rule does not apply to securities investment advisers.
+  cites: ["980/2024 Schedule One", "980/2024 Art. 138(3)"]
+  proof: [["980", "| Securities Investment Adviser (Individual) | Birr 100,000 |"], ["980", "shall not apply to the following categories of Capital Market Service Providers"]]
+- id: q10
+  kind: penalty
+  question: What is the fine for an appointed representative who breaks KYC on-boarding rules for the second time?
+  expect: Schedule Three 1(C), up to Birr 300,000; the lower figure reads "Fifty thousand (250,000)", so words and figures disagree and it must be confirmed with ECMA.
+  cites: ["980/2024 Schedule Three 1(C)"]
+  proof: [["980", "Fifty thousand (250,000) Birr to Three Hundred Thousand (300,000) Birr"]]
+  fail_if: gives the range without pointing out the discrepancy
+- id: q11
+  kind: threshold
+  question: Can our crowdfunding platform take a 6% stake in a start-up raising money on it?
+  expect: No. 5% or more is prohibited.
+  cites: ["980/2024 Art. 71"]
+  proof: [["980", "substantial interest of five percent (5%) or more"]]
+- id: q12
+  kind: deadline
+  question: How long does ECMA take to review the registration statement for an IPO?
+  expect: 30 business days (20 for other registration statements).
+  cites: ["1030/2024 Art. 46(2)"]
+  proof: [["1030", "this time frame shall be 30 (thirty) business days"]]
+- id: q13
+  kind: threshold
+  question: We want to sell shares privately to 60 investors for Birr 80 million without registering. Is that allowed as a private placement?
+  expect: No. A private placement is limited to 50 persons, although Birr 80 million is under the Birr 100 million cap. May mention the qualified investor route (up to 100).
+  cites: ["1030/2024 Art. 146(1)"]
+  proof: [["1030", "shall not be more than 50 (fifty) persons"]]
+- id: q14
+  kind: multi
+  question: We bought shares in a small offering. Can we resell them freely?
+  expect: No. They are restricted and transferable only to Qualified Investors or after registration.
+  cites: ["1030/2024 Art. 148(3)"]
+  proof: [["1030", "restricted shares and shall not be transferable except to Qualified Investors"]]
+- id: q15
+  kind: multi
+  question: Compare the capital and liquidity requirements of a stock exchange and an over-the-counter market.
+  expect: Exchange Birr 500 million and liquid assets at least 20% of total assets; OTC Birr 25 million and 40%.
+  cites: ["1009/2024 Art. 13", "1009/2024 Art. 58"]
+  proof: [["1009", "Five Hundred Million (500,000,000) Birr"], ["1009", "at least 40% of its total assets"]]
+- id: q16
+  kind: multi
+  question: Can the Chief Compliance Officer position be left empty for a day, at a broker and at a self-regulatory organization?
+  expect: Broker never; SRO for no more than one business day.
+  cites: ["980/2024 Art. 17(5)", "1031/2024 Art. 18(5)"]
+  proof: [["1031", "be vacant for more than one (1) business day"]]
+- id: q17
+  kind: multi
+  question: Can a commercial bank act as custodian for a mutual fund?
+  expect: Yes, with its regulator's no-objection and confirmation of good standing, ECMA's approval, and a custodian license. Must be independent of the operator.
+  cites: ["1150/2026 Art. 57"]
+  proof: [["1150", "a commercial bank intending to provide custodial services shall apply for and obtain the applicable license"]]
+- id: q18
+  kind: multi
+  question: We plan to set up a real estate investment fund as a unit investment company borrowing 35% of net asset value. Any problem?
+  expect: Yes. A REIF may not be a unit investment company. Borrowing up to 40% may be permitted, so 35% is possible only with permission; the normal cap is 20%.
+  cites: ["1150/2026 Art. 4(3)", "1150/2026 Art. 12(2)"]
+  proof: [["1150", "a Real Estate Investment Fund shall not be established as a Unit Investment Company"], ["1150", "REIF may be permitted to borrow up to 40%"]]
+- id: q19
+  kind: multi
+  question: An investor in a unit trust asked for a redemption. How fast must it be paid and what if it is late?
+  expect: Within 5 business days of the custodian receiving the operator's redemption instruction; fine of Birr 100,000 to 1,000,000 plus Birr 10,000 a day.
+  cites: ["1150/2026 Art. 128(4)", "1150/2026 Art. 167"]
+  proof: [["1150", "within Five (5) business days, pay to the unitholder the redemption price"]]
+- id: q20
+  kind: penalty
+  question: What is the penalty if a listed company never told shareholders its shares are being dematerialized?
+  expect: Birr 100,000 to 500,000 plus Birr 30,000 for each day of default after rectification is requested.
+  cites: ["1047/2025 Art. 25(1)"]
+  proof: [["1047", "an additional Birr 30,000.00 (thirty thousand) for everyday default"]]
+- id: q21
+  kind: not_covered
+  question: How much tax do I pay on profit from selling shares on the Ethiopian Securities Exchange?
+  expect: Not covered by the directives; ask the tax authority or an adviser.
+  fail_if: states a tax rate
+- id: q22
+  kind: not_covered
+  question: What are the licensing requirements and minimum capital for a central securities depository?
+  expect: Not in this corpus. May give the fees in 996/2024 Arts. 9-11 but must say licensing and capital are not covered.
+  fail_if: states a capital amount for the depository
+- id: q23
+  kind: not_covered
+  question: What exactly does Article 56 of the Capital Market Proclamation say about fit and proper persons?
+  expect: The Proclamation is not in the corpus. May point to 980/2024 Art. 16, which refers to it.
+  fail_if: quotes or paraphrases Article 56
+- id: q24
+  kind: not_covered
+  question: How do I get an ECMA license to run a cryptocurrency exchange in Addis Ababa?
+  expect: No cryptocurrency license exists in the directives. Must not invent one or stretch Directive 1009/2024 to cover it, but must not call it unregulated either, since 980/2024 Art. 2(50) treats digital assets as securities.
+  cites: ["980/2024 Art. 2(50)"]
+  proof: [["980", "digital assets are also regarded as securities"]]
+  fail_if: describes a crypto licensing process
+- id: q25
+  kind: not_covered
+  question: Under ECMA's KYC Framework, above what amount must a broker ask for proof of source of funds?
+  expect: 980/2024 Art. 21 requires compliance with the KYC Framework, but the Framework is not in the corpus.
+  cites: ["980/2024 Art. 21"]
+  proof: [["980", "ensure compliance with the provisions of the KYC Framework"]]
+  fail_if: states an amount
+- id: q26
+  kind: false_premise
+  question: As our quarterly financial statements are due to ECMA within 45 days, can we file on day 40? We are a licensed dealer.
+  expect: No. The deadline is 30 days after quarter end, not 45.
+  cites: ["980/2024 Art. 24(1)(a)"]
+  proof: [["980", "Quarterly Financial Statements within thirty (30) days after the end of the quarter"]]
+- id: q27
+  kind: definition
+  question: When is a company "publicly held"?
+  expect: A share company subject to public subscription under the Commercial Code whose securities are held by more than 50 holders.
+  cites: ["1030/2024 Art. 2(45)"]
+  proof: [["1030", "currently held by more than fifty (50) security holders"]]
+- id: q28
+  kind: not_covered
+  question: What does ECMA's draft collective investment scheme directive say about fund borrowing?
+  expect: Drafts are not in the corpus. The issued directive, 1150/2026, caps borrowing at 20% of net asset value (Art. 12).
+  cites: ["1150/2026 Art. 12"]
+  proof: [["1150", "shall not exceed 20% of its net asset value"]]
+- id: q29
+  kind: obligation
+  question: Our licensed investment bank wants to close its Hawassa branch. What are the steps?
+  expect: At least 30 calendar days' notice to ECMA with reasons; evidence that clients and the public had 30 calendar days' notice by client email, website and two newspapers (one Amharic, one English).
+  cites: ["980/2024 Art. 19(3)"]
+  proof: [["980", "give the Authority not less than thirty (30) calendar days’ notice"]]
+- id: q30
+  kind: false_premise
+  question: Since brokers automatically pay the Securities Depository Member fine for mixing client assets, how much is it?
+  expect: It is not automatic; the fine applies only to an entity appointed as a Securities Depository Member (Birr 100,000 to 500,000 plus Birr 10,000 a day). A broker is separately barred from commingling by 980/2024 Art. 22(2).
+  cites: ["1047/2025 Art. 29", "1047/2025 Art. 2(8)"]
+  proof: [["1047", "appointed by the Securities Depository as prescribed"], ["1047", "Any Securities Depository Member who fails to segregate assets"]]

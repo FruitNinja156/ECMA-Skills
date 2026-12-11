@@ -10,43 +10,43 @@ Key provisions with the operative words quoted. This is a guide to the directive
 
 | Item | Amount | Source |
 |---|---|---|
-| Minimum capital: Securities Robo Adviser | Birr 500,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#sch-1) |
-| Application fee: Securities Robo Adviser | Birr 60,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024-fee-directive.md#art-5) |
-| Licensing fee: Securities Robo Adviser | Birr 120,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024-fee-directive.md#art-6) |
-| Annual renewal fee: Securities Robo Adviser | Birr 60,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024-fee-directive.md#art-7) |
+| Minimum capital: Securities Robo Adviser | Birr 500,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024.md#sch-1) |
+| Application fee: Securities Robo Adviser | Birr 60,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024.md#art-5) |
+| Licensing fee: Securities Robo Adviser | Birr 120,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024.md#art-6) |
+| Annual renewal fee: Securities Robo Adviser | Birr 60,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024.md#art-7) |
 
 ## Key provisions
 
 ### Licensing and registration
 
-- **Companies and partnerships only; must prove the technology is viable.** “demonstrate the viability of the technology to the Authority based on international standards” ([Directive No. 980/2024, Art. 52(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-52))
-- **Independent vulnerability and penetration test needed before inspection.** “shall provide evidence that a vulnerability assessment and penetration test has been carried out on its applicable systems” ([Directive No. 980/2024, Art. 53](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-53))
+- **Companies and partnerships only; must prove the technology is viable.** “demonstrate the viability of the technology to the Authority based on international standards” ([Directive No. 980/2024, Art. 52(2)](../directives/980-2024.md#art-52))
+- **Independent vulnerability and penetration test needed before inspection.** “shall provide evidence that a vulnerability assessment and penetration test has been carried out on its applicable systems” ([Directive No. 980/2024, Art. 53](../directives/980-2024.md#art-53))
 
 ### Capital, guarantees and liquidity
 
-- **The 40% liquidity ratio does not apply to this license type.** “shall not apply to the following categories of Capital Market Service Providers” ([Directive No. 980/2024, Art. 138(3)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-138))
+- **The 40% liquidity ratio does not apply to this license type.** “shall not apply to the following categories of Capital Market Service Providers” ([Directive No. 980/2024, Art. 138(3)](../directives/980-2024.md#art-138))
 
 ### Governance and required personnel
 
-- **Needs a Research Officer and a Chief Digital Officer.** “have the following Appointed Representatives” ([Directive No. 980/2024, Art. 58(1)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-58))
+- **Needs a Research Officer and a Chief Digital Officer.** “have the following Appointed Representatives” ([Directive No. 980/2024, Art. 58(1)](../directives/980-2024.md#art-58))
 
 ### Client money and assets
 
-- **May not hold or manage investor funds.** “shall not engage in the maintenance or management of investors’ funds” ([Directive No. 980/2024, Art. 54(2)(b)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-54))
+- **May not hold or manage investor funds.** “shall not engage in the maintenance or management of investors’ funds” ([Directive No. 980/2024, Art. 54(2)(b)](../directives/980-2024.md#art-54))
 
 ### Permitted activities and conduct
 
-- **Only a licensed Robo Adviser may give automated advice through digital channels.** “shall provide automated investment advisory services via digital channels” ([Directive No. 980/2024, Art. 54(2)(a)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-54))
-- **Advertisements may not use testimonials.** “Use or refer to testimonials (which include any statement of a client's experience or endorsement)” ([Directive No. 980/2024, Art. 56(2)(a)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-56))
+- **Only a licensed Robo Adviser may give automated advice through digital channels.** “shall provide automated investment advisory services via digital channels” ([Directive No. 980/2024, Art. 54(2)(a)](../directives/980-2024.md#art-54))
+- **Advertisements may not use testimonials.** “Use or refer to testimonials (which include any statement of a client's experience or endorsement)” ([Directive No. 980/2024, Art. 56(2)(a)](../directives/980-2024.md#art-56))
 
 ## All articles written for this provider
 
 | Directive | Article | Title |
 |---|---|---|
-| 980/2024 | [Art. 52](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-52) | Eligibility |
-| 980/2024 | [Art. 53](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-53) | Additional Licensing Requirements for Securities Robo Advisers |
-| 980/2024 | [Art. 54](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-54) | Authorized and Prohibited Activities of Securities Investment Advisers and Securities Robo Advisers |
-| 980/2024 | [Art. 56](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-56) | Advertisement Restrictions |
-| 980/2024 | [Art. 58](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-58) | Appointed Representatives of Securities Robo Advisers |
-| 980/2024 | [Art. 60](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-60) | Other Provisions Specific to Securities Robo Advisers |
-| 980/2024 | [Art. 172](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-172) | Securities Investment Advisers and Securities Robo Advisers |
+| 980/2024 | [Art. 52](../directives/980-2024.md#art-52) | Eligibility |
+| 980/2024 | [Art. 53](../directives/980-2024.md#art-53) | Additional Licensing Requirements for Securities Robo Advisers |
+| 980/2024 | [Art. 54](../directives/980-2024.md#art-54) | Authorized and Prohibited Activities of Securities Investment Advisers and Securities Robo Advisers |
+| 980/2024 | [Art. 56](../directives/980-2024.md#art-56) | Advertisement Restrictions |
+| 980/2024 | [Art. 58](../directives/980-2024.md#art-58) | Appointed Representatives of Securities Robo Advisers |
+| 980/2024 | [Art. 60](../directives/980-2024.md#art-60) | Other Provisions Specific to Securities Robo Advisers |
+| 980/2024 | [Art. 172](../directives/980-2024.md#art-172) | Securities Investment Advisers and Securities Robo Advisers |

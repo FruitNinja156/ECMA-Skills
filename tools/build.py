@@ -178,6 +178,12 @@ def render_topic(key: str, t: dict, points: list[Point], corpus: Corpus, maps: d
     note = (maps.get("topic_notes") or {}).get(key)
     if note:
         out += ["", re.sub(r"\{(\d+)\}", lambda m: corpus.files[m.group(1)], note)]
+    if key == "sanctions":
+        body = (REFS / "directives" / corpus.files["980"]).read_text(encoding="utf-8")
+        out += ["", "## Fines for capital market service providers, by offence", "",
+                "| Offence | Anchor to search for in the directive file |", "|---|---|"]
+        for m in re.finditer(r'<a id="(sch-3-\d-[a-z])"></a>\n#### (.+)', body):
+            out.append(f"| [{m.group(2)}](../directives/{corpus.files['980']}#{m.group(1)}) | `id=\"{m.group(1)}\"` |")
     return "\n".join(out) + "\n"
 
 
@@ -186,7 +192,9 @@ def render_glossary(corpus: Corpus) -> str:
     for num in corpus.docs:
         for m in re.finditer(r"(?m)^\((\d+)\)\s*[“”\"‘']+\s*([^“”\"]{2,80}?)\s*[“”\"’']+"
                              r"(?=\s|,)", corpus.texts[num].get(2, "")):
-            terms[re.sub(r"\s+", " ", m.group(2)).strip(" ,")].append((num, m.group(1)))
+            after = corpus.texts[num][2][m.end():m.end() + 120]
+            ref = bool(re.match(r"\s*(?:shall have|have|has) the meaning", after))     # points to another text
+            terms[re.sub(r"\s+", " ", m.group(2)).strip(" ,")].append((num, m.group(1), ref))
     merged: dict[str, list] = defaultdict(list)
     label: dict[str, str] = {}
     for term, where in terms.items():
@@ -195,12 +203,14 @@ def render_glossary(corpus: Corpus) -> str:
         label.setdefault(k, term)
     out = [GENERATED, "", "# Glossary of defined terms", "",
            "Where each term is defined. A term defined in more than one directive is marked **several**: use the "
-           "definition in the directive you are citing, and say so if they differ. Terms not listed here may be "
+           "definition in the directive you are citing, and say so if they differ. **By reference** means the article only "
+           "points to a definition elsewhere, often the Proclamation. Terms not listed here may be "
            "defined in the Capital Market Proclamation, which is not in this corpus.", "",
            "| Term | Defined in |", "|---|---|"]
     for k in sorted(merged, key=lambda x: label[x].lower()):
-        links = [f"[{corpus.docs[n]['number']}, Art. 2({i})](directives/{corpus.files[n]}#art-2)" for n, i in merged[k]]
-        out.append(f"| {label[k]}{' (**several**)' if len({n for n, _ in merged[k]}) > 1 else ''} | {'; '.join(links)} |")
+        links = [f"[{corpus.docs[n]['number']}, Art. 2({i})](directives/{corpus.files[n]}#art-2)" +
+                 (" (by reference)" if r else "") for n, i, r in merged[k]]
+        out.append(f"| {label[k]}{' (**several**)' if sum(not r for *_, r in merged[k]) > 1 else ''} | {'; '.join(links)} |")
     return "\n".join(out) + "\n"
 
 
@@ -223,7 +233,8 @@ def render_index(docs: list[dict], maps: dict) -> str:
     out += [f"- [{p['name']}](by-provider/{p['file']}.md)" for p in maps["providers"].values()]
     out += ["", "## By topic", ""]
     out += [f"- [{t['name']}](topics/{t['file']}.md)" for t in maps["topics"].values()]
-    out += ["", "## Defined terms", "", "- [Glossary](glossary.md)"]
+    out += ["", "## Other", "", "- [Glossary of defined terms](glossary.md)",
+            "- [Odd wording in the official texts](official-text-notes.md)"]
     return "\n".join(out) + "\n"
 
 
@@ -241,6 +252,7 @@ def render_adapters() -> dict[Path, str]:
         .replace("`references/by-provider/<provider>.md`", "`01-by-provider.md`") \
         .replace("`references/by-provider/capital-market-service-providers-common.md`", "the first section of `01-by-provider.md`") \
         .replace("`references/topics/`", "`02-topics.md`").replace("`references/glossary.md`", "`00-index-and-glossary.md`") \
+        .replace("`references/official-text-notes.md`", "`00-index-and-glossary.md`") \
         .replace("`references/`", "the attached knowledge files")
     return {
         ADAPTERS / "openai-gpt" / "instructions.md": bundle + "\n",
@@ -258,6 +270,7 @@ def knowledge_bundle() -> dict[str, str]:
         files = sorted((REFS / folder).glob("*.md"), key=lambda f: (f.stem != first, f.stem))
         return "\n\n---\n\n".join(f.read_text(encoding="utf-8") for f in files)
     out = {"00-index-and-glossary.md": (REFS / "index.md").read_text(encoding="utf-8") + "\n\n" +
+           (REFS / "official-text-notes.md").read_text(encoding="utf-8") + "\n\n" +
            (REFS / "glossary.md").read_text(encoding="utf-8"),
            "01-by-provider.md": cat("by-provider", COMMON), "02-topics.md": cat("topics")}
     for f in sorted((REFS / "directives").glob("*.md")):

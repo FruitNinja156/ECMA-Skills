@@ -6,13 +6,13 @@ Cite as *Directive No. NNN/YYYY, Art. N(sub)*. Article anchors are `#art-N`.
 
 | No. | Title | Issued | Articles | Applies to | Status | File |
 |---|---|---|---|---|---|---|
-| 1009/2024 | Directive on Licensing, Operation, and Supervision of Securities Exchanges, Derivatives Exchanges, and the Over-The-Counter Market | 2024-07 | 72 | exchanges, over-the-counter-markets | in_force | [1009-2024-licensing-operation-and-supervision-of-securities-exchanges-derivative.md](directives/1009-2024-licensing-operation-and-supervision-of-securities-exchanges-derivative.md) |
-| 1030/2024 | Public Offering and Trading of Securities Directive | 2024-11 | 162 | issuers, transaction-advisors, underwriters | in_force | [1030-2024-public-offering-and-trading-of-securities-directive.md](directives/1030-2024-public-offering-and-trading-of-securities-directive.md) |
-| 1031/2024 | Directive on Recognition and Supervision of Self Regulatory Organizations | 2024-11 | 31 | self-regulatory-organizations, exchanges, securities-depositories | in_force | [1031-2024-recognition-and-supervision-of-self-regulatory-organizations.md](directives/1031-2024-recognition-and-supervision-of-self-regulatory-organizations.md) |
-| 1047/2025 | Directive for the Dematerialization of Publicly Offered Securities | 2025-03 | 33 | issuers, securities-depositories, securities-depository-members | in_force | [1047-2025-dematerialization-of-publicly-offered-securities.md](directives/1047-2025-dematerialization-of-publicly-offered-securities.md) |
-| 1150/2026 | Directive on Operation of Collective Investment Schemes | 2026-09 | 176 | collective-investment-schemes, cis-operators, custodians, etf-authorized-participants | in_force | [1150-2026-operation-of-collective-investment-schemes.md](directives/1150-2026-operation-of-collective-investment-schemes.md) |
-| 980/2024 | Capital Market Service Providers Licensing and Supervision Directive | 2024-01 | 183 | capital-market-service-providers, appointed-representatives | in_force | [980-2024-capital-market-service-providers-licensing-and-supervision-directive.md](directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md) |
-| 996/2024 | Fee Directive | 2024-03 | 21 | capital-market-service-providers, exchanges, over-the-counter-markets, securities-depositories, issuers, collective-investment-schemes | in_force | [996-2024-fee-directive.md](directives/996-2024-fee-directive.md) |
+| 1009/2024 | Directive on Licensing, Operation, and Supervision of Securities Exchanges, Derivatives Exchanges, and the Over-The-Counter Market | 2024-07 | 72 | exchanges, over-the-counter-markets | in_force | [1009-2024.md](directives/1009-2024.md) |
+| 1030/2024 | Public Offering and Trading of Securities Directive | 2024-11 | 162 | issuers, transaction-advisors, underwriters | in_force | [1030-2024.md](directives/1030-2024.md) |
+| 1031/2024 | Directive on Recognition and Supervision of Self Regulatory Organizations | 2024-11 | 31 | self-regulatory-organizations, exchanges, securities-depositories | in_force | [1031-2024.md](directives/1031-2024.md) |
+| 1047/2025 | Directive for the Dematerialization of Publicly Offered Securities | 2025-03 | 33 | issuers, securities-depositories, securities-depository-members | in_force | [1047-2025.md](directives/1047-2025.md) |
+| 1150/2026 | Directive on Operation of Collective Investment Schemes | 2026-09 | 176 | collective-investment-schemes, cis-operators, custodians, etf-authorized-participants | in_force | [1150-2026.md](directives/1150-2026.md) |
+| 980/2024 | Capital Market Service Providers Licensing and Supervision Directive | 2024-01 | 183 | capital-market-service-providers, appointed-representatives | in_force | [980-2024.md](directives/980-2024.md) |
+| 996/2024 | Fee Directive | 2024-03 | 21 | capital-market-service-providers, exchanges, over-the-counter-markets, securities-depositories, issuers, collective-investment-schemes | in_force | [996-2024.md](directives/996-2024.md) |
 
 > **Not yet proofread by ECMA against the official PDFs:** 1009/2024, 1030/2024, 1031/2024, 1047/2025, 1150/2026, 980/2024, 996/2024. Most were converted from scans, so confirm any figure that matters against the official text.
 
@@ -62,6 +62,7 @@ Cite as *Directive No. NNN/YYYY, Art. N(sub)*. Article anchors are `#art-N`.
 - [Leaving the market](topics/exit.md)
 - [Sanctions and appeals](topics/sanctions.md)
 
-## Defined terms
+## Other
 
-- [Glossary](glossary.md)
+- [Glossary of defined terms](glossary.md)
+- [Odd wording in the official texts](official-text-notes.md)

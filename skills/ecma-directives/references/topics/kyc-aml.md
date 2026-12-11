@@ -6,6 +6,6 @@ Key provisions across all directives. Open the linked article before answering.
 
 | Applies to | Rule | Operative words | Source |
 |---|---|---|---|
-| Every capital market service provider | Comply with the KYC Framework and AML/CFT legislation. | “shall ensure compliance with the provisions of the KYC Framework for Capital Market Services Providers and any other applicable” | [Directive No. 980/2024, Art. 21](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-21) |
+| Every capital market service provider | Comply with the KYC Framework and AML/CFT legislation. | “shall ensure compliance with the provisions of the KYC Framework for Capital Market Services Providers and any other applicable” | [Directive No. 980/2024, Art. 21](../directives/980-2024.md#art-21) |
 
 The directives require compliance with the KYC Framework but do not contain it. The Framework itself is not in this corpus.

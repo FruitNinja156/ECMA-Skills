@@ -10,25 +10,25 @@ Key provisions with the operative words quoted. This is a guide to the directive
 
 ### Client money and assets
 
-- **Depository members keep their own assets apart from clients'.** “A Securities Depository Member shall segregate its assets from the assets of its clients.” ([Directive No. 1047/2025, Art. 8(3)](../directives/1047-2025-dematerialization-of-publicly-offered-securities.md#art-8))
-- **Pass deposited certificates to the issuer for verification.** “Securities Depository Members shall submit them to the issuer for verification and confirmation” ([Directive No. 1047/2025, Art. 9(3)](../directives/1047-2025-dematerialization-of-publicly-offered-securities.md#art-9))
+- **Depository members keep their own assets apart from clients'.** “A Securities Depository Member shall segregate its assets from the assets of its clients.” ([Directive No. 1047/2025, Art. 8(3)](../directives/1047-2025.md#art-8))
+- **Pass deposited certificates to the issuer for verification.** “Securities Depository Members shall submit them to the issuer for verification and confirmation” ([Directive No. 1047/2025, Art. 9(3)](../directives/1047-2025.md#art-9))
 
 ### Sanctions and appeals
 
-- **Failing to send securities to the issuer for reconciliation: Birr 500,000 to 1,000,000 plus Birr 50,000 a day.** “a Securities Depository Member who fails to send the securities to an issuer for reconciliation” ([Directive No. 1047/2025, Art. 24(2)](../directives/1047-2025-dematerialization-of-publicly-offered-securities.md#art-24))
-- **Failing to segregate client assets: Birr 100,000 to 500,000 plus Birr 10,000 a day.** “Any Securities Depository Member who fails to segregate assets from the assets of its clients” ([Directive No. 1047/2025, Art. 29](../directives/1047-2025-dematerialization-of-publicly-offered-securities.md#art-29))
+- **Failing to send securities to the issuer for reconciliation: Birr 500,000 to 1,000,000, plus Birr 50,000 a day once rectification has been requested.** “a Securities Depository Member who fails to send the securities to an issuer for reconciliation” ([Directive No. 1047/2025, Art. 24(2)](../directives/1047-2025.md#art-24))
+- **Failing to segregate client assets: Birr 100,000 to 500,000, plus Birr 10,000 a day once rectification has been requested.** “Any Securities Depository Member who fails to segregate assets from the assets of its clients” ([Directive No. 1047/2025, Art. 29](../directives/1047-2025.md#art-29))
 
 ## All articles written for this provider
 
 | Directive | Article | Title |
 |---|---|---|
-| 1047/2025 | [Art. 2](../directives/1047-2025-dematerialization-of-publicly-offered-securities.md#art-2) | Definitions |
-| 1047/2025 | [Art. 8](../directives/1047-2025-dematerialization-of-publicly-offered-securities.md#art-8) | Requirement to open Securities Holder Accounts |
-| 1047/2025 | [Art. 9](../directives/1047-2025-dematerialization-of-publicly-offered-securities.md#art-9) | Deposit of Physical Certificates |
-| 1047/2025 | [Art. 19](../directives/1047-2025-dematerialization-of-publicly-offered-securities.md#art-19) | Power of Authority to Conduct Inspections |
-| 1047/2025 | [Art. 20](../directives/1047-2025-dematerialization-of-publicly-offered-securities.md#art-20) | The Authority’s Power to Issue Instructions in Certain Cases |
-| 1047/2025 | [Art. 21](../directives/1047-2025-dematerialization-of-publicly-offered-securities.md#art-21) | Prohibited Activities |
-| 1047/2025 | [Art. 22](../directives/1047-2025-dematerialization-of-publicly-offered-securities.md#art-22) | Enforcement |
-| 1047/2025 | [Art. 23](../directives/1047-2025-dematerialization-of-publicly-offered-securities.md#art-23) | Administrative Measures |
-| 1047/2025 | [Art. 24](../directives/1047-2025-dematerialization-of-publicly-offered-securities.md#art-24) | Penalties for Non-Compliance with Record Reconciliation Requirements |
-| 1047/2025 | [Art. 29](../directives/1047-2025-dematerialization-of-publicly-offered-securities.md#art-29) | Penalties for Non-Compliance with the requirement of Segregating Assets |
+| 1047/2025 | [Art. 2](../directives/1047-2025.md#art-2) | Definitions |
+| 1047/2025 | [Art. 8](../directives/1047-2025.md#art-8) | Requirement to open Securities Holder Accounts |
+| 1047/2025 | [Art. 9](../directives/1047-2025.md#art-9) | Deposit of Physical Certificates |
+| 1047/2025 | [Art. 19](../directives/1047-2025.md#art-19) | Power of Authority to Conduct Inspections |
+| 1047/2025 | [Art. 20](../directives/1047-2025.md#art-20) | The Authority’s Power to Issue Instructions in Certain Cases |
+| 1047/2025 | [Art. 21](../directives/1047-2025.md#art-21) | Prohibited Activities |
+| 1047/2025 | [Art. 22](../directives/1047-2025.md#art-22) | Enforcement |
+| 1047/2025 | [Art. 23](../directives/1047-2025.md#art-23) | Administrative Measures |
+| 1047/2025 | [Art. 24](../directives/1047-2025.md#art-24) | Penalties for Non-Compliance with Record Reconciliation Requirements |
+| 1047/2025 | [Art. 29](../directives/1047-2025.md#art-29) | Penalties for Non-Compliance with the requirement of Segregating Assets |

@@ -157,6 +157,16 @@ def check_maps() -> int:
         sub = re.match(r"\((\d+)\)", pt.sub)
         if text and sub and not re.search(rf"(?m)^\({sub.group(1)}\)", text):
             err(f"{tag}: sub-article {pt.sub} not found")
+    full = {n: build.normalise((REFS / "directives" / f).read_text(encoding="utf-8")) for n, f in corpus.files.items()}
+    qs = (yaml.safe_load((ROOT / "evals" / "questions.yaml").read_text(encoding="utf-8")) or {}).get("questions") or []
+    for q in qs:
+        for num, words in q.get("proof") or []:
+            if build.normalise(words) not in full.get(num, ""):
+                err(f"evals {q['id']}: not found in Directive {num}: {words[:60]!r}")
+        for c in q.get("cites") or []:
+            m = re.match(r"(\d+)/\d{4}(?: Art\. (\d+))?", c)
+            if not m or m.group(1) not in corpus.files or (m.group(2) and int(m.group(2)) not in corpus.texts[m.group(1)]):
+                err(f"evals {q['id']}: bad citation {c!r}")
     limit = build.ADAPTERS / "openai-gpt" / "instructions.md"
     if limit.exists() and len(limit.read_text(encoding="utf-8")) > 8000:
         err("adapters/openai-gpt/instructions.md is over the 8,000 character limit")

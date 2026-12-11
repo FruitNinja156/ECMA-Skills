@@ -10,49 +10,49 @@ Key provisions with the operative words quoted. This is a guide to the directive
 
 | Item | Amount | Source |
 |---|---|---|
-| Minimum capital: Securities Appraisal Firm | Birr 15,000,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#sch-1) |
-| Application fee: Securities Appraisal Firm | Birr 60,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024-fee-directive.md#art-5) |
-| Licensing fee: Securities Appraisal Firm | Birr 330,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024-fee-directive.md#art-6) |
-| Annual renewal fee: Securities Appraisal Firm | Birr 165,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024-fee-directive.md#art-7) |
+| Minimum capital: Securities Appraisal Firm | Birr 15,000,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024.md#sch-1) |
+| Application fee: Securities Appraisal Firm | Birr 60,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024.md#art-5) |
+| Licensing fee: Securities Appraisal Firm | Birr 330,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024.md#art-6) |
+| Annual renewal fee: Securities Appraisal Firm | Birr 165,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024.md#art-7) |
 
 ## Key provisions
 
 ### Licensing and registration
 
-- **Only a share company or private limited company may apply.** “shall be eligible to apply for a Securities Appraisal Firm License” ([Directive No. 980/2024, Art. 111](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-111))
+- **Only a share company or private limited company may apply.** “shall be eligible to apply for a Securities Appraisal Firm License” ([Directive No. 980/2024, Art. 111](../directives/980-2024.md#art-111))
 
 ### Capital, guarantees and liquidity
 
-- **Liquid assets must be at least 40% of total assets.** “The liquid assets of a Capital Market Service Provider shall make up at least forty percent (40%) of its total assets.” ([Directive No. 980/2024, Art. 138(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-138))
+- **Liquid assets must be at least 40% of total assets.** “The liquid assets of a Capital Market Service Provider shall make up at least forty percent (40%) of its total assets.” ([Directive No. 980/2024, Art. 138(2)](../directives/980-2024.md#art-138))
 
 ### Governance and required personnel
 
-- **Needs a licensed Appraisal Officer.** “have an Appraisal Officer licensed by the Authority as an Appointed Representative” ([Directive No. 980/2024, Art. 114(1)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-114))
+- **Needs a licensed Appraisal Officer.** “have an Appraisal Officer licensed by the Authority as an Appointed Representative” ([Directive No. 980/2024, Art. 114(1)](../directives/980-2024.md#art-114))
 
 ### Approvals and notifications
 
-- **Advertisements need prior approval.** “Be publicized without the prior approval of the Authority” ([Directive No. 980/2024, Art. 119(1)(e)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-119))
+- **Advertisements need prior approval.** “Be publicized without the prior approval of the Authority” ([Directive No. 980/2024, Art. 119(1)(e)](../directives/980-2024.md#art-119))
 
 ### Permitted activities and conduct
 
-- **May not manage client assets or do brokerage.** “Engage in the management of clients’ funds or assets” ([Directive No. 980/2024, Art. 113(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-113))
-- **Review valuation policies every year.** “shall be reviewed annually by the Securities Appraisal Firm” ([Directive No. 980/2024, Art. 115(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-115))
-- **Independence is lost if over 40% of appraisal revenue comes from one client group.** “obtains more than forty percent (40%) of its total revenues from all appraisal activities from a client” ([Directive No. 980/2024, Art. 118(2)(d)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-118))
+- **May not manage client assets or do brokerage.** “Engage in the management of clients’ funds or assets” ([Directive No. 980/2024, Art. 113(2)](../directives/980-2024.md#art-113))
+- **Review valuation policies every year.** “shall be reviewed annually by the Securities Appraisal Firm” ([Directive No. 980/2024, Art. 115(2)](../directives/980-2024.md#art-115))
+- **Independence is lost if over 40% of appraisal revenue comes from one client group.** “obtains more than forty percent (40%) of its total revenues from all appraisal activities from a client” ([Directive No. 980/2024, Art. 118(2)(d)](../directives/980-2024.md#art-118))
 
 ## All articles written for this provider
 
 | Directive | Article | Title |
 |---|---|---|
-| 980/2024 | [Art. 111](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-111) | Eligibility |
-| 980/2024 | [Art. 112](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-112) | Additional Licensing Requirements |
-| 980/2024 | [Art. 113](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-113) | Authorized and Prohibited Activities of Securities Appraisal Firms |
-| 980/2024 | [Art. 114](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-114) | Appointed Representatives of Securities Appraisal Firms |
-| 980/2024 | [Art. 115](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-115) | Valuation Processes of Securities Appraisal Firms |
-| 980/2024 | [Art. 116](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-116) | Appraisal Reports of Securities Appraisal Firms |
-| 980/2024 | [Art. 117](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-117) | Appraisal Agreements with Collective Investment Scheme Operators |
-| 980/2024 | [Art. 118](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-118) | Conflicts of Interest Disclosures |
-| 980/2024 | [Art. 119](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-119) | Advertisement Restrictions |
-| 980/2024 | [Art. 180](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-180) | Securities Appraisal Firms |
-| 1150/2026 | [Art. 116](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-116) | Valuation Report |
-| 1150/2026 | [Art. 117](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-117) | Valuation Principles, Policies and Procedures |
-| 1150/2026 | [Art. 118](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-118) | Real Estate Valuation Report |
+| 980/2024 | [Art. 111](../directives/980-2024.md#art-111) | Eligibility |
+| 980/2024 | [Art. 112](../directives/980-2024.md#art-112) | Additional Licensing Requirements |
+| 980/2024 | [Art. 113](../directives/980-2024.md#art-113) | Authorized and Prohibited Activities of Securities Appraisal Firms |
+| 980/2024 | [Art. 114](../directives/980-2024.md#art-114) | Appointed Representatives of Securities Appraisal Firms |
+| 980/2024 | [Art. 115](../directives/980-2024.md#art-115) | Valuation Processes of Securities Appraisal Firms |
+| 980/2024 | [Art. 116](../directives/980-2024.md#art-116) | Appraisal Reports of Securities Appraisal Firms |
+| 980/2024 | [Art. 117](../directives/980-2024.md#art-117) | Appraisal Agreements with Collective Investment Scheme Operators |
+| 980/2024 | [Art. 118](../directives/980-2024.md#art-118) | Conflicts of Interest Disclosures |
+| 980/2024 | [Art. 119](../directives/980-2024.md#art-119) | Advertisement Restrictions |
+| 980/2024 | [Art. 180](../directives/980-2024.md#art-180) | Securities Appraisal Firms |
+| 1150/2026 | [Art. 116](../directives/1150-2026.md#art-116) | Valuation Report |
+| 1150/2026 | [Art. 117](../directives/1150-2026.md#art-117) | Valuation Principles, Policies and Procedures |
+| 1150/2026 | [Art. 118](../directives/1150-2026.md#art-118) | Real Estate Valuation Report |

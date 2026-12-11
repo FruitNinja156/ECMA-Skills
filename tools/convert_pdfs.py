@@ -4,7 +4,7 @@
     python tools/convert_pdfs.py                 # convert every PDF in Directives/
     python tools/convert_pdfs.py --only 1150     # only files whose name contains "1150"
 
-For each PDF this writes skills/ecma-directives/references/directives/<number>-<slug>.md
+For each PDF this writes skills/ecma-directives/references/directives/<number>.md
 (YAML front matter + Preamble/Chapter/Section/Article headings, each article with a stable
 <a id="art-N"></a> anchor) and upserts its entry in Directives/manifest.yaml.
 
@@ -84,11 +84,6 @@ def title_case(s: str) -> str:
         else:
             out.append("-".join(p[:1].upper() + p[1:] for p in w.split("-")))
     return " ".join(out)
-
-
-def slugify(s: str) -> str:
-    s = re.sub(r"^directive\s+(on|for|to)\s+(the\s+)?", "", s.lower())
-    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:70].rstrip("-")
 
 
 def key(s: str) -> str:
@@ -286,7 +281,7 @@ def apply_corrections(num: str, body: list[str], rep: "Report") -> list[str]:
     return body
 
 
-SHORT_OK_RE = re.compile(r"^\(?\d[\d/.,]*\)?[^\w\s]*( and| or)?$|^(and|or|by|to|of|in|the|SRO|fee|law|day|year|"
+SHORT_OK_RE = re.compile(r"^\(?\d[\d/.,]*\)?[^\w\s]*( and| or)?$|^(and|or|by|to|of|in|the|SRO|fee|law|day|year|up|"
                          r"act|any|use|it|is|be|on|at|for|its|CIS|IFRS)[.;:,]*$", re.I)
 
 
@@ -298,7 +293,7 @@ def fix_ocr_words(body: list[str]) -> list[str]:
     out = [rx.sub(lambda m: words[m.group(1)], l) for l in body]
     # stray marks left by stamps and specks, and "." read for "," in mid-sentence
     for rx_, to in ((r"(?i)\b(sub[- ]?article|article) \|", r"\1 1"), (r"[~=]+\.?\s*(?!\d)", " "), (r"(?<=\s)_+(?=\s|\w)", ""),
-                    (r"(?<=\w)\|(?=\w)|\s\|(?=\s)", " "), (r"(?<=\s)‘(?=(?:Notifications|The|Withdraw|A|Service)\s)", ""),
+                    (r"(?<=\w)\|(?=\w)|(?:^|\s)\|(?=\s)", " "), (r"(?<=\w)\s+([;,])(?=\s|$)", r"\1"), (r"(?<=\s)‘(?=(?:Notifications|The|Withdraw|A|Service)\s)", ""),
                     (r"^‘(?=(?:Notifications|The|Withdraw|A|Service)\s)", ""), (r"(?<=[a-z]{3})(?<!\betc)\. (?=[a-z]{3})", ", "),
                     (r"^(\(\d+\)) — ", r"\1 "), (r"(?<=[a-z]{3})\.(?=[a-z]{3})(?!com|org|gov)", " "), (r"\s{2,}", " ")):
         out = [re.sub(rx_, to, l).rstrip() for l in out]
@@ -573,7 +568,7 @@ class Markers:
             self._note(note)
         self.sub, self.style = num, self.style or style
         self._reset_items()
-        return "sub", num, rest.lstrip("_ |")
+        return "sub", num, rest.lstrip("_ |.")
 
     def read(self, line: str, prev: str, nxt: str):
         none = (None, None, "")
@@ -765,7 +760,7 @@ def parse_body(lines: list[str], toc: dict[int, str], rep: Report, strict_toc: b
             label = f"{kind} {word}" if not h.group(2).isdigit() else f"{kind} {n}"
             if kind == "Section":
                 rep.sections += 1
-                md.extend([f"### {label} — {title}" if title else f"### {label}", ""])
+                md.extend([f'<a id="sec-{rep.sections}"></a>', f"### {label} — {title}" if title else f"### {label}", ""])
             else:
                 rep.chapters += 1
                 md.extend([f'<a id="{kind.lower()[:2]}-{n}"></a>',
@@ -775,7 +770,7 @@ def parse_body(lines: list[str], toc: dict[int, str], rep: Report, strict_toc: b
         if sub:
             flush()
             title, i = heading_title(lines, i, sub.group(2))
-            md.extend([f"#### Sub-Section {sub.group(1).title()}: {title}", ""])
+            md.extend([f'<a id="sub-{len(md)}"></a>', f"#### Sub-Section {sub.group(1).title()}: {title}", ""])
             continue
         am = article_match(i)
         if am:
@@ -880,7 +875,7 @@ def convert(pdf: Path, allow_ocr: bool) -> dict | None:
 
     num = meta["number"]
     doc_id = f"{meta['type']}-{num.replace('/', '-')}"
-    fname = f"{num.replace('/', '-')}-{slugify(meta['title'])}.md"
+    fname = f"{num.replace('/', '-')}.md"      # short: the path repeats in every link and search hit
     fm = {
         "id": doc_id,
         "number": num,
@@ -890,7 +885,6 @@ def convert(pdf: Path, allow_ocr: bool) -> dict | None:
         "issued": meta.get("issued", ""),
         "legal_basis": meta.get("legal_basis", ""),
         "status": "in_force",
-        "applies_to": [],
         "source_file": pdf.name,
         "sha256": digest,
         "pages": len(ex.pages),
@@ -948,6 +942,7 @@ def update_manifest(entries: list[dict], full_run: bool) -> None:
     for e in entries:
         old = next((d for d in previous if d["id"] == e["id"]), None) or \
             next((d for d in previous if d.get("source_file") == e["source_file"]), {})
+        e.setdefault("applies_to", [])
         new = {k: e[k] for k in ("id", "number", "type", "title", "short_title", "issued",
                                  "legal_basis", "status", "applies_to", "source_file", "sha256",
                                  "pages", "extraction", "articles", "ocr_flags", "file", "verified_by")}

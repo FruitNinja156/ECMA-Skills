@@ -12,42 +12,42 @@ Key provisions with the operative words quoted. This is a guide to the directive
 
 | Item | Amount | Source |
 |---|---|---|
-| Minimum capital: Securities Market Maker | Shall be specified by the Securities Exchange with the approval of the Authority | [Directive No. 980/2024, Schedule One](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#sch-1) |
+| Minimum capital: Securities Market Maker | Shall be specified by the Securities Exchange with the approval of the Authority | [Directive No. 980/2024, Schedule One](../directives/980-2024.md#sch-1) |
 
 ## Key provisions
 
 ### Licensing and registration
 
-- **Must already be a licensed Securities Dealer.** “Has been licensed to perform the function of a Securities Dealer by the Authority” ([Directive No. 980/2024, Art. 88(1)(a)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-88))
-- **Needs a market making agreement with the exchange.** “shall enter into a market making agreement with a licensed securities exchange where it intends to do market making” ([Directive No. 980/2024, Art. 89(1)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-89))
-- **The Authority processes a complete application within 30 business days.** “shall be processed by the Authority within thirty (30) business days of receipt of a complete application” ([Directive No. 980/2024, Art. 89(6)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-89))
-- **No annual license renewal.** “A Securities Market Maker shall not be subject to an annual renewal of a Services License.” ([Directive No. 980/2024, Art. 30(6)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-30))
+- **Must already be a licensed Securities Dealer.** “Has been licensed to perform the function of a Securities Dealer by the Authority” ([Directive No. 980/2024, Art. 88(1)(a)](../directives/980-2024.md#art-88))
+- **Needs a market making agreement with the exchange.** “shall enter into a market making agreement with a licensed securities exchange where it intends to do market making” ([Directive No. 980/2024, Art. 89(1)](../directives/980-2024.md#art-89))
+- **The Authority processes a complete application within 30 business days.** “shall be processed by the Authority within thirty (30) business days of receipt of a complete application” ([Directive No. 980/2024, Art. 89(6)](../directives/980-2024.md#art-89))
+- **No annual license renewal.** “A Securities Market Maker shall not be subject to an annual renewal of a Services License.” ([Directive No. 980/2024, Art. 30(6)](../directives/980-2024.md#art-30))
 
 ### Capital, guarantees and liquidity
 
-- **Liquid assets must be at least 40% of total assets.** “The liquid assets of a Capital Market Service Provider shall make up at least forty percent (40%) of its total assets.” ([Directive No. 980/2024, Art. 138(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-138))
-- **No contribution to the Compensation Fund.** “Securities Market Makers shall not be required to contribute to the Compensation Fund.” ([Directive No. 980/2024, Art. 93](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-93))
+- **Liquid assets must be at least 40% of total assets.** “The liquid assets of a Capital Market Service Provider shall make up at least forty percent (40%) of its total assets.” ([Directive No. 980/2024, Art. 138(2)](../directives/980-2024.md#art-138))
+- **No contribution to the Compensation Fund.** “Securities Market Makers shall not be required to contribute to the Compensation Fund.” ([Directive No. 980/2024, Art. 93](../directives/980-2024.md#art-93))
 
 ### Governance and required personnel
 
-- **Needs a licensed Authorized Market Maker Trader.** “have an Authorized Market Maker Trader licensed by the Authority as an Appointed Representative” ([Directive No. 980/2024, Art. 91(1)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-91))
+- **Needs a licensed Authorized Market Maker Trader.** “have an Authorized Market Maker Trader licensed by the Authority as an Appointed Representative” ([Directive No. 980/2024, Art. 91(1)](../directives/980-2024.md#art-91))
 
 ### Permitted activities and conduct
 
-- **Market making must be separated from broking and dealing.** “shall have infrastructures and controls in place to ensure separation of the securities broking and/or dealing activities from the market making activities” ([Directive No. 980/2024, Art. 92(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-92))
-- **At least one Authorized Participant of an ETF must be a Securities Market Maker.** “provided that at least one Authorized Participant shall act as a Securities Market Maker” ([Directive No. 1150/2026, Art. 140(1)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-140))
+- **Market making must be separated from broking and dealing.** “shall have infrastructures and controls in place to ensure separation of the securities broking and/or dealing activities from the market making activities” ([Directive No. 980/2024, Art. 92(2)](../directives/980-2024.md#art-92))
+- **At least one Authorized Participant of an ETF must be a Securities Market Maker.** “provided that at least one Authorized Participant shall act as a Securities Market Maker” ([Directive No. 1150/2026, Art. 140(1)](../directives/1150-2026.md#art-140))
 
 ## All articles written for this provider
 
 | Directive | Article | Title |
 |---|---|---|
-| 980/2024 | [Art. 88](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-88) | Eligibility |
-| 980/2024 | [Art. 89](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-89) | Licensing Requirements for Securities Market Makers |
-| 980/2024 | [Art. 90](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-90) | Authorized Activities of Securities Market Makers |
-| 980/2024 | [Art. 91](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-91) | Appointed Representatives of Market Makers |
-| 980/2024 | [Art. 92](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-92) | Segregation of Market Making and Securities Broking and/or Dealing Activities |
-| 980/2024 | [Art. 93](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-93) | Compensation Fund |
-| 980/2024 | [Art. 177](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-177) | Market Makers |
-| 1009/2024 | [Art. 36](../directives/1009-2024-licensing-operation-and-supervision-of-securities-exchanges-derivative.md#art-36) | Market Making |
-| 1150/2026 | [Art. 140](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-140) | Authorized Participant Requirements |
-| 1150/2026 | [Art. 142](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-142) | Secondary Market Trading |
+| 980/2024 | [Art. 88](../directives/980-2024.md#art-88) | Eligibility |
+| 980/2024 | [Art. 89](../directives/980-2024.md#art-89) | Licensing Requirements for Securities Market Makers |
+| 980/2024 | [Art. 90](../directives/980-2024.md#art-90) | Authorized Activities of Securities Market Makers |
+| 980/2024 | [Art. 91](../directives/980-2024.md#art-91) | Appointed Representatives of Market Makers |
+| 980/2024 | [Art. 92](../directives/980-2024.md#art-92) | Segregation of Market Making and Securities Broking and/or Dealing Activities |
+| 980/2024 | [Art. 93](../directives/980-2024.md#art-93) | Compensation Fund |
+| 980/2024 | [Art. 177](../directives/980-2024.md#art-177) | Market Makers |
+| 1009/2024 | [Art. 36](../directives/1009-2024.md#art-36) | Market Making |
+| 1150/2026 | [Art. 140](../directives/1150-2026.md#art-140) | Authorized Participant Requirements |
+| 1150/2026 | [Art. 142](../directives/1150-2026.md#art-142) | Secondary Market Trading |

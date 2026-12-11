@@ -12,48 +12,48 @@ Key provisions with the operative words quoted. This is a guide to the directive
 
 | Item | Amount | Source |
 |---|---|---|
-| Minimum capital: Securities Shariah Adviser (Corporate) | Birr 500,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#sch-1) |
-| Minimum capital: Securities Shariah Adviser (Individual) | Birr 100,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#sch-1) |
-| Application fee: Securities Sharia Adviser (Corporate) | Birr 60,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024-fee-directive.md#art-5) |
-| Application fee: Securities Sharia Adviser (Individual) | Birr 30,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024-fee-directive.md#art-5) |
-| Licensing fee: Securities Sharia Adviser (Corporate) | Birr 240,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024-fee-directive.md#art-6) |
-| Licensing fee: Securities Sharia Adviser (Individual) | Birr 60,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024-fee-directive.md#art-6) |
-| Annual renewal fee: Securities Sharia Adviser (Corporate) | Birr 120,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024-fee-directive.md#art-7) |
-| Annual renewal fee: Securities Sharia Adviser (Individual) | Birr 30,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024-fee-directive.md#art-7) |
+| Minimum capital: Securities Shariah Adviser (Corporate) | Birr 500,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024.md#sch-1) |
+| Minimum capital: Securities Shariah Adviser (Individual) | Birr 100,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024.md#sch-1) |
+| Application fee: Securities Sharia Adviser (Corporate) | Birr 60,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024.md#art-5) |
+| Application fee: Securities Sharia Adviser (Individual) | Birr 30,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024.md#art-5) |
+| Licensing fee: Securities Sharia Adviser (Corporate) | Birr 240,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024.md#art-6) |
+| Licensing fee: Securities Sharia Adviser (Individual) | Birr 60,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024.md#art-6) |
+| Annual renewal fee: Securities Sharia Adviser (Corporate) | Birr 120,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024.md#art-7) |
+| Annual renewal fee: Securities Sharia Adviser (Individual) | Birr 30,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024.md#art-7) |
 
 ## Key provisions
 
 ### Licensing and registration
 
-- **Companies, partnerships and individuals aged 18 or over with a Shariah Officer's competency may apply.** “possesses the competency requirements for a Securities Shariah Officer” ([Directive No. 980/2024, Art. 52(3)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-52))
+- **Companies, partnerships and individuals aged 18 or over with a Shariah Officer's competency may apply.** “possesses the competency requirements for a Securities Shariah Officer” ([Directive No. 980/2024, Art. 52(3)](../directives/980-2024.md#art-52))
 
 ### Capital, guarantees and liquidity
 
-- **The 40% liquidity ratio does not apply to this license type.** “shall not apply to the following categories of Capital Market Service Providers” ([Directive No. 980/2024, Art. 138(3)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-138))
+- **The 40% liquidity ratio does not apply to this license type.** “shall not apply to the following categories of Capital Market Service Providers” ([Directive No. 980/2024, Art. 138(3)](../directives/980-2024.md#art-138))
 
 ### Governance and required personnel
 
-- **A firm needs a licensed Securities Shariah Officer.** “have a Securities Shariah Officer licensed by the Authority as an Appointed Representative” ([Directive No. 980/2024, Art. 59](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-59))
+- **A firm needs a licensed Securities Shariah Officer.** “have a Securities Shariah Officer licensed by the Authority as an Appointed Representative” ([Directive No. 980/2024, Art. 59](../directives/980-2024.md#art-59))
 
 ### Reporting and disclosure deadlines
 
-- **Individual license holders file annual reports instead.** “Every individual who has been issued a Services License, excluding Appointed Representatives, shall file annual reports to the Authority” ([Directive No. 980/2024, Art. 24(4)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-24))
+- **Individual license holders file annual reports instead.** “Every individual who has been issued a Services License, excluding Appointed Representatives, shall file annual reports to the Authority” ([Directive No. 980/2024, Art. 24(4)](../directives/980-2024.md#art-24))
 
 ### Client money and assets
 
-- **May not hold or manage investor funds.** “Engage in the maintenance or management of investors’ funds” ([Directive No. 980/2024, Art. 55(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-55))
+- **May not hold or manage investor funds.** “Engage in the maintenance or management of investors’ funds” ([Directive No. 980/2024, Art. 55(2)](../directives/980-2024.md#art-55))
 
 ### Permitted activities and conduct
 
-- **Advertisements may not use testimonials.** “Use or refer to testimonials (which include any statement of a client's experience or endorsement)” ([Directive No. 980/2024, Art. 56(2)(a)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-56))
+- **Advertisements may not use testimonials.** “Use or refer to testimonials (which include any statement of a client's experience or endorsement)” ([Directive No. 980/2024, Art. 56(2)(a)](../directives/980-2024.md#art-56))
 
 ## All articles written for this provider
 
 | Directive | Article | Title |
 |---|---|---|
-| 980/2024 | [Art. 52](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-52) | Eligibility |
-| 980/2024 | [Art. 55](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-55) | Authorized and Prohibited Activities of Securities Shariah Advisers |
-| 980/2024 | [Art. 56](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-56) | Advertisement Restrictions |
-| 980/2024 | [Art. 59](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-59) | Appointed Representatives of Securities Shariah Advisers |
-| 980/2024 | [Art. 173](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-173) | Securities Shariah Advisers |
-| 1150/2026 | [Art. 68](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-68) | Shariah Advisor |
+| 980/2024 | [Art. 52](../directives/980-2024.md#art-52) | Eligibility |
+| 980/2024 | [Art. 55](../directives/980-2024.md#art-55) | Authorized and Prohibited Activities of Securities Shariah Advisers |
+| 980/2024 | [Art. 56](../directives/980-2024.md#art-56) | Advertisement Restrictions |
+| 980/2024 | [Art. 59](../directives/980-2024.md#art-59) | Appointed Representatives of Securities Shariah Advisers |
+| 980/2024 | [Art. 173](../directives/980-2024.md#art-173) | Securities Shariah Advisers |
+| 1150/2026 | [Art. 68](../directives/1150-2026.md#art-68) | Shariah Advisor |

@@ -10,48 +10,48 @@ Key provisions with the operative words quoted. This is a guide to the directive
 
 | Item | Amount | Source |
 |---|---|---|
-| Minimum capital: Securities Digital Sub-Broker | Birr 1,000,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#sch-1) |
-| Application fee: Securities Digital Sub-Broker | Birr 60,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024-fee-directive.md#art-5) |
-| Licensing fee: Securities Digital Sub-Broker | Birr 132,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024-fee-directive.md#art-6) |
-| Annual renewal fee: Securities Digital Sub-Broker | Birr 66,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024-fee-directive.md#art-7) |
+| Minimum capital: Securities Digital Sub-Broker | Birr 1,000,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024.md#sch-1) |
+| Application fee: Securities Digital Sub-Broker | Birr 60,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024.md#art-5) |
+| Licensing fee: Securities Digital Sub-Broker | Birr 132,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024.md#art-6) |
+| Annual renewal fee: Securities Digital Sub-Broker | Birr 66,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024.md#art-7) |
 
 ## Key provisions
 
 ### Licensing and registration
 
-- **Only a share company or private limited company may apply.** “Only a share company or private limited company that has a valid certificate of commercial registration and/or investment permit” ([Directive No. 980/2024, Art. 38](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-38))
-- **File the agreement with each sponsoring broker or dealer.** “submit a copy of the agreement with each sponsoring Securities Broker or Securities Dealer” ([Directive No. 980/2024, Art. 39(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-39))
+- **Only a share company or private limited company may apply.** “Only a share company or private limited company that has a valid certificate of commercial registration and/or investment permit” ([Directive No. 980/2024, Art. 38](../directives/980-2024.md#art-38))
+- **File the agreement with each sponsoring broker or dealer.** “submit a copy of the agreement with each sponsoring Securities Broker or Securities Dealer” ([Directive No. 980/2024, Art. 39(2)](../directives/980-2024.md#art-39))
 
 ### Capital, guarantees and liquidity
 
-- **Liquid assets must be at least 40% of total assets.** “The liquid assets of a Capital Market Service Provider shall make up at least forty percent (40%) of its total assets.” ([Directive No. 980/2024, Art. 138(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-138))
+- **Liquid assets must be at least 40% of total assets.** “The liquid assets of a Capital Market Service Provider shall make up at least forty percent (40%) of its total assets.” ([Directive No. 980/2024, Art. 138(2)](../directives/980-2024.md#art-138))
 
 ### Governance and required personnel
 
-- **Needs a Chief Compliance Officer, a General Manager/CEO and a Chief Digital or Technology Officer.** “Chief Digital Officer or Chief Technology Officer” ([Directive No. 980/2024, Art. 44(1)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-44))
+- **Needs a Chief Compliance Officer, a General Manager/CEO and a Chief Digital or Technology Officer.** “Chief Digital Officer or Chief Technology Officer” ([Directive No. 980/2024, Art. 44(1)](../directives/980-2024.md#art-44))
 
 ### Approvals and notifications
 
-- **Give at least 10 business days' notice before ending a sponsorship agreement.** “not later than ten (10) business days prior to the effective date of the termination, notify the Authority and clients in writing” ([Directive No. 980/2024, Art. 44(6)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-44))
+- **Give at least 10 business days' notice before ending a sponsorship agreement.** “not later than ten (10) business days prior to the effective date of the termination, notify the Authority and clients in writing” ([Directive No. 980/2024, Art. 44(6)](../directives/980-2024.md#art-44))
 
 ### Reporting and disclosure deadlines
 
-- **Providers that manage client assets or provide brokerage send each client quarterly transaction and portfolio reports.** “Quarterly reports showing all transactions on behalf of the client including the Statement of account for the period” ([Directive No. 980/2024, Art. 23(3)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-23))
+- **Providers that manage client assets or provide brokerage send each client quarterly transaction and portfolio reports.** “Quarterly reports showing all transactions on behalf of the client including the Statement of account for the period” ([Directive No. 980/2024, Art. 23(3)](../directives/980-2024.md#art-23))
 
 ### Client money and assets
 
-- **May not hold or manage investor funds.** “Under no circumstance shall a Securities Digital Sub-Broker engage in the maintenance or management of investors’ funds.” ([Directive No. 980/2024, Art. 40(4)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-40))
-- **Client funds sit in a joint client bank account with the sponsor.** “shall not directly keep custody of client funds, and all funds relating to the clients of a Securities Digital Sub-Broker shall be kept in a joint client bank account” ([Directive No. 980/2024, Art. 44(3)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-44))
+- **May not hold or manage investor funds.** “Under no circumstance shall a Securities Digital Sub-Broker engage in the maintenance or management of investors’ funds.” ([Directive No. 980/2024, Art. 40(4)](../directives/980-2024.md#art-40))
+- **Client funds sit in a joint client bank account with the sponsor.** “shall not directly keep custody of client funds, and all funds relating to the clients of a Securities Digital Sub-Broker shall be kept in a joint client bank account” ([Directive No. 980/2024, Art. 44(3)](../directives/980-2024.md#art-44))
 
 ### Permitted activities and conduct
 
-- **Sponsor and sub-broker are jointly and severally liable.** “shall be jointly and severally liable for the action or inactions of the Securities Digital Sub-Broker” ([Directive No. 980/2024, Art. 44(5)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-44))
+- **Sponsor and sub-broker are jointly and severally liable.** “shall be jointly and severally liable for the action or inactions of the Securities Digital Sub-Broker” ([Directive No. 980/2024, Art. 44(5)](../directives/980-2024.md#art-44))
 
 ## All articles written for this provider
 
 | Directive | Article | Title |
 |---|---|---|
-| 980/2024 | [Art. 38](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-38) | Eligibility |
-| 980/2024 | [Art. 39](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-39) | Additional Licensing Requirements |
-| 980/2024 | [Art. 40](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-40) | Authorized Activities of Securities Brokers, Securities Dealers and Securities Digital Sub-Brokers |
-| 980/2024 | [Art. 44](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-44) | Other Provisions Specific to Securities Digital Sub-Brokers and Sponsors of Securities Digital Sub-Brokers |
+| 980/2024 | [Art. 38](../directives/980-2024.md#art-38) | Eligibility |
+| 980/2024 | [Art. 39](../directives/980-2024.md#art-39) | Additional Licensing Requirements |
+| 980/2024 | [Art. 40](../directives/980-2024.md#art-40) | Authorized Activities of Securities Brokers, Securities Dealers and Securities Digital Sub-Brokers |
+| 980/2024 | [Art. 44](../directives/980-2024.md#art-44) | Other Provisions Specific to Securities Digital Sub-Brokers and Sponsors of Securities Digital Sub-Brokers |

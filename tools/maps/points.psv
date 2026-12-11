@@ -138,6 +138,8 @@
 980|123||ar|licensing|Renewed every year by the sponsor, with its own renewal.|shall be renewed annually by the sponsoring Capital Market Service Provider
 980|124|(1)(b)|ar|sanctions|Can be suspended or revoked if the sponsor's license is.|Where the Services License of the sponsoring Capital Market Service Provider has been suspended or revoked
 980|125|(2)|ar|licensing|Must reapply after two or more years with an employer outside the capital market.|to an employer outside the capital market for a period of two (2) years or more
+980|126|(1)|cmsp|approvals|When an Appointed Representative leaves, name the acting person in writing with the notification.|This communication shall accompany the notification required under Article 18 of this Directive
+980|2|(50)|cmsp|licensing|Digital assets count as securities. The directives contain no separate license for them.|digital assets are also regarded as securities
 980|126|(4)(a)|cmsp|people|Acting roles must be filled permanently within six months.|within six (6) months of appointment
 980|127|(3)|ar|people|At least one relevant CPE program each financial year.|shall be required to complete a minimum of one (1) CPE program relevant to their role within a financial year
 
@@ -176,6 +178,7 @@
 1009|50|(5)(a)|exchange|approvals|Each listing needs the Authority's prior written confirmation.|obtain prior written confirmation from the Authority that it approves of such listing or admission to trading
 1009|54|(1)|exchange|reporting|Confirm compliance at least once a year.|shall provide an annual confirmation of compliance with the provisions of this Directive, at least once a year
 1009|55|(2)|exchange|reporting|Provide information on prohibited trading practices within 24 hours.|shall provide the relevant information within twenty-four (24) hours
+1009|68|(3)|otc|reporting|The OTC market files the same financial statements as an exchange (Article 56).|shall prepare and submit to the Authority the financial statements and reports set out in Article 56
 1009|56|(1)(a)|exchange,otc|reporting|Quarterly financial statements within 30 days of quarter end.|quarterly Financial Statements within thirty (30) days after the end of the quarter
 1009|56|(1)(b)|exchange,otc|reporting|Audited annual financial statements within four months of year end.|annual Audited Financial Statements within four (4) months after the end of a financial year
 1009|58|(1)|otc|capital|Minimum paid-up capital: Birr 25 million.|The minimum paid-up capital required for Over-the-Counter Market license shall be Twenty-five million (25,000,000) Birr.
@@ -213,18 +216,18 @@
 1047|12|(5)|issuer|reporting|Report complaints within five working days of month end.|shall report all complaints and their final resolution to the Authority within five
 1047|13|(6)(a)|issuer|demat|Notify holders within a month of the dematerialization declaration.|within a month of the declaration date
 1047|18|(1)|csd|reporting|Monthly dematerialization status report within seven days of month end.|not later than seven (7) days after the end of every month
-1047|24|(2)|dmember|sanctions|Failing to send securities to the issuer for reconciliation: Birr 500,000 to 1,000,000 plus Birr 50,000 a day.|a Securities Depository Member who fails to send the securities to an issuer for reconciliation
+1047|24|(2)|dmember|sanctions|Failing to send securities to the issuer for reconciliation: Birr 500,000 to 1,000,000, plus Birr 50,000 a day once rectification has been requested.|a Securities Depository Member who fails to send the securities to an issuer for reconciliation
 1047|9|(3)|dmember|clients|Pass deposited certificates to the issuer for verification.|Securities Depository Members shall submit them to the issuer for verification and confirmation
-1047|24|(1)|issuer|sanctions|Failing to reconcile the register: Birr 500,000 to 1,000,000 plus Birr 50,000 a day.|will be subject to a fine not less than 500,000.00 (five hundred thousand) and not exceeding 1,000,000.00 (one million)
-1047|25|(1)|issuer|sanctions|Failing to notify holders: Birr 100,000 to 500,000 plus Birr 30,000 a day.|will be subject to a fine not less than Birr 100,000.00 (one hundred thousand) and not exceeding Birr 500,000.00 (five hundred thousand) and an additional Birr 30,000.00
+1047|24|(1)|issuer|sanctions|Failing to reconcile the register: Birr 500,000 to 1,000,000, plus Birr 50,000 a day once rectification has been requested.|will be subject to a fine not less than 500,000.00 (five hundred thousand) and not exceeding 1,000,000.00 (one million)
+1047|25|(1)|issuer|sanctions|Failing to notify holders: Birr 100,000 to 500,000, plus Birr 30,000 a day once rectification has been requested.|will be subject to a fine not less than Birr 100,000.00 (one hundred thousand) and not exceeding Birr 500,000.00 (five hundred thousand) and an additional Birr 30,000.00
 1047|27||issuer,csd|sanctions|False or misleading information: Birr 500,000 to 1,000,000.|not less than Birr 500,000.00 (five hundred thousand) and not exceeding 1,000,000.00 (one million)
-1047|29||dmember|sanctions|Failing to segregate client assets: Birr 100,000 to 500,000 plus Birr 10,000 a day.|Any Securities Depository Member who fails to segregate assets from the assets of its clients
+1047|29||dmember|sanctions|Failing to segregate client assets: Birr 100,000 to 500,000, plus Birr 10,000 a day once rectification has been requested.|Any Securities Depository Member who fails to segregate assets from the assets of its clients
 
 # ---------- Directive 1030/2024: public offers and trading ----------
 1030|4||issuer|offers|No public offer, listing or trading without registering the securities.|without the prior registration of the Security by the Authority
 1030|34||issuer|offers|No public sale without an approved prospectus, unless exempt.|without a Prospectus that has been approved by the Authority
 1030|33|(1)|issuer|offers|The issuer must retain a Transaction Advisor.|shall retain the service of a Transaction Advisor who is in good standing with the Authority
-1030|46|(2)|issuer|offers|Registration statements are reviewed within 20 business days; 30 for an initial public offer.|shall be reviewed within 20 (twenty) business days. In the case of an Initial Public Offer, this time frame shall be 30 (thirty) business days
+1030|46|(2)|issuer|offers|Registration statements are reviewed within 20 business days; 30 for an initial public offer. The clock resets whenever the Authority sends comments (sub-article 3).|shall be reviewed within 20 (twenty) business days. In the case of an Initial Public Offer, this time frame shall be 30 (thirty) business days
 1030|52|(2)|issuer|offers|Publish the prospectus within 30 calendar days of approval and at least 10 before the offer opens.|within 30 (thirty) calendar days of the approval and at least 10 (ten) calendar days before the Offer to the public is scheduled to start
 1030|56|(2)|issuer|offers|A prospectus lasts at most six months.|a Prospectus shall not be effective for a time-period greater than 6 (six) months
 1030|57|(1)|issuer|offers|The offer period may not exceed 90 calendar days.|shall not be for more than 90 (ninety) calendar days
@@ -239,9 +242,10 @@
 1030|141|(1)|issuer|reporting|Semi-annual financial statements within 45 calendar days.|not later than 45 (forty-five) calendar days after the end of half-year
 1030|142|(1)|issuer|reporting|Audited annual financial statements within 90 calendar days.|not later than 90 (ninety) Calendar days after the end of its financial year
 1030|143|(1)|issuer|reporting|Annual Report within four months of year end.|not later than 4 (four) months after the end of its financial year
-1030|146|(1)|issuer|offers|Private placement exemption: up to 50 investors and Birr 100 million.|shall not be more than 50 (fifty) persons, and the aggregate amount to be raised in a private placement shall not exceed Birr 100,000,000
-1030|147|(1)|issuer|offers|Qualified investor exemption: up to 100 investors unless approved.|shall be limited to not more than 100 (one hundred) Qualified Investors
-1030|148|(1)|issuer|offers|Small offering exemption: up to Birr 10 million.|if the total amount to be raised by the Issuer is not more than Birr 10,000,000 (ten million)
+1030|146|(1)|issuer|offers|Private placement exemption: up to 50 investors and Birr 100 million, with no advertising and limits on resale (sub-articles 2 and 3).|shall not be more than 50 (fifty) persons, and the aggregate amount to be raised in a private placement shall not exceed Birr 100,000,000
+1030|147|(1)|issuer|offers|Qualified investor exemption: up to 100 investors unless approved. The issuer must verify each one, and resale is limited (sub-articles 3 and 6).|shall be limited to not more than 100 (one hundred) Qualified Investors
+1030|148|(3)|issuer|offers|Small offering shares may be resold only to Qualified Investors or after registration.|restricted shares and shall not be transferable except to Qualified Investors
+1030|148|(1)|issuer|offers|Small offering exemption: up to Birr 10 million, with no advertising (sub-article 2).|if the total amount to be raised by the Issuer is not more than Birr 10,000,000 (ten million)
 1030|149|(2)|issuer|reporting|Notify an exempt offer within 10 business days of its close.|shall be submitted within 10 (ten) business days of the close of an Offer
 1030|150||issuer,broker,dealer|conduct|Publicly offered or held securities trade only on a licensed exchange or OTC market.|shall be prohibited other than through a Licensed Securities Exchange or Over-the-Counter Market
 1030|54|(3)|ib|offers|Only an Investment Bank may underwrite a public offer.|the Offer shall be underwritten by an Investment Bank
@@ -256,11 +260,13 @@
 # ---------- Directive 1150/2026: collective investment schemes ----------
 1150|6||scheme,ciso|licensing|Every scheme must be registered.|Every Scheme shall be registered by the Authority in accordance with this Directive.
 1150|7|(1)|scheme|licensing|Every scheme needs a licensed Operator at all times.|Every Scheme shall have an Operator at all times who is duly licensed by the Authority
-1150|4|(1)|scheme|licensing|A public scheme must be a share company or a unit investment company.|A Public Scheme shall be established as a Share Company or a Unit Investment Company.
+1150|4|(3)|scheme,ciso|licensing|A REIF may not be a unit investment company.|a Real Estate Investment Fund shall not be established as a Unit Investment Company
+1150|4|(4)|scheme,ciso|licensing|An ETF must be a unit investment company.|an Exchange Traded Fund shall only be formed as a Unit Investment Company
+1150|4|(1)|scheme|licensing|A public scheme must be a share company or a unit investment company, except as below for REIFs and ETFs.|A Public Scheme shall be established as a Share Company or a Unit Investment Company.
 1150|31|(2)|scheme,ciso|licensing|Applications are reviewed within 30 business days.|shall be reviewed within Thirty (30) business days
 1150|33|(2)|scheme,ciso|licensing|Renew every year; the Operator applies at least one month before expiry.|shall be made by the Operator not later than one (1) month before its expiry date
 1150|10|(1)|scheme,ciso|scheme|Invest at least 30% of paid-up capital within six months.|A Scheme shall invest at least thirty percent (30%) of its total paid up capital within Six (6) months
-1150|12|(1)|scheme,ciso|scheme|Borrowing is capped at 20% of net asset value (40% for a REIF if permitted).|Total borrowing by the Scheme shall not exceed 20% of its net asset value.
+1150|12|(1)|scheme,ciso|scheme|Borrowing is capped at 20% of net asset value; a REIF may be permitted up to 40% (sub-article 2), and the limits do not apply to an AIF offered to Qualified Investors (sub-article 3).|Total borrowing by the Scheme shall not exceed 20% of its net asset value.
 1150|17|(1)|scheme,ciso|scheme|Money market fund: at most 20% in one entity.|A Money Market Fund shall not invest more than twenty percent (20%) of the Scheme’s assets in a single entity.
 1150|19|(2)|scheme,ciso|scheme|Mutual fund: at most 20% in one entity.|A Mutual Fund shall not invest more than twenty percent (20%) of the Scheme’s assets in single entity.
 1150|20|(1)|scheme,ciso|scheme|REIF: at least 80% in income generating real estate and 90% of distributable profit paid out.|distribute at least ninety percent (90%) of its Distributable Profit to its security holders
@@ -280,13 +286,13 @@
 1150|95|(1)|scheme,ciso|offers|An alternative investment fund may not invite the public to subscribe.|shall not issue any document or Advertisement inviting offers from the public
 1150|98|(4)|ciso|approvals|File advertisements at least 3 business days before publication.|not later than three (3) business days prior to the date of publication
 1150|103|(3)|scheme,ciso|reporting|Annual Report within 90 calendar days; semi-annual within 45.|an Annual Report within 90 (Ninety) calendar days after the end of the financial year
-1150|128|(4)|custodian,ciso|clients|Redemptions are paid within 5 business days of the instruction.|shall, within Five (5) business days, pay to the unitholder the redemption price
+1150|128|(4)|custodian,ciso|clients|The custodian pays redemptions within 5 business days of the Operator's instruction (not of the investor's request).|shall, within Five (5) business days, pay to the unitholder the redemption price
 1150|132|(5)|scheme,ciso|scheme|A redemption suspension may not exceed 28 business days unless re-authorized.|A suspension shall not exceed 28 business days, unless re-authorized by the Authority
 1150|138|(1)|ciso|reporting|Unit investment companies: monthly report of units issued and redeemed.|together with any material changes affecting issuance or redemptions on monthly basis
 1150|140|(1)|mm|conduct|At least one Authorized Participant of an ETF must be a Securities Market Maker.|provided that at least one Authorized Participant shall act as a Securities Market Maker
 1150|156|(2)|scheme,ciso|reporting|Compliance report at least twice a year.|shall provide the Authority a compliance report at least semi-annually
 1150|158|(2)|ciso|sanctions|Operator breaches: Birr 100,000 to 2,000,000.|may impose an administrative fine of 100,000 Birr to 2,000,000 Birr
-1150|158|(3)|custodian|sanctions|Custodian breaches: Birr 100,000 to 2,000,000.|Where a Custodian commits the violation under Sub-Article (1)
+1150|158|(3)|custodian|sanctions|Custodian breaches: Birr 100,000 to 2,000,000.|Where a Custodian commits the violation under Sub-Article (1), the Authority may impose an administrative fine of 100,000 Birr to 2,000,000 Birr
 1150|159|(1)|ciso|sanctions|Late public offer filings: Birr 1 to 3 million.|may impose an administrative fine of 1,000,000 Birr to 3,000,000 Birr
 1150|160|(1)|scheme,ciso|sanctions|Late ongoing disclosures: Birr 10,000 plus Birr 1,000 a day.|may impose an administrative fine of 10,000 Birr, together with an additional 1,000 Birr for each day of default
 1150|161|(1)|ciso|sanctions|Failing an Operator duty: Birr 10,000 to 100,000 plus Birr 1,000 to 10,000 a day.|may impose an administrative fine of 10,000 Birr to 100,000 Birr

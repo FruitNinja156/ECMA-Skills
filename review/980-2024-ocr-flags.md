@@ -1,6 +1,6 @@
 # OCR review: Directive No. 980/2024
 
-Source `CMSP-Licensing-and-Supervision-Directive-No-980-2024.pdf`, converted 2026-12-11. Check each item against the PDF page, fix the Markdown in `references/directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md`, then tick it.
+Source `CMSP-Licensing-and-Supervision-Directive-No-980-2024.pdf`, converted 2026-12-11. Check each item against the PDF page, fix the Markdown in `references/directives/980-2024.md`, then tick it.
 
 - [ ] numbering | Art. 2: definition (39) “Net-worth”: number read as nothing
 - [ ] numbering | Art. 2: definition (40) “Nominee Account”: number read as nothing

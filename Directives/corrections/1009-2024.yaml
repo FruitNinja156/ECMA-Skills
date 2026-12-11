@@ -69,8 +69,6 @@
   replace: "procedures to address"
 - find: 'reviewed; oP'
   replace: 'reviewed;'
-- find: 'which are sufficient;\oP'
-  replace: 'which are sufficient;'
 - find: "~ \"oe"
   replace: ""
 - find: "by the Authority; , oY 9"
@@ -103,3 +101,9 @@
   replace: "THE 16th DAY"
 - find: "appropriate. //.”"
   replace: "appropriate."
+- find: "which are sufficient;\\oP'\"\" ©"
+  replace: "which are sufficient;"
+- find: "set-out.in"
+  replace: "set out in"
+- find: "Directive. fe"
+  replace: "Directive."

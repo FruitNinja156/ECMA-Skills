@@ -10,182 +10,184 @@ Key provisions with the operative words quoted. This is a guide to the directive
 
 ### Licensing and registration
 
-- **Every scheme must be registered.** “Every Scheme shall be registered by the Authority in accordance with this Directive.” ([Directive No. 1150/2026, Art. 6](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-6))
-- **Every scheme needs a licensed Operator at all times.** “Every Scheme shall have an Operator at all times who is duly licensed by the Authority” ([Directive No. 1150/2026, Art. 7(1)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-7))
-- **A public scheme must be a share company or a unit investment company.** “A Public Scheme shall be established as a Share Company or a Unit Investment Company.” ([Directive No. 1150/2026, Art. 4(1)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-4))
-- **Applications are reviewed within 30 business days.** “shall be reviewed within Thirty (30) business days” ([Directive No. 1150/2026, Art. 31(2)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-31))
-- **Renew every year; the Operator applies at least one month before expiry.** “shall be made by the Operator not later than one (1) month before its expiry date” ([Directive No. 1150/2026, Art. 33(2)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-33))
+- **Every scheme must be registered.** “Every Scheme shall be registered by the Authority in accordance with this Directive.” ([Directive No. 1150/2026, Art. 6](../directives/1150-2026.md#art-6))
+- **Every scheme needs a licensed Operator at all times.** “Every Scheme shall have an Operator at all times who is duly licensed by the Authority” ([Directive No. 1150/2026, Art. 7(1)](../directives/1150-2026.md#art-7))
+- **A REIF may not be a unit investment company.** “a Real Estate Investment Fund shall not be established as a Unit Investment Company” ([Directive No. 1150/2026, Art. 4(3)](../directives/1150-2026.md#art-4))
+- **An ETF must be a unit investment company.** “an Exchange Traded Fund shall only be formed as a Unit Investment Company” ([Directive No. 1150/2026, Art. 4(4)](../directives/1150-2026.md#art-4))
+- **A public scheme must be a share company or a unit investment company, except as below for REIFs and ETFs.** “A Public Scheme shall be established as a Share Company or a Unit Investment Company.” ([Directive No. 1150/2026, Art. 4(1)](../directives/1150-2026.md#art-4))
+- **Applications are reviewed within 30 business days.** “shall be reviewed within Thirty (30) business days” ([Directive No. 1150/2026, Art. 31(2)](../directives/1150-2026.md#art-31))
+- **Renew every year; the Operator applies at least one month before expiry.** “shall be made by the Operator not later than one (1) month before its expiry date” ([Directive No. 1150/2026, Art. 33(2)](../directives/1150-2026.md#art-33))
 
 ### Fees
 
-- **Application fees are paid when filing.** “All Application Fees shall be payable at the time of filing the application.” ([Directive No. 996/2024, Art. 16(1)](../directives/996-2024-fee-directive.md#art-16))
-- **Collective investment schemes: Birr 150,000 application fee plus 0.1% of the value offered.** “0.1% of the total value of the Collective Investment Scheme Securities or Units offered” ([Directive No. 996/2024, Art. 14](../directives/996-2024-fee-directive.md#art-14))
+- **Application fees are paid when filing.** “All Application Fees shall be payable at the time of filing the application.” ([Directive No. 996/2024, Art. 16(1)](../directives/996-2024.md#art-16))
+- **Collective investment schemes: Birr 150,000 application fee plus 0.1% of the value offered.** “0.1% of the total value of the Collective Investment Scheme Securities or Units offered” ([Directive No. 996/2024, Art. 14](../directives/996-2024.md#art-14))
 
 ### Reporting and disclosure deadlines
 
-- **Annual Report within 90 calendar days; semi-annual within 45.** “an Annual Report within 90 (Ninety) calendar days after the end of the financial year” ([Directive No. 1150/2026, Art. 103(3)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-103))
-- **Compliance report at least twice a year.** “shall provide the Authority a compliance report at least semi-annually” ([Directive No. 1150/2026, Art. 156(2)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-156))
+- **Annual Report within 90 calendar days; semi-annual within 45.** “an Annual Report within 90 (Ninety) calendar days after the end of the financial year” ([Directive No. 1150/2026, Art. 103(3)](../directives/1150-2026.md#art-103))
+- **Compliance report at least twice a year.** “shall provide the Authority a compliance report at least semi-annually” ([Directive No. 1150/2026, Art. 156(2)](../directives/1150-2026.md#art-156))
 
 ### Record keeping
 
-- **Keep fee payment records for at least ten years.** “shall maintain accurate records and information of fee payments for a minimum of ten years” ([Directive No. 996/2024, Art. 19(1)](../directives/996-2024-fee-directive.md#art-19))
+- **Keep fee payment records for at least ten years.** “shall maintain accurate records and information of fee payments for a minimum of ten years” ([Directive No. 996/2024, Art. 19(1)](../directives/996-2024.md#art-19))
 
 ### Public offers and exemptions
 
-- **No public sale of units or shares without an approved prospectus.** “without a Prospectus that has been approved by the Authority” ([Directive No. 1150/2026, Art. 74(3)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-74))
-- **An alternative investment fund may not invite the public to subscribe.** “shall not issue any document or Advertisement inviting offers from the public” ([Directive No. 1150/2026, Art. 95(1)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-95))
+- **No public sale of units or shares without an approved prospectus.** “without a Prospectus that has been approved by the Authority” ([Directive No. 1150/2026, Art. 74(3)](../directives/1150-2026.md#art-74))
+- **An alternative investment fund may not invite the public to subscribe.** “shall not issue any document or Advertisement inviting offers from the public” ([Directive No. 1150/2026, Art. 95(1)](../directives/1150-2026.md#art-95))
 
 ### Investment limits for schemes
 
-- **Invest at least 30% of paid-up capital within six months.** “A Scheme shall invest at least thirty percent (30%) of its total paid up capital within Six (6) months” ([Directive No. 1150/2026, Art. 10(1)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-10))
-- **Borrowing is capped at 20% of net asset value (40% for a REIF if permitted).** “Total borrowing by the Scheme shall not exceed 20% of its net asset value.” ([Directive No. 1150/2026, Art. 12(1)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-12))
-- **Money market fund: at most 20% in one entity.** “A Money Market Fund shall not invest more than twenty percent (20%) of the Scheme’s assets in a single entity.” ([Directive No. 1150/2026, Art. 17(1)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-17))
-- **Mutual fund: at most 20% in one entity.** “A Mutual Fund shall not invest more than twenty percent (20%) of the Scheme’s assets in single entity.” ([Directive No. 1150/2026, Art. 19(2)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-19))
-- **REIF: at least 80% in income generating real estate and 90% of distributable profit paid out.** “distribute at least ninety percent (90%) of its Distributable Profit to its security holders” ([Directive No. 1150/2026, Art. 20(1)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-20))
-- **ETF: at least 80% in the tracked index or basket.** “where it invests at least eighty percent (80%) of its net asset value in the assets comprising the tracked index” ([Directive No. 1150/2026, Art. 23(1)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-23))
-- **A redemption suspension may not exceed 28 business days unless re-authorized.** “A suspension shall not exceed 28 business days, unless re-authorized by the Authority” ([Directive No. 1150/2026, Art. 132(5)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-132))
+- **Invest at least 30% of paid-up capital within six months.** “A Scheme shall invest at least thirty percent (30%) of its total paid up capital within Six (6) months” ([Directive No. 1150/2026, Art. 10(1)](../directives/1150-2026.md#art-10))
+- **Borrowing is capped at 20% of net asset value; a REIF may be permitted up to 40% (sub-article 2), and the limits do not apply to an AIF offered to Qualified Investors (sub-article 3).** “Total borrowing by the Scheme shall not exceed 20% of its net asset value.” ([Directive No. 1150/2026, Art. 12(1)](../directives/1150-2026.md#art-12))
+- **Money market fund: at most 20% in one entity.** “A Money Market Fund shall not invest more than twenty percent (20%) of the Scheme’s assets in a single entity.” ([Directive No. 1150/2026, Art. 17(1)](../directives/1150-2026.md#art-17))
+- **Mutual fund: at most 20% in one entity.** “A Mutual Fund shall not invest more than twenty percent (20%) of the Scheme’s assets in single entity.” ([Directive No. 1150/2026, Art. 19(2)](../directives/1150-2026.md#art-19))
+- **REIF: at least 80% in income generating real estate and 90% of distributable profit paid out.** “distribute at least ninety percent (90%) of its Distributable Profit to its security holders” ([Directive No. 1150/2026, Art. 20(1)](../directives/1150-2026.md#art-20))
+- **ETF: at least 80% in the tracked index or basket.** “where it invests at least eighty percent (80%) of its net asset value in the assets comprising the tracked index” ([Directive No. 1150/2026, Art. 23(1)](../directives/1150-2026.md#art-23))
+- **A redemption suspension may not exceed 28 business days unless re-authorized.** “A suspension shall not exceed 28 business days, unless re-authorized by the Authority” ([Directive No. 1150/2026, Art. 132(5)](../directives/1150-2026.md#art-132))
 
 ### Sanctions and appeals
 
-- **Late ongoing disclosures: Birr 10,000 plus Birr 1,000 a day.** “may impose an administrative fine of 10,000 Birr, together with an additional 1,000 Birr for each day of default” ([Directive No. 1150/2026, Art. 160(1)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-160))
-- **Late redemption payment: Birr 100,000 to 1,000,000 plus Birr 10,000 a day.** “may impose an administrative fine of 100,000 Birr to 1,000,000 Birr, together with an additional 10,000 Birr for each day of default” ([Directive No. 1150/2026, Art. 167(1)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-167))
-- **Any other breach: Birr 50,000 to 300,000.** “the Authority may impose a fine of fifty thousand (50,000) Birr to three hundred thousand (300,000) Birr” ([Directive No. 1150/2026, Art. 170](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-170))
+- **Late ongoing disclosures: Birr 10,000 plus Birr 1,000 a day.** “may impose an administrative fine of 10,000 Birr, together with an additional 1,000 Birr for each day of default” ([Directive No. 1150/2026, Art. 160(1)](../directives/1150-2026.md#art-160))
+- **Late redemption payment: Birr 100,000 to 1,000,000 plus Birr 10,000 a day.** “may impose an administrative fine of 100,000 Birr to 1,000,000 Birr, together with an additional 10,000 Birr for each day of default” ([Directive No. 1150/2026, Art. 167(1)](../directives/1150-2026.md#art-167))
+- **Any other breach: Birr 50,000 to 300,000.** “the Authority may impose a fine of fifty thousand (50,000) Birr to three hundred thousand (300,000) Birr” ([Directive No. 1150/2026, Art. 170](../directives/1150-2026.md#art-170))
 
 ## All articles written for this provider
 
 | Directive | Article | Title |
 |---|---|---|
-| 1150/2026 | [Art. 4](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-4) | Permissible Legal Forms |
-| 1150/2026 | [Art. 5](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-5) | Scheme Types |
-| 1150/2026 | [Art. 6](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-6) | Requirement to Register the Scheme |
-| 1150/2026 | [Art. 7](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-7) | Required Service Providers |
-| 1150/2026 | [Art. 8](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-8) | Investment Policy |
-| 1150/2026 | [Art. 9](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-9) | Scheme Portfolio Requirements |
-| 1150/2026 | [Art. 10](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-10) | Investment Timeline |
-| 1150/2026 | [Art. 11](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-11) | Requirement to List Securities |
-| 1150/2026 | [Art. 12](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-12) | Applicable Borrowing limits |
-| 1150/2026 | [Art. 13](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-13) | Securities Lending |
-| 1150/2026 | [Art. 14](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-14) | Restrictions on Scheme Assets |
-| 1150/2026 | [Art. 15](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-15) | Prohibited Guarantees and Indemnities |
-| 1150/2026 | [Art. 16](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-16) | Money Market Fund Requirements |
-| 1150/2026 | [Art. 17](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-17) | Scheme Portfolio Composition Requirements of Money Market Funds |
-| 1150/2026 | [Art. 18](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-18) | Mutual Fund Requirements |
-| 1150/2026 | [Art. 19](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-19) | Scheme Portfolio Composition Requirements of a Mutual Fund |
-| 1150/2026 | [Art. 20](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-20) | REIF Requirements |
-| 1150/2026 | [Art. 21](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-21) | Scope and Limitations applicable to Property Investments |
-| 1150/2026 | [Art. 22](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-22) | Scheme Portfolio Composition Requirements of a REIF |
-| 1150/2026 | [Art. 23](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-23) | Exchange Traded Fund requirements |
-| 1150/2026 | [Art. 24](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-24) | Investment objective and Index requirements |
-| 1150/2026 | [Art. 25](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-25) | AIF Requirements |
-| 1150/2026 | [Art. 26](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-26) | AIF for Property Investments |
-| 1150/2026 | [Art. 27](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-27) | Special Designation Scheme Criteria |
-| 1150/2026 | [Art. 28](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-28) | Application Procedure for Registration |
-| 1150/2026 | [Art. 29](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-29) | Application Form |
-| 1150/2026 | [Art. 30](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-30) | Documents Accompanying Application |
-| 1150/2026 | [Art. 31](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-31) | Application Process |
-| 1150/2026 | [Art. 32](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-32) | Approval of the Application for Registration |
-| 1150/2026 | [Art. 33](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-33) | Renewal of Registration |
-| 1150/2026 | [Art. 34](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-34) | Rejection of the Application for Registration |
-| 1150/2026 | [Art. 35](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-35) | Board of Directors |
-| 1150/2026 | [Art. 36](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-36) | Governance in Real Estate Investment Fund |
-| 1150/2026 | [Art. 37](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-37) | Role of the Board |
-| 1150/2026 | [Art. 38](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-38) | Board Committees |
-| 1150/2026 | [Art. 39](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-39) | Conflicts of interest |
-| 1150/2026 | [Art. 40](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-40) | Security Holders’ approval of changes to the Scheme |
-| 1150/2026 | [Art. 41](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-41) | Security Holders’ Meetings |
-| 1150/2026 | [Art. 73](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-73) | Fees and Charges |
-| 1150/2026 | [Art. 74](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-74) | Prohibition |
-| 1150/2026 | [Art. 75](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-75) | Information Required in all Offer Documents |
-| 1150/2026 | [Art. 76](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-76) | Offer Documents of Real Estate Investment Fund |
-| 1150/2026 | [Art. 77](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-77) | Offer Documents of an AIF investing in Property Investment |
-| 1150/2026 | [Art. 78](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-78) | Offer Documents of a Special Designation Fund |
-| 1150/2026 | [Art. 79](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-79) | Registration Statement for Units or Shares |
-| 1150/2026 | [Art. 80](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-80) | Persons Responsible for Prospectus |
-| 1150/2026 | [Art. 81](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-81) | General Requirements |
-| 1150/2026 | [Art. 82](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-82) | The Prospectus of a Scheme |
-| 1150/2026 | [Art. 83](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-83) | Details of the Scheme |
-| 1150/2026 | [Art. 84](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-84) | Information on the Investment Policy |
-| 1150/2026 | [Art. 85](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-85) | Information on the Units or Shares |
-| 1150/2026 | [Art. 86](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-86) | Dividend or distribution policy |
-| 1150/2026 | [Art. 87](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-87) | Details of the Operator |
-| 1150/2026 | [Art. 88](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-88) | Details on the Custodial Arrangements |
-| 1150/2026 | [Art. 89](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-89) | Board of the Scheme |
-| 1150/2026 | [Art. 90](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-90) | Payments out of the Scheme Portfolio |
-| 1150/2026 | [Art. 91](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-91) | Other Material Information |
-| 1150/2026 | [Art. 92](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-92) | Prospectus of an Exchange-Traded Fund |
-| 1150/2026 | [Art. 93](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-93) | General Requirement |
-| 1150/2026 | [Art. 94](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-94) | Contents Of Key Investor Information Document |
-| 1150/2026 | [Art. 95](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-95) | Securities Exempt from Registration |
-| 1150/2026 | [Art. 96](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-96) | Investor Disclosures for Securities Exempt from Registration |
-| 1150/2026 | [Art. 97](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-97) | Content of the Subscription Agreement |
-| 1150/2026 | [Art. 98](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-98) | Advertisements |
-| 1150/2026 | [Art. 99](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-99) | The Operator’s Responsibilities in Advertisements |
-| 1150/2026 | [Art. 100](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-100) | Applicability |
-| 1150/2026 | [Art. 101](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-101) | Requirements |
-| 1150/2026 | [Art. 102](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-102) | Current Disclosures |
-| 1150/2026 | [Art. 103](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-103) | Requirements of Periodic Disclosures |
-| 1150/2026 | [Art. 104](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-104) | Content of Periodic Disclosures |
-| 1150/2026 | [Art. 105](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-105) | Disclosure on Related Party Transactions |
-| 1150/2026 | [Art. 106](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-106) | Semi-annual Report |
-| 1150/2026 | [Art. 107](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-107) | Annual Report |
-| 1150/2026 | [Art. 108](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-108) | Ongoing Disclosure of an AIF |
-| 1150/2026 | [Art. 109](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-109) | Current Disclosure by an AIF |
-| 1150/2026 | [Art. 113](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-113) | Performance Related Information |
-| 1150/2026 | [Art. 114](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-114) | Performance Measurement Report |
-| 1150/2026 | [Art. 115](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-115) | Performance Calculation Methodologies |
-| 1150/2026 | [Art. 116](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-116) | Valuation Report |
-| 1150/2026 | [Art. 117](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-117) | Valuation Principles, Policies and Procedures |
-| 1150/2026 | [Art. 118](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-118) | Real Estate Valuation Report |
-| 1150/2026 | [Art. 119](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-119) | Application of General Requirements |
-| 1150/2026 | [Art. 120](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-120) | Application of the Commercial Code |
-| 1150/2026 | [Art. 121](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-121) | Establishment of the Scheme |
-| 1150/2026 | [Art. 122](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-122) | Requirement of a Rulebook |
-| 1150/2026 | [Art. 123](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-123) | Valuation Points |
-| 1150/2026 | [Art. 124](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-124) | Operators’ Additional Capacity Requirements |
-| 1150/2026 | [Art. 125](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-125) | Issuance and Redemption of Units |
-| 1150/2026 | [Art. 126](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-126) | Creation of Units |
-| 1150/2026 | [Art. 127](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-127) | Issue of Units |
-| 1150/2026 | [Art. 128](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-128) | Redemption of Units |
-| 1150/2026 | [Art. 129](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-129) | Cancellation of units |
-| 1150/2026 | [Art. 130](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-130) | Refusal to Create or Cancel Units |
-| 1150/2026 | [Art. 131](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-131) | Modification to Units Issued or Cancelled |
-| 1150/2026 | [Art. 132](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-132) | Suspension of Issue and Redemption of Units |
-| 1150/2026 | [Art. 133](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-133) | Resumption of issue and redemption of Units |
-| 1150/2026 | [Art. 134](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-134) | Charges related to Issuance |
-| 1150/2026 | [Art. 135](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-135) | Charges related to Redemption |
-| 1150/2026 | [Art. 136](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-136) | Dilution Levy |
-| 1150/2026 | [Art. 137](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-137) | The role of Board of Directors |
-| 1150/2026 | [Art. 138](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-138) | Role and Duties of the CIS Operator |
-| 1150/2026 | [Art. 139](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-139) | Role and Duties of the Custodian |
-| 1150/2026 | [Art. 140](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-140) | Authorized Participant Requirements |
-| 1150/2026 | [Art. 141](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-141) | Creation and Redemption of Units |
-| 1150/2026 | [Art. 142](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-142) | Secondary Market Trading |
-| 1150/2026 | [Art. 143](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-143) | Establishment of Sub-Schemes |
-| 1150/2026 | [Art. 144](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-144) | Application for the Creation of Sub-Schemes |
-| 1150/2026 | [Art. 145](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-145) | Governance and Management |
-| 1150/2026 | [Art. 146](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-146) | Segregation of Assets and Liabilities |
-| 1150/2026 | [Art. 147](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-147) | Professional Parties Appointment |
-| 1150/2026 | [Art. 148](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-148) | Record-Keeping |
-| 1150/2026 | [Art. 149](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-149) | Cross-Investment Between Sub-Schemes |
-| 1150/2026 | [Art. 150](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-150) | Disclosure |
-| 1150/2026 | [Art. 151](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-151) | Dissolution of Sub-Schemes |
-| 1150/2026 | [Art. 152](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-152) | Mergers, Acquisitions, and other Combinations |
-| 1150/2026 | [Art. 153](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-153) | Dissolution and Winding-up of the Scheme |
-| 1150/2026 | [Art. 154](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-154) | Accounting and Reports |
-| 1150/2026 | [Art. 155](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-155) | The Final Report |
-| 1150/2026 | [Art. 156](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-156) | Compliance Report |
-| 1150/2026 | [Art. 157](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-157) | Unauthorized Publication |
-| 1150/2026 | [Art. 158](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-158) | Unauthorized Activities |
-| 1150/2026 | [Art. 159](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-159) | Late Filing in Relation to a Public Offer of Units or Shares |
-| 1150/2026 | [Art. 160](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-160) | Late Filing of Ongoing Information Disclosures |
-| 1150/2026 | [Art. 161](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-161) | Failure to Discharge Operator Obligations |
-| 1150/2026 | [Art. 162](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-162) | Failure to Maintain Separate Accounting Records for Each Sub-Scheme |
-| 1150/2026 | [Art. 163](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-163) | Failure to Segregate Assets, Liabilities, or Accounts of Sub-Schemes |
-| 1150/2026 | [Art. 164](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-164) | Failure to Disclose Segregation of Assets and Liabilities of Sub-Schemes |
-| 1150/2026 | [Art. 165](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-165) | Issuance of Securities in Contravention of the Directive and Establishment Documents |
-| 1150/2026 | [Art. 166](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-166) | Failure to Honor Redemption Requests |
-| 1150/2026 | [Art. 167](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-167) | Failure to Redeem Units Within the Prescribed Time Period |
-| 1150/2026 | [Art. 168](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-168) | Unlawful Suspension of the Issue or Redemption of Units |
-| 1150/2026 | [Art. 169](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-169) | Failure to Include Mandatory Segregation Clauses |
-| 1150/2026 | [Art. 170](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-170) | Other violations |
-| 996/2024 | [Art. 14](../directives/996-2024-fee-directive.md#art-14) | Collective Investment Schemes |
+| 1150/2026 | [Art. 4](../directives/1150-2026.md#art-4) | Permissible Legal Forms |
+| 1150/2026 | [Art. 5](../directives/1150-2026.md#art-5) | Scheme Types |
+| 1150/2026 | [Art. 6](../directives/1150-2026.md#art-6) | Requirement to Register the Scheme |
+| 1150/2026 | [Art. 7](../directives/1150-2026.md#art-7) | Required Service Providers |
+| 1150/2026 | [Art. 8](../directives/1150-2026.md#art-8) | Investment Policy |
+| 1150/2026 | [Art. 9](../directives/1150-2026.md#art-9) | Scheme Portfolio Requirements |
+| 1150/2026 | [Art. 10](../directives/1150-2026.md#art-10) | Investment Timeline |
+| 1150/2026 | [Art. 11](../directives/1150-2026.md#art-11) | Requirement to List Securities |
+| 1150/2026 | [Art. 12](../directives/1150-2026.md#art-12) | Applicable Borrowing limits |
+| 1150/2026 | [Art. 13](../directives/1150-2026.md#art-13) | Securities Lending |
+| 1150/2026 | [Art. 14](../directives/1150-2026.md#art-14) | Restrictions on Scheme Assets |
+| 1150/2026 | [Art. 15](../directives/1150-2026.md#art-15) | Prohibited Guarantees and Indemnities |
+| 1150/2026 | [Art. 16](../directives/1150-2026.md#art-16) | Money Market Fund Requirements |
+| 1150/2026 | [Art. 17](../directives/1150-2026.md#art-17) | Scheme Portfolio Composition Requirements of Money Market Funds |
+| 1150/2026 | [Art. 18](../directives/1150-2026.md#art-18) | Mutual Fund Requirements |
+| 1150/2026 | [Art. 19](../directives/1150-2026.md#art-19) | Scheme Portfolio Composition Requirements of a Mutual Fund |
+| 1150/2026 | [Art. 20](../directives/1150-2026.md#art-20) | REIF Requirements |
+| 1150/2026 | [Art. 21](../directives/1150-2026.md#art-21) | Scope and Limitations applicable to Property Investments |
+| 1150/2026 | [Art. 22](../directives/1150-2026.md#art-22) | Scheme Portfolio Composition Requirements of a REIF |
+| 1150/2026 | [Art. 23](../directives/1150-2026.md#art-23) | Exchange Traded Fund requirements |
+| 1150/2026 | [Art. 24](../directives/1150-2026.md#art-24) | Investment objective and Index requirements |
+| 1150/2026 | [Art. 25](../directives/1150-2026.md#art-25) | AIF Requirements |
+| 1150/2026 | [Art. 26](../directives/1150-2026.md#art-26) | AIF for Property Investments |
+| 1150/2026 | [Art. 27](../directives/1150-2026.md#art-27) | Special Designation Scheme Criteria |
+| 1150/2026 | [Art. 28](../directives/1150-2026.md#art-28) | Application Procedure for Registration |
+| 1150/2026 | [Art. 29](../directives/1150-2026.md#art-29) | Application Form |
+| 1150/2026 | [Art. 30](../directives/1150-2026.md#art-30) | Documents Accompanying Application |
+| 1150/2026 | [Art. 31](../directives/1150-2026.md#art-31) | Application Process |
+| 1150/2026 | [Art. 32](../directives/1150-2026.md#art-32) | Approval of the Application for Registration |
+| 1150/2026 | [Art. 33](../directives/1150-2026.md#art-33) | Renewal of Registration |
+| 1150/2026 | [Art. 34](../directives/1150-2026.md#art-34) | Rejection of the Application for Registration |
+| 1150/2026 | [Art. 35](../directives/1150-2026.md#art-35) | Board of Directors |
+| 1150/2026 | [Art. 36](../directives/1150-2026.md#art-36) | Governance in Real Estate Investment Fund |
+| 1150/2026 | [Art. 37](../directives/1150-2026.md#art-37) | Role of the Board |
+| 1150/2026 | [Art. 38](../directives/1150-2026.md#art-38) | Board Committees |
+| 1150/2026 | [Art. 39](../directives/1150-2026.md#art-39) | Conflicts of interest |
+| 1150/2026 | [Art. 40](../directives/1150-2026.md#art-40) | Security Holders’ approval of changes to the Scheme |
+| 1150/2026 | [Art. 41](../directives/1150-2026.md#art-41) | Security Holders’ Meetings |
+| 1150/2026 | [Art. 73](../directives/1150-2026.md#art-73) | Fees and Charges |
+| 1150/2026 | [Art. 74](../directives/1150-2026.md#art-74) | Prohibition |
+| 1150/2026 | [Art. 75](../directives/1150-2026.md#art-75) | Information Required in all Offer Documents |
+| 1150/2026 | [Art. 76](../directives/1150-2026.md#art-76) | Offer Documents of Real Estate Investment Fund |
+| 1150/2026 | [Art. 77](../directives/1150-2026.md#art-77) | Offer Documents of an AIF investing in Property Investment |
+| 1150/2026 | [Art. 78](../directives/1150-2026.md#art-78) | Offer Documents of a Special Designation Fund |
+| 1150/2026 | [Art. 79](../directives/1150-2026.md#art-79) | Registration Statement for Units or Shares |
+| 1150/2026 | [Art. 80](../directives/1150-2026.md#art-80) | Persons Responsible for Prospectus |
+| 1150/2026 | [Art. 81](../directives/1150-2026.md#art-81) | General Requirements |
+| 1150/2026 | [Art. 82](../directives/1150-2026.md#art-82) | The Prospectus of a Scheme |
+| 1150/2026 | [Art. 83](../directives/1150-2026.md#art-83) | Details of the Scheme |
+| 1150/2026 | [Art. 84](../directives/1150-2026.md#art-84) | Information on the Investment Policy |
+| 1150/2026 | [Art. 85](../directives/1150-2026.md#art-85) | Information on the Units or Shares |
+| 1150/2026 | [Art. 86](../directives/1150-2026.md#art-86) | Dividend or distribution policy |
+| 1150/2026 | [Art. 87](../directives/1150-2026.md#art-87) | Details of the Operator |
+| 1150/2026 | [Art. 88](../directives/1150-2026.md#art-88) | Details on the Custodial Arrangements |
+| 1150/2026 | [Art. 89](../directives/1150-2026.md#art-89) | Board of the Scheme |
+| 1150/2026 | [Art. 90](../directives/1150-2026.md#art-90) | Payments out of the Scheme Portfolio |
+| 1150/2026 | [Art. 91](../directives/1150-2026.md#art-91) | Other Material Information |
+| 1150/2026 | [Art. 92](../directives/1150-2026.md#art-92) | Prospectus of an Exchange-Traded Fund |
+| 1150/2026 | [Art. 93](../directives/1150-2026.md#art-93) | General Requirement |
+| 1150/2026 | [Art. 94](../directives/1150-2026.md#art-94) | Contents Of Key Investor Information Document |
+| 1150/2026 | [Art. 95](../directives/1150-2026.md#art-95) | Securities Exempt from Registration |
+| 1150/2026 | [Art. 96](../directives/1150-2026.md#art-96) | Investor Disclosures for Securities Exempt from Registration |
+| 1150/2026 | [Art. 97](../directives/1150-2026.md#art-97) | Content of the Subscription Agreement |
+| 1150/2026 | [Art. 98](../directives/1150-2026.md#art-98) | Advertisements |
+| 1150/2026 | [Art. 99](../directives/1150-2026.md#art-99) | The Operator’s Responsibilities in Advertisements |
+| 1150/2026 | [Art. 100](../directives/1150-2026.md#art-100) | Applicability |
+| 1150/2026 | [Art. 101](../directives/1150-2026.md#art-101) | Requirements |
+| 1150/2026 | [Art. 102](../directives/1150-2026.md#art-102) | Current Disclosures |
+| 1150/2026 | [Art. 103](../directives/1150-2026.md#art-103) | Requirements of Periodic Disclosures |
+| 1150/2026 | [Art. 104](../directives/1150-2026.md#art-104) | Content of Periodic Disclosures |
+| 1150/2026 | [Art. 105](../directives/1150-2026.md#art-105) | Disclosure on Related Party Transactions |
+| 1150/2026 | [Art. 106](../directives/1150-2026.md#art-106) | Semi-annual Report |
+| 1150/2026 | [Art. 107](../directives/1150-2026.md#art-107) | Annual Report |
+| 1150/2026 | [Art. 108](../directives/1150-2026.md#art-108) | Ongoing Disclosure of an AIF |
+| 1150/2026 | [Art. 109](../directives/1150-2026.md#art-109) | Current Disclosure by an AIF |
+| 1150/2026 | [Art. 113](../directives/1150-2026.md#art-113) | Performance Related Information |
+| 1150/2026 | [Art. 114](../directives/1150-2026.md#art-114) | Performance Measurement Report |
+| 1150/2026 | [Art. 115](../directives/1150-2026.md#art-115) | Performance Calculation Methodologies |
+| 1150/2026 | [Art. 116](../directives/1150-2026.md#art-116) | Valuation Report |
+| 1150/2026 | [Art. 117](../directives/1150-2026.md#art-117) | Valuation Principles, Policies and Procedures |
+| 1150/2026 | [Art. 118](../directives/1150-2026.md#art-118) | Real Estate Valuation Report |
+| 1150/2026 | [Art. 119](../directives/1150-2026.md#art-119) | Application of General Requirements |
+| 1150/2026 | [Art. 120](../directives/1150-2026.md#art-120) | Application of the Commercial Code |
+| 1150/2026 | [Art. 121](../directives/1150-2026.md#art-121) | Establishment of the Scheme |
+| 1150/2026 | [Art. 122](../directives/1150-2026.md#art-122) | Requirement of a Rulebook |
+| 1150/2026 | [Art. 123](../directives/1150-2026.md#art-123) | Valuation Points |
+| 1150/2026 | [Art. 124](../directives/1150-2026.md#art-124) | Operators’ Additional Capacity Requirements |
+| 1150/2026 | [Art. 125](../directives/1150-2026.md#art-125) | Issuance and Redemption of Units |
+| 1150/2026 | [Art. 126](../directives/1150-2026.md#art-126) | Creation of Units |
+| 1150/2026 | [Art. 127](../directives/1150-2026.md#art-127) | Issue of Units |
+| 1150/2026 | [Art. 128](../directives/1150-2026.md#art-128) | Redemption of Units |
+| 1150/2026 | [Art. 129](../directives/1150-2026.md#art-129) | Cancellation of units |
+| 1150/2026 | [Art. 130](../directives/1150-2026.md#art-130) | Refusal to Create or Cancel Units |
+| 1150/2026 | [Art. 131](../directives/1150-2026.md#art-131) | Modification to Units Issued or Cancelled |
+| 1150/2026 | [Art. 132](../directives/1150-2026.md#art-132) | Suspension of Issue and Redemption of Units |
+| 1150/2026 | [Art. 133](../directives/1150-2026.md#art-133) | Resumption of issue and redemption of Units |
+| 1150/2026 | [Art. 134](../directives/1150-2026.md#art-134) | Charges related to Issuance |
+| 1150/2026 | [Art. 135](../directives/1150-2026.md#art-135) | Charges related to Redemption |
+| 1150/2026 | [Art. 136](../directives/1150-2026.md#art-136) | Dilution Levy |
+| 1150/2026 | [Art. 137](../directives/1150-2026.md#art-137) | The role of Board of Directors |
+| 1150/2026 | [Art. 138](../directives/1150-2026.md#art-138) | Role and Duties of the CIS Operator |
+| 1150/2026 | [Art. 139](../directives/1150-2026.md#art-139) | Role and Duties of the Custodian |
+| 1150/2026 | [Art. 140](../directives/1150-2026.md#art-140) | Authorized Participant Requirements |
+| 1150/2026 | [Art. 141](../directives/1150-2026.md#art-141) | Creation and Redemption of Units |
+| 1150/2026 | [Art. 142](../directives/1150-2026.md#art-142) | Secondary Market Trading |
+| 1150/2026 | [Art. 143](../directives/1150-2026.md#art-143) | Establishment of Sub-Schemes |
+| 1150/2026 | [Art. 144](../directives/1150-2026.md#art-144) | Application for the Creation of Sub-Schemes |
+| 1150/2026 | [Art. 145](../directives/1150-2026.md#art-145) | Governance and Management |
+| 1150/2026 | [Art. 146](../directives/1150-2026.md#art-146) | Segregation of Assets and Liabilities |
+| 1150/2026 | [Art. 147](../directives/1150-2026.md#art-147) | Professional Parties Appointment |
+| 1150/2026 | [Art. 148](../directives/1150-2026.md#art-148) | Record-Keeping |
+| 1150/2026 | [Art. 149](../directives/1150-2026.md#art-149) | Cross-Investment Between Sub-Schemes |
+| 1150/2026 | [Art. 150](../directives/1150-2026.md#art-150) | Disclosure |
+| 1150/2026 | [Art. 151](../directives/1150-2026.md#art-151) | Dissolution of Sub-Schemes |
+| 1150/2026 | [Art. 152](../directives/1150-2026.md#art-152) | Mergers, Acquisitions, and other Combinations |
+| 1150/2026 | [Art. 153](../directives/1150-2026.md#art-153) | Dissolution and Winding-up of the Scheme |
+| 1150/2026 | [Art. 154](../directives/1150-2026.md#art-154) | Accounting and Reports |
+| 1150/2026 | [Art. 155](../directives/1150-2026.md#art-155) | The Final Report |
+| 1150/2026 | [Art. 156](../directives/1150-2026.md#art-156) | Compliance Report |
+| 1150/2026 | [Art. 157](../directives/1150-2026.md#art-157) | Unauthorized Publication |
+| 1150/2026 | [Art. 158](../directives/1150-2026.md#art-158) | Unauthorized Activities |
+| 1150/2026 | [Art. 159](../directives/1150-2026.md#art-159) | Late Filing in Relation to a Public Offer of Units or Shares |
+| 1150/2026 | [Art. 160](../directives/1150-2026.md#art-160) | Late Filing of Ongoing Information Disclosures |
+| 1150/2026 | [Art. 161](../directives/1150-2026.md#art-161) | Failure to Discharge Operator Obligations |
+| 1150/2026 | [Art. 162](../directives/1150-2026.md#art-162) | Failure to Maintain Separate Accounting Records for Each Sub-Scheme |
+| 1150/2026 | [Art. 163](../directives/1150-2026.md#art-163) | Failure to Segregate Assets, Liabilities, or Accounts of Sub-Schemes |
+| 1150/2026 | [Art. 164](../directives/1150-2026.md#art-164) | Failure to Disclose Segregation of Assets and Liabilities of Sub-Schemes |
+| 1150/2026 | [Art. 165](../directives/1150-2026.md#art-165) | Issuance of Securities in Contravention of the Directive and Establishment Documents |
+| 1150/2026 | [Art. 166](../directives/1150-2026.md#art-166) | Failure to Honor Redemption Requests |
+| 1150/2026 | [Art. 167](../directives/1150-2026.md#art-167) | Failure to Redeem Units Within the Prescribed Time Period |
+| 1150/2026 | [Art. 168](../directives/1150-2026.md#art-168) | Unlawful Suspension of the Issue or Redemption of Units |
+| 1150/2026 | [Art. 169](../directives/1150-2026.md#art-169) | Failure to Include Mandatory Segregation Clauses |
+| 1150/2026 | [Art. 170](../directives/1150-2026.md#art-170) | Other violations |
+| 996/2024 | [Art. 14](../directives/996-2024.md#art-14) | Collective Investment Schemes |

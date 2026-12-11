@@ -136,3 +136,9 @@
 - find: "applicant stating the long-term objectives of the individual and services to be"
   replace: "applicant stating the long-term objectives of the individual and services to be rendered;"
   note: p19, last word hidden by stamp (checked against page image)
+- find: "A\\list of shareholders"
+  replace: "A list of shareholders"
+- find: ", account(s) to other"
+  replace: "account(s) to other"
+- find: "Portfolio/Manager"
+  replace: "Portfolio Manager"

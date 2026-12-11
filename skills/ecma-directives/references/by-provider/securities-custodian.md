@@ -10,81 +10,81 @@ Key provisions with the operative words quoted. This is a guide to the directive
 
 | Item | Amount | Source |
 |---|---|---|
-| Minimum capital: Securities Custodian | Birr 100,000,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#sch-1) |
-| Application fee: Securities Custodian | Birr 60,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024-fee-directive.md#art-5) |
-| Licensing fee: Securities Custodian | Birr 1,000,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024-fee-directive.md#art-6) |
-| Annual renewal fee: Securities Custodian | Birr 500,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024-fee-directive.md#art-7) |
+| Minimum capital: Securities Custodian | Birr 100,000,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024.md#sch-1) |
+| Application fee: Securities Custodian | Birr 60,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024.md#art-5) |
+| Licensing fee: Securities Custodian | Birr 1,000,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024.md#art-6) |
+| Annual renewal fee: Securities Custodian | Birr 500,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024.md#art-7) |
 
 ## Key provisions
 
 ### Licensing and registration
 
-- **Only a share company or private limited company may apply.** “shall be eligible to apply for a Securities Custodian License” ([Directive No. 980/2024, Art. 78](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-78))
-- **A sample custodial agreement must accompany the application.** “shall provide a sample of a custodial agreement to be executed by its clients” ([Directive No. 980/2024, Art. 79](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-79))
-- **A commercial bank may act as custodian with its regulator's no-objection and the Authority's approval.** “a commercial bank may serve as a Custodian to a Scheme subject to obtaining a no-objection” ([Directive No. 1150/2026, Art. 57(2)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-57))
+- **Only a share company or private limited company may apply.** “shall be eligible to apply for a Securities Custodian License” ([Directive No. 980/2024, Art. 78](../directives/980-2024.md#art-78))
+- **A sample custodial agreement must accompany the application.** “shall provide a sample of a custodial agreement to be executed by its clients” ([Directive No. 980/2024, Art. 79](../directives/980-2024.md#art-79))
+- **A commercial bank may act as custodian with its regulator's no-objection and the Authority's approval.** “a commercial bank may serve as a Custodian to a Scheme subject to obtaining a no-objection” ([Directive No. 1150/2026, Art. 57(2)](../directives/1150-2026.md#art-57))
 
 ### Capital, guarantees and liquidity
 
-- **Liquid assets must be at least 40% of total assets.** “The liquid assets of a Capital Market Service Provider shall make up at least forty percent (40%) of its total assets.” ([Directive No. 980/2024, Art. 138(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-138))
+- **Liquid assets must be at least 40% of total assets.** “The liquid assets of a Capital Market Service Provider shall make up at least forty percent (40%) of its total assets.” ([Directive No. 980/2024, Art. 138(2)](../directives/980-2024.md#art-138))
 
 ### Governance and required personnel
 
-- **Needs a Chief Custodial Services Officer as an Appointed Representative.** “shall have a Chief Custodial Services Officer licensed by the Authority as an Appointed Representative” ([Directive No. 1150/2026, Art. 57(6)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-57))
+- **Needs a Chief Custodial Services Officer as an Appointed Representative.** “shall have a Chief Custodial Services Officer licensed by the Authority as an Appointed Representative” ([Directive No. 1150/2026, Art. 57(6)](../directives/1150-2026.md#art-57))
 
 ### Approvals and notifications
 
-- **A no-objection from the Authority is needed before keeping a nominee account.** “Obtain a no-objection from the Authority in advance, in the format specified by the Authority” ([Directive No. 980/2024, Art. 13(2)(b)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-13))
+- **A no-objection from the Authority is needed before keeping a nominee account.** “Obtain a no-objection from the Authority in advance, in the format specified by the Authority” ([Directive No. 980/2024, Art. 13(2)(b)](../directives/980-2024.md#art-13))
 
 ### Reporting and disclosure deadlines
 
-- **Providers that manage client assets or provide brokerage send each client quarterly transaction and portfolio reports.** “Quarterly reports showing all transactions on behalf of the client including the Statement of account for the period” ([Directive No. 980/2024, Art. 23(3)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-23))
-- **Tell the Authority within 24 hours of false information or Operator breaches.** “shall submit a written notification within (24) twenty-four hours” ([Directive No. 1150/2026, Art. 63](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-63))
+- **Providers that manage client assets or provide brokerage send each client quarterly transaction and portfolio reports.** “Quarterly reports showing all transactions on behalf of the client including the Statement of account for the period” ([Directive No. 980/2024, Art. 23(3)](../directives/980-2024.md#art-23))
+- **Tell the Authority within 24 hours of false information or Operator breaches.** “shall submit a written notification within (24) twenty-four hours” ([Directive No. 1150/2026, Art. 63](../directives/1150-2026.md#art-63))
 
 ### Client money and assets
 
-- **Only brokers, dealers, investment banks and custodians may run nominee accounts.** “Only the following categories of Capital Market Service Provider shall be eligible to act as nominees and in this regard, operate nominee accounts” ([Directive No. 980/2024, Art. 13(1)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-13))
-- **Ending a client agreement needs the Authority's approval and at least 5 business days' notice.** “shall be for a minimum of five (5) business days” ([Directive No. 980/2024, Art. 82(1)(b)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-82))
-- **After termination, transfer assets within 2 business days of the client's instruction.** “Within two (2) business days of receipt of the information” ([Directive No. 980/2024, Art. 82(3)(b)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-82))
-- **Keep a separate custody account for each client and never mix clients' assets.** “shall not commingle the assets of one client with those of another client” ([Directive No. 980/2024, Art. 86(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-86))
-- **Forward notices received as registered holder to the Operator within 24 hours.** “The Custodian must, within 24 hours, forward to the Operator, all notices of meetings” ([Directive No. 1150/2026, Art. 59(5)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-59))
-- **Segregate scheme assets from its own, the Operator's and other schemes'.** “The Custodian shall ensure the property and assets entrusted to it are segregated from” ([Directive No. 1150/2026, Art. 60(1)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-60))
-- **Redemptions are paid within 5 business days of the instruction.** “shall, within Five (5) business days, pay to the unitholder the redemption price” ([Directive No. 1150/2026, Art. 128(4)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-128))
+- **Only brokers, dealers, investment banks and custodians may run nominee accounts.** “Only the following categories of Capital Market Service Provider shall be eligible to act as nominees and in this regard, operate nominee accounts” ([Directive No. 980/2024, Art. 13(1)](../directives/980-2024.md#art-13))
+- **Ending a client agreement needs the Authority's approval and at least 5 business days' notice.** “shall be for a minimum of five (5) business days” ([Directive No. 980/2024, Art. 82(1)(b)](../directives/980-2024.md#art-82))
+- **After termination, transfer assets within 2 business days of the client's instruction.** “Within two (2) business days of receipt of the information” ([Directive No. 980/2024, Art. 82(3)(b)](../directives/980-2024.md#art-82))
+- **Keep a separate custody account for each client and never mix clients' assets.** “shall not commingle the assets of one client with those of another client” ([Directive No. 980/2024, Art. 86(2)](../directives/980-2024.md#art-86))
+- **Forward notices received as registered holder to the Operator within 24 hours.** “The Custodian must, within 24 hours, forward to the Operator, all notices of meetings” ([Directive No. 1150/2026, Art. 59(5)](../directives/1150-2026.md#art-59))
+- **Segregate scheme assets from its own, the Operator's and other schemes'.** “The Custodian shall ensure the property and assets entrusted to it are segregated from” ([Directive No. 1150/2026, Art. 60(1)](../directives/1150-2026.md#art-60))
+- **The custodian pays redemptions within 5 business days of the Operator's instruction (not of the investor's request).** “shall, within Five (5) business days, pay to the unitholder the redemption price” ([Directive No. 1150/2026, Art. 128(4)](../directives/1150-2026.md#art-128))
 
 ### Permitted activities and conduct
 
-- **May not delegate except to a licensed custodian or a depository with the client's written consent.** “A Securities Custodian shall not assign or delegate its functions as a Securities Custodian to any other person unless” ([Directive No. 980/2024, Art. 81](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-81))
-- **Custody must be segregated from any other business.** “All activities relating to its business as Securities Custodian of securities shall be separate and segregated from all other activities” ([Directive No. 980/2024, Art. 83(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-83))
+- **May not delegate except to a licensed custodian or a depository with the client's written consent.** “A Securities Custodian shall not assign or delegate its functions as a Securities Custodian to any other person unless” ([Directive No. 980/2024, Art. 81](../directives/980-2024.md#art-81))
+- **Custody must be segregated from any other business.** “All activities relating to its business as Securities Custodian of securities shall be separate and segregated from all other activities” ([Directive No. 980/2024, Art. 83(2)](../directives/980-2024.md#art-83))
 
 ### Sanctions and appeals
 
-- **Custodian breaches: Birr 100,000 to 2,000,000.** “Where a Custodian commits the violation under Sub-Article (1)” ([Directive No. 1150/2026, Art. 158(3)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-158))
-- **Late redemption payment: Birr 100,000 to 1,000,000 plus Birr 10,000 a day.** “may impose an administrative fine of 100,000 Birr to 1,000,000 Birr, together with an additional 10,000 Birr for each day of default” ([Directive No. 1150/2026, Art. 167(1)](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-167))
-- **Any other breach: Birr 50,000 to 300,000.** “the Authority may impose a fine of fifty thousand (50,000) Birr to three hundred thousand (300,000) Birr” ([Directive No. 1150/2026, Art. 170](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-170))
+- **Custodian breaches: Birr 100,000 to 2,000,000.** “Where a Custodian commits the violation under Sub-Article (1), the Authority may impose an administrative fine of 100,000 Birr to 2,000,000 Birr” ([Directive No. 1150/2026, Art. 158(3)](../directives/1150-2026.md#art-158))
+- **Late redemption payment: Birr 100,000 to 1,000,000 plus Birr 10,000 a day.** “may impose an administrative fine of 100,000 Birr to 1,000,000 Birr, together with an additional 10,000 Birr for each day of default” ([Directive No. 1150/2026, Art. 167(1)](../directives/1150-2026.md#art-167))
+- **Any other breach: Birr 50,000 to 300,000.** “the Authority may impose a fine of fifty thousand (50,000) Birr to three hundred thousand (300,000) Birr” ([Directive No. 1150/2026, Art. 170](../directives/1150-2026.md#art-170))
 
 ## All articles written for this provider
 
 | Directive | Article | Title |
 |---|---|---|
-| 980/2024 | [Art. 13](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-13) | Operation of a Nominee Account |
-| 980/2024 | [Art. 78](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-78) | Eligibility |
-| 980/2024 | [Art. 79](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-79) | Additional Licensing Requirements |
-| 980/2024 | [Art. 80](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-80) | Authorized Activities of Securities Custodians |
-| 980/2024 | [Art. 81](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-81) | Prohibition of Delegations |
-| 980/2024 | [Art. 82](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-82) | Termination of a Securities Custodian Service Agreement |
-| 980/2024 | [Art. 83](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-83) | Related Functions |
-| 980/2024 | [Art. 84](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-84) | Securities Custodial Agreements with Clients |
-| 980/2024 | [Art. 85](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-85) | Use of a Nominee Account |
-| 980/2024 | [Art. 86](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-86) | Discretion on Clients Accounts |
-| 980/2024 | [Art. 87](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-87) | Relinquishment of a Custodian License |
-| 980/2024 | [Art. 175](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-175) | Securities Custodian |
-| 1150/2026 | [Art. 57](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-57) | Qualifying requirements for a Custodian |
-| 1150/2026 | [Art. 58](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-58) | Custodial Agreement |
-| 1150/2026 | [Art. 59](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-59) | Responsibilities of the Custodian |
-| 1150/2026 | [Art. 60](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-60) | Custodian’s Safekeeping Duty |
-| 1150/2026 | [Art. 61](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-61) | Custodian’s Roles and Responsibilities in Real Estate |
-| 1150/2026 | [Art. 62](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-62) | Outsourcing by the Custodian |
-| 1150/2026 | [Art. 63](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-63) | Reporting Obligation of the Custodian |
-| 1150/2026 | [Art. 64](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-64) | Resignation and Replacement of the Custodian |
-| 1150/2026 | [Art. 65](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-65) | Removal of the Custodian |
-| 1150/2026 | [Art. 111](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-111) | The Custodian’s Report |
-| 1150/2026 | [Art. 139](../directives/1150-2026-operation-of-collective-investment-schemes.md#art-139) | Role and Duties of the Custodian |
+| 980/2024 | [Art. 13](../directives/980-2024.md#art-13) | Operation of a Nominee Account |
+| 980/2024 | [Art. 78](../directives/980-2024.md#art-78) | Eligibility |
+| 980/2024 | [Art. 79](../directives/980-2024.md#art-79) | Additional Licensing Requirements |
+| 980/2024 | [Art. 80](../directives/980-2024.md#art-80) | Authorized Activities of Securities Custodians |
+| 980/2024 | [Art. 81](../directives/980-2024.md#art-81) | Prohibition of Delegations |
+| 980/2024 | [Art. 82](../directives/980-2024.md#art-82) | Termination of a Securities Custodian Service Agreement |
+| 980/2024 | [Art. 83](../directives/980-2024.md#art-83) | Related Functions |
+| 980/2024 | [Art. 84](../directives/980-2024.md#art-84) | Securities Custodial Agreements with Clients |
+| 980/2024 | [Art. 85](../directives/980-2024.md#art-85) | Use of a Nominee Account |
+| 980/2024 | [Art. 86](../directives/980-2024.md#art-86) | Discretion on Clients Accounts |
+| 980/2024 | [Art. 87](../directives/980-2024.md#art-87) | Relinquishment of a Custodian License |
+| 980/2024 | [Art. 175](../directives/980-2024.md#art-175) | Securities Custodian |
+| 1150/2026 | [Art. 57](../directives/1150-2026.md#art-57) | Qualifying requirements for a Custodian |
+| 1150/2026 | [Art. 58](../directives/1150-2026.md#art-58) | Custodial Agreement |
+| 1150/2026 | [Art. 59](../directives/1150-2026.md#art-59) | Responsibilities of the Custodian |
+| 1150/2026 | [Art. 60](../directives/1150-2026.md#art-60) | Custodian’s Safekeeping Duty |
+| 1150/2026 | [Art. 61](../directives/1150-2026.md#art-61) | Custodian’s Roles and Responsibilities in Real Estate |
+| 1150/2026 | [Art. 62](../directives/1150-2026.md#art-62) | Outsourcing by the Custodian |
+| 1150/2026 | [Art. 63](../directives/1150-2026.md#art-63) | Reporting Obligation of the Custodian |
+| 1150/2026 | [Art. 64](../directives/1150-2026.md#art-64) | Resignation and Replacement of the Custodian |
+| 1150/2026 | [Art. 65](../directives/1150-2026.md#art-65) | Removal of the Custodian |
+| 1150/2026 | [Art. 111](../directives/1150-2026.md#art-111) | The Custodian’s Report |
+| 1150/2026 | [Art. 139](../directives/1150-2026.md#art-139) | Role and Duties of the Custodian |

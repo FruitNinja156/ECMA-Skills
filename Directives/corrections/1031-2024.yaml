@@ -45,3 +45,5 @@
   replace: "c. Any other reports"
 - find: "[he Authority"
   replace: "The Authority"
+- find: "Ist day of July"
+  replace: "1st day of July"

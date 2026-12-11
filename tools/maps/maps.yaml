@@ -101,8 +101,8 @@ topics:
 # Pointers added at the end of a topic file.
 topic_notes:
   sanctions: "Fines for capital market service providers are set out offence by offence in [Directive No. 980/2024, Schedule Three](../directives/{980}#sch-3)."
-  capital: "Minimum capital for each service license is in [Directive No. 980/2024, Schedule One](../directives/{980}#sch-1)."
-  fees: "Fee schedules for service providers are in [Directive No. 996/2024, Articles 5 to 8](../directives/{996}#art-5)."
+  capital: "A Securities Market Maker's capital is set by the exchange with the Authority's approval. Minimum capital for each service license is in [Directive No. 980/2024, Schedule One](../directives/{980}#sch-1)."
+  fees: "Directive 996/2024 lists no fee for a Securities Market Maker. Fee schedules for service providers are in [Directive No. 996/2024, Articles 5 to 8](../directives/{996}#art-5)."
   people: "Qualification, experience and skill requirements for each role are in [Directive No. 980/2024, Schedule Two](../directives/{980}#sch-2-table-2)."
   aml: "The directives require compliance with the KYC Framework but do not contain it. The Framework itself is not in this corpus."
   conduct: "The full Code of Conduct is [Directive No. 980/2024, Part Twenty](../directives/{980}#art-158) (Articles 158 to 180)."

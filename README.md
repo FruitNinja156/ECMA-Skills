@@ -43,10 +43,13 @@ Run `python tools/build.py --dist` first; it writes the bundles to `dist/`.
 | Gemini CLI, Cursor, Copilot | Work inside this repository with the file from `adapters/` in the tool's usual location |
 | Anything else | Use `adapters/generic/system-prompt.md` with the files in `knowledge/` |
 
-None of these has been tested end to end yet.
+Only Claude Code has been tested so far: 30 of 30 questions answered as expected ([results](evals/results/2026-12-11-claude.md)). The other platforms have not been tried.
 
 ## Updating the corpus
 1. Add the new official PDF to `Directives/`.
 2. Run `python tools/convert_pdfs.py`. Fix structural OCR problems in `Directives/corrections/`, work through the checklist in `review/`, proofread the Markdown against the PDF, and record the reviewer in `Directives/manifest.yaml` (`verified_by`).
 3. Run `python tools/build.py`, then `python tools/validate.py`.
 4. Re-run the evals, update `CHANGELOG.md` with the new corpus date, and tag a release.
+
+## Licence
+The tools, guides and other original work here are under the [MIT licence](LICENSE). It does not cover the directive texts in `skills/ecma-directives/references/directives/` and `Directives/annexes/`, which are ECMA's official documents converted to Markdown. Check the official versions published by ECMA before relying on them.

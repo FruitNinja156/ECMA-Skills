@@ -10,46 +10,46 @@ Key provisions with the operative words quoted. This is a guide to the directive
 
 | Item | Amount | Source |
 |---|---|---|
-| Minimum capital: Crowdfunding Intermediary | Birr 6,000,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#sch-1) |
-| Application fee: Crowdfunding Intermediary | Birr 60,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024-fee-directive.md#art-5) |
-| Licensing fee: Crowdfunding Intermediary | Birr 132,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024-fee-directive.md#art-6) |
-| Annual renewal fee: Crowdfunding Intermediary | Birr 66,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024-fee-directive.md#art-7) |
+| Minimum capital: Crowdfunding Intermediary | Birr 6,000,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024.md#sch-1) |
+| Application fee: Crowdfunding Intermediary | Birr 60,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024.md#art-5) |
+| Licensing fee: Crowdfunding Intermediary | Birr 132,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024.md#art-6) |
+| Annual renewal fee: Crowdfunding Intermediary | Birr 66,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024.md#art-7) |
 
 ## Key provisions
 
 ### Licensing and registration
 
-- **Only a share company or private limited company may apply.** “Only a share company or a private limited company that has a valid certificate of commercial registration or investment permit” ([Directive No. 980/2024, Art. 68](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-68))
+- **Only a share company or private limited company may apply.** “Only a share company or a private limited company that has a valid certificate of commercial registration or investment permit” ([Directive No. 980/2024, Art. 68](../directives/980-2024.md#art-68))
 
 ### Capital, guarantees and liquidity
 
-- **Liquid assets must be at least 40% of total assets.** “The liquid assets of a Capital Market Service Provider shall make up at least forty percent (40%) of its total assets.” ([Directive No. 980/2024, Art. 138(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-138))
+- **Liquid assets must be at least 40% of total assets.** “The liquid assets of a Capital Market Service Provider shall make up at least forty percent (40%) of its total assets.” ([Directive No. 980/2024, Art. 138(2)](../directives/980-2024.md#art-138))
 
 ### Reporting and disclosure deadlines
 
-- **File monthly transaction reports within 15 calendar days of month end.** “Within fifteen (15) calendar days after the end of the month, submit to the Authority” ([Directive No. 980/2024, Art. 75(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-75))
+- **File monthly transaction reports within 15 calendar days of month end.** “Within fifteen (15) calendar days after the end of the month, submit to the Authority” ([Directive No. 980/2024, Art. 75(2)](../directives/980-2024.md#art-75))
 
 ### Client money and assets
 
-- **A licensed custodian holds a separate account for each funding round.** “appoint a Securities Custodian licensed by the Authority to maintain a separate account for each funding round” ([Directive No. 980/2024, Art. 74(1)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-74))
+- **A licensed custodian holds a separate account for each funding round.** “appoint a Securities Custodian licensed by the Authority to maintain a separate account for each funding round” ([Directive No. 980/2024, Art. 74(1)](../directives/980-2024.md#art-74))
 
 ### Permitted activities and conduct
 
-- **May not advise, solicit, pay for solicitation, or hold investments or investor funds.** “Holding investments or possessing or handling investor funds” ([Directive No. 980/2024, Art. 70(2)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-70))
-- **The firm, its representatives, executives and employees may not hold 5% or more of a fundraiser on its portal.** “shall have substantial interest of five percent (5%) or more ownership interest in a Fundraiser using its crowdfunding portal” ([Directive No. 980/2024, Art. 71](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-71))
+- **May not advise, solicit, pay for solicitation, or hold investments or investor funds.** “Holding investments or possessing or handling investor funds” ([Directive No. 980/2024, Art. 70(2)](../directives/980-2024.md#art-70))
+- **The firm, its representatives, executives and employees may not hold 5% or more of a fundraiser on its portal.** “shall have substantial interest of five percent (5%) or more ownership interest in a Fundraiser using its crowdfunding portal” ([Directive No. 980/2024, Art. 71](../directives/980-2024.md#art-71))
 
 ## All articles written for this provider
 
 | Directive | Article | Title |
 |---|---|---|
-| 980/2024 | [Art. 68](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-68) | Eligibility |
-| 980/2024 | [Art. 69](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-69) | Additional Licensing Requirements |
-| 980/2024 | [Art. 70](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-70) | Authorized and Prohibited Activities of a Crowdfunding Intermediary |
-| 980/2024 | [Art. 71](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-71) | Interest in a Fundraiser |
-| 980/2024 | [Art. 72](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-72) | Use of the Crowdfunding Portal |
-| 980/2024 | [Art. 73](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-73) | Additional Records to be Maintained by a Crowdfunding Intermediary |
-| 980/2024 | [Art. 74](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-74) | Maintenance of Funds Raised Through the Crowdfunding Portal |
-| 980/2024 | [Art. 75](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-75) | Monitoring and Additional Reporting Obligations |
-| 980/2024 | [Art. 76](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-76) | Suspension of a Crowdfunding Intermediary |
-| 980/2024 | [Art. 77](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-77) | Relinquishment of a Crowdfunding Intermediary License |
-| 980/2024 | [Art. 176](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-176) | Crowdfunding Intermediaries |
+| 980/2024 | [Art. 68](../directives/980-2024.md#art-68) | Eligibility |
+| 980/2024 | [Art. 69](../directives/980-2024.md#art-69) | Additional Licensing Requirements |
+| 980/2024 | [Art. 70](../directives/980-2024.md#art-70) | Authorized and Prohibited Activities of a Crowdfunding Intermediary |
+| 980/2024 | [Art. 71](../directives/980-2024.md#art-71) | Interest in a Fundraiser |
+| 980/2024 | [Art. 72](../directives/980-2024.md#art-72) | Use of the Crowdfunding Portal |
+| 980/2024 | [Art. 73](../directives/980-2024.md#art-73) | Additional Records to be Maintained by a Crowdfunding Intermediary |
+| 980/2024 | [Art. 74](../directives/980-2024.md#art-74) | Maintenance of Funds Raised Through the Crowdfunding Portal |
+| 980/2024 | [Art. 75](../directives/980-2024.md#art-75) | Monitoring and Additional Reporting Obligations |
+| 980/2024 | [Art. 76](../directives/980-2024.md#art-76) | Suspension of a Crowdfunding Intermediary |
+| 980/2024 | [Art. 77](../directives/980-2024.md#art-77) | Relinquishment of a Crowdfunding Intermediary License |
+| 980/2024 | [Art. 176](../directives/980-2024.md#art-176) | Crowdfunding Intermediaries |

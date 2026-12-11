@@ -19,7 +19,7 @@ documents:
   extraction: ocr
   articles: 72
   ocr_flags: 12
-  file: references/directives/1009-2024-licensing-operation-and-supervision-of-securities-exchanges-derivative.md
+  file: references/directives/1009-2024.md
   verified_by: ''
   amends: []
   repealed_by: null
@@ -41,7 +41,7 @@ documents:
   extraction: ocr
   articles: 162
   ocr_flags: 9
-  file: references/directives/1030-2024-public-offering-and-trading-of-securities-directive.md
+  file: references/directives/1030-2024.md
   verified_by: ''
   amends: []
   repealed_by: null
@@ -63,7 +63,7 @@ documents:
   extraction: ocr
   articles: 31
   ocr_flags: 2
-  file: references/directives/1031-2024-recognition-and-supervision-of-self-regulatory-organizations.md
+  file: references/directives/1031-2024.md
   verified_by: ''
   amends: []
   repealed_by: null
@@ -85,7 +85,7 @@ documents:
   extraction: ocr
   articles: 33
   ocr_flags: 16
-  file: references/directives/1047-2025-dematerialization-of-publicly-offered-securities.md
+  file: references/directives/1047-2025.md
   verified_by: ''
   amends: []
   repealed_by: null
@@ -108,7 +108,7 @@ documents:
   extraction: text
   articles: 176
   ocr_flags: 0
-  file: references/directives/1150-2026-operation-of-collective-investment-schemes.md
+  file: references/directives/1150-2026.md
   verified_by: ''
   amends: []
   repealed_by: null
@@ -129,7 +129,7 @@ documents:
   extraction: ocr
   articles: 183
   ocr_flags: 27
-  file: references/directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md
+  file: references/directives/980-2024.md
   verified_by: ''
   amends: []
   repealed_by: null
@@ -154,7 +154,7 @@ documents:
   extraction: manual
   articles: 21
   ocr_flags: 0
-  file: references/directives/996-2024-fee-directive.md
+  file: references/directives/996-2024.md
   verified_by: ''
   amends: []
   repealed_by: null

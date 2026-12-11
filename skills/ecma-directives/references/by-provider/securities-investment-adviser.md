@@ -12,66 +12,66 @@ Key provisions with the operative words quoted. This is a guide to the directive
 
 | Item | Amount | Source |
 |---|---|---|
-| Minimum capital: Securities Investment Adviser (Corporate) | Birr 500,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#sch-1) |
-| Minimum capital: Securities Investment Adviser (Individual) | Birr 100,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#sch-1) |
-| Application fee: Securities Investment Advisor (Corporate) | Birr 60,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024-fee-directive.md#art-5) |
-| Application fee: Securities Investment Advisor (Individual) | Birr 30,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024-fee-directive.md#art-5) |
-| Licensing fee: Securities Investment Advisor (Corporate) | Birr 240,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024-fee-directive.md#art-6) |
-| Licensing fee: Securities Investment Advisor (Individual) | Birr 60,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024-fee-directive.md#art-6) |
-| Annual renewal fee: Securities Investment Advisor (Corporate) | Birr 120,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024-fee-directive.md#art-7) |
-| Annual renewal fee: Securities Investment Advisor (Individual) | Birr 30,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024-fee-directive.md#art-7) |
+| Minimum capital: Securities Investment Adviser (Corporate) | Birr 500,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024.md#sch-1) |
+| Minimum capital: Securities Investment Adviser (Individual) | Birr 100,000 | [Directive No. 980/2024, Schedule One](../directives/980-2024.md#sch-1) |
+| Application fee: Securities Investment Advisor (Corporate) | Birr 60,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024.md#art-5) |
+| Application fee: Securities Investment Advisor (Individual) | Birr 30,000 | [Directive No. 996/2024, Art. 5](../directives/996-2024.md#art-5) |
+| Licensing fee: Securities Investment Advisor (Corporate) | Birr 240,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024.md#art-6) |
+| Licensing fee: Securities Investment Advisor (Individual) | Birr 60,000 | [Directive No. 996/2024, Art. 6](../directives/996-2024.md#art-6) |
+| Annual renewal fee: Securities Investment Advisor (Corporate) | Birr 120,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024.md#art-7) |
+| Annual renewal fee: Securities Investment Advisor (Individual) | Birr 30,000 | [Directive No. 996/2024, Art. 7](../directives/996-2024.md#art-7) |
 
 ## Key provisions
 
 ### Licensing and registration
 
-- **Companies, partnerships and individuals aged 18 or over with a Research Officer's competency may apply.** “possesses the competency requirements for a Research Officer as specified in the Competency Framework” ([Directive No. 980/2024, Art. 52(1)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-52))
+- **Companies, partnerships and individuals aged 18 or over with a Research Officer's competency may apply.** “possesses the competency requirements for a Research Officer as specified in the Competency Framework” ([Directive No. 980/2024, Art. 52(1)](../directives/980-2024.md#art-52))
 
 ### Capital, guarantees and liquidity
 
-- **The 40% liquidity ratio does not apply to this license type.** “shall not apply to the following categories of Capital Market Service Providers” ([Directive No. 980/2024, Art. 138(3)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-138))
+- **The 40% liquidity ratio does not apply to this license type.** “shall not apply to the following categories of Capital Market Service Providers” ([Directive No. 980/2024, Art. 138(3)](../directives/980-2024.md#art-138))
 
 ### Governance and required personnel
 
-- **A firm needs a licensed Research Officer.** “have a Research Officer licensed by the Authority as an Appointed Representative” ([Directive No. 980/2024, Art. 57(1)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-57))
+- **A firm needs a licensed Research Officer.** “have a Research Officer licensed by the Authority as an Appointed Representative” ([Directive No. 980/2024, Art. 57(1)](../directives/980-2024.md#art-57))
 
 ### Reporting and disclosure deadlines
 
-- **Individual license holders file annual reports instead.** “Every individual who has been issued a Services License, excluding Appointed Representatives, shall file annual reports to the Authority” ([Directive No. 980/2024, Art. 24(4)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-24))
+- **Individual license holders file annual reports instead.** “Every individual who has been issued a Services License, excluding Appointed Representatives, shall file annual reports to the Authority” ([Directive No. 980/2024, Art. 24(4)](../directives/980-2024.md#art-24))
 
 ### Record keeping
 
-- **Keep offer documents for ten years.** “shall retain all documents generated in connection with an offer for 10 (ten) years after the conclusion of the Offer” ([Directive No. 1030/2024, Art. 64(1)](../directives/1030-2024-public-offering-and-trading-of-securities-directive.md#art-64))
+- **Keep offer documents for ten years.** “shall retain all documents generated in connection with an offer for 10 (ten) years after the conclusion of the Offer” ([Directive No. 1030/2024, Art. 64(1)](../directives/1030-2024.md#art-64))
 
 ### Client money and assets
 
-- **May not hold or manage investor funds.** “shall not engage in the maintenance or management of investors’ funds” ([Directive No. 980/2024, Art. 54(2)(b)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-54))
+- **May not hold or manage investor funds.** “shall not engage in the maintenance or management of investors’ funds” ([Directive No. 980/2024, Art. 54(2)(b)](../directives/980-2024.md#art-54))
 
 ### Permitted activities and conduct
 
-- **Only a licensed Robo Adviser may give automated advice through digital channels.** “shall provide automated investment advisory services via digital channels” ([Directive No. 980/2024, Art. 54(2)(a)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-54))
-- **Advertisements may not use testimonials.** “Use or refer to testimonials (which include any statement of a client's experience or endorsement)” ([Directive No. 980/2024, Art. 56(2)(a)](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-56))
+- **Only a licensed Robo Adviser may give automated advice through digital channels.** “shall provide automated investment advisory services via digital channels” ([Directive No. 980/2024, Art. 54(2)(a)](../directives/980-2024.md#art-54))
+- **Advertisements may not use testimonials.** “Use or refer to testimonials (which include any statement of a client's experience or endorsement)” ([Directive No. 980/2024, Art. 56(2)(a)](../directives/980-2024.md#art-56))
 
 ### Public offers and exemptions
 
-- **As Transaction Advisor: guide the issuer, coordinate the registration statement and file it.** “filing of the Registration Statements with the Authority” ([Directive No. 1030/2024, Art. 33(3)](../directives/1030-2024-public-offering-and-trading-of-securities-directive.md#art-33))
+- **As Transaction Advisor: guide the issuer, coordinate the registration statement and file it.** “filing of the Registration Statements with the Authority” ([Directive No. 1030/2024, Art. 33(3)](../directives/1030-2024.md#art-33))
 
 ### Sanctions and appeals
 
-- **Unauthorized publication of an offer: 0.1% to 1% of capital raised (issuer); 10% to 25% of the agreed fee (Transaction Advisor).** “from 0.1% to 1% of the total capital raised or to be raised by the publication if it is an issuer” ([Directive No. 1030/2024, Art. 154(3)](../directives/1030-2024-public-offering-and-trading-of-securities-directive.md#art-154))
-- **Unauthorized activities: 10% to 20% of money raised (issuer); 15% to 25% of the fee (Transaction Advisor) or of the gain (exchange).** “from 10% to 20% of the total money raised or to be raised through the trading, issuing or listing if it is an issuer” ([Directive No. 1030/2024, Art. 155(3)](../directives/1030-2024-public-offering-and-trading-of-securities-directive.md#art-155))
-- **Late offer filings: Birr 1 to 3 million for the lead Transaction Advisor; Birr 100,000 for others.** “if it is by the lead Transaction Advisor” ([Directive No. 1030/2024, Art. 156(2)](../directives/1030-2024-public-offering-and-trading-of-securities-directive.md#art-156))
+- **Unauthorized publication of an offer: 0.1% to 1% of capital raised (issuer); 10% to 25% of the agreed fee (Transaction Advisor).** “from 0.1% to 1% of the total capital raised or to be raised by the publication if it is an issuer” ([Directive No. 1030/2024, Art. 154(3)](../directives/1030-2024.md#art-154))
+- **Unauthorized activities: 10% to 20% of money raised (issuer); 15% to 25% of the fee (Transaction Advisor) or of the gain (exchange).** “from 10% to 20% of the total money raised or to be raised through the trading, issuing or listing if it is an issuer” ([Directive No. 1030/2024, Art. 155(3)](../directives/1030-2024.md#art-155))
+- **Late offer filings: Birr 1 to 3 million for the lead Transaction Advisor; Birr 100,000 for others.** “if it is by the lead Transaction Advisor” ([Directive No. 1030/2024, Art. 156(2)](../directives/1030-2024.md#art-156))
 
 ## All articles written for this provider
 
 | Directive | Article | Title |
 |---|---|---|
-| 980/2024 | [Art. 52](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-52) | Eligibility |
-| 980/2024 | [Art. 54](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-54) | Authorized and Prohibited Activities of Securities Investment Advisers and Securities Robo Advisers |
-| 980/2024 | [Art. 56](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-56) | Advertisement Restrictions |
-| 980/2024 | [Art. 57](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-57) | Appointed Representatives of Securities Investment Advisers |
-| 980/2024 | [Art. 172](../directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md#art-172) | Securities Investment Advisers and Securities Robo Advisers |
-| 1030/2024 | [Art. 33](../directives/1030-2024-public-offering-and-trading-of-securities-directive.md#art-33) | Appointment of a Transaction Advisor |
-| 1030/2024 | [Art. 154](../directives/1030-2024-public-offering-and-trading-of-securities-directive.md#art-154) | Unauthorized Publication |
-| 1030/2024 | [Art. 155](../directives/1030-2024-public-offering-and-trading-of-securities-directive.md#art-155) | Unauthorized Activities |
-| 1030/2024 | [Art. 156](../directives/1030-2024-public-offering-and-trading-of-securities-directive.md#art-156) | Late Filing in Relation to a Public Offer |
+| 980/2024 | [Art. 52](../directives/980-2024.md#art-52) | Eligibility |
+| 980/2024 | [Art. 54](../directives/980-2024.md#art-54) | Authorized and Prohibited Activities of Securities Investment Advisers and Securities Robo Advisers |
+| 980/2024 | [Art. 56](../directives/980-2024.md#art-56) | Advertisement Restrictions |
+| 980/2024 | [Art. 57](../directives/980-2024.md#art-57) | Appointed Representatives of Securities Investment Advisers |
+| 980/2024 | [Art. 172](../directives/980-2024.md#art-172) | Securities Investment Advisers and Securities Robo Advisers |
+| 1030/2024 | [Art. 33](../directives/1030-2024.md#art-33) | Appointment of a Transaction Advisor |
+| 1030/2024 | [Art. 154](../directives/1030-2024.md#art-154) | Unauthorized Publication |
+| 1030/2024 | [Art. 155](../directives/1030-2024.md#art-155) | Unauthorized Activities |
+| 1030/2024 | [Art. 156](../directives/1030-2024.md#art-156) | Late Filing in Relation to a Public Offer |

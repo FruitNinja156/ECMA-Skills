@@ -7,4 +7,6 @@ Each release records the **corpus date**: the date up to which issued ECMA direc
 - Schedules of 980/2024 and the whole of 996/2024 transcribed by hand.
 - Provider files, topic files and glossary, built from provisions quoted word for word and checked by the validator.
 - Instruction files for ChatGPT, Gemini, Cursor, Copilot and a generic system prompt.
-- Not yet done: proofreading by ECMA, evaluation questions, Capital Market Proclamation No. 1248/2021.
+- 30 evaluation questions and a first test run in Claude; fixes to the texts, guides and instructions that followed from it.
+- Directive files renamed to their number (`980-2024.md`), because long names made searches costly.
+- Not yet done: proofreading by ECMA, tests on other platforms, and the capital market proclamations, which are to be added together in a later update.
