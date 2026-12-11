@@ -1,0 +1,111 @@
+# Corrections to the OCR text of Directive No. 980/2024, applied before parsing
+# (tools/convert_pdfs.py). Each was checked against the scanned page.
+#   find:      exact line (or text within the first line containing it)
+#   replace:   replacement text ("\n" splits the line)
+#   join_next: true when a heading wrapped onto the next line
+- find: ". Scope of Application"
+  replace: "3. Scope of Application"
+  note: p15, article number lost
+- find: "9S. List of Capital Market Service Providers"
+  replace: "5. List of Capital Market Service Providers"
+  note: p16, "5" read as "9S"
+- find: "Obligations and Prohibitions after Exit"
+  replace: "37. Obligations and Prohibitions after Exit"
+  note: p40, article number lost
+- find: "40. Authorized Activities of Securities Brokers, Securities Dealers and Securities Digital"
+  join_next: true
+  note: p42, title continues "Sub-Brokers"
+- find: "Other Provisions Specific to Securities Digital Sub-Brokers and Sponsors of"
+  replace: "44. Other Provisions Specific to Securities Digital Sub-Brokers and Sponsors of"
+  join_next: true
+  note: p44, article number lost; title continues on next line
+- find: "31. Relinquishment of an Investment Bank License"
+  replace: "51. Relinquishment of an Investment Bank License"
+  note: p48, "51" read as "31"
+- find: "93. Additional Licensing Requirements for Securities Robo Advisers"
+  replace: "53. Additional Licensing Requirements for Securities Robo Advisers"
+  note: p51, "53" read as "93"
+- find: "54. Authorized and Prohibited Activities of Securities Investment Advisers and"
+  join_next: true
+  note: p51, title continues "Securities Robo Advisers"
+- find: "39. Authorized and Prohibited Activities of Securities Shariah Advisers"
+  replace: "55. Authorized and Prohibited Activities of Securities Shariah Advisers"
+  note: p51, "55" read as "39"
+- find: "71. ‘Interest in a Fundraiser"
+  replace: "71. Interest in a Fundraiser"
+  note: p58, stray quote mark
+- find: "7S. Monitoring and Additional Reporting Obligations"
+  replace: "75. Monitoring and Additional Reporting Obligations"
+  note: p60, "75" read as "7S"
+- find: "7f. Relinquishment of a Crowdfunding Intermediary License"
+  replace: "77. Relinquishment of a Crowdfunding Intermediary License"
+  note: p60, "77" read as "7f"
+- find: "Related Functions"
+  replace: "83. Related Functions"
+  note: p62, article number lost (checked against page image)
+- find: "142. Board Structure, Size and Composition:"
+  replace: "142. Board Structure, Size and Composition"
+  note: p93, trailing colon of the heading dropped so it parses as a title
+- find: "161. Code of Conduct Principles for Appointed Representatives, Other Employees and"
+  join_next: true
+  note: p102, title continues "Persons with Significant Influence"
+- find: "provide evidence of payment of the applicable licensing fees as stipulated in"
+  replace: "i. provide evidence of payment of the applicable licensing fees as stipulated in"
+  after: "b. in the case of an individual:"
+  note: p22, Art. 9(3)(b), marker lost
+- find: "Pas Chief Compliance Officer;"
+  replace: "a. Chief Compliance Officer;"
+  note: p25, Art. 15(2), marker hidden by stamp (checked against page image)
+- find: "Have never been disqualified or expelled for cause from membership of any"
+  replace: "f. Have never been disqualified or expelled for cause from membership of any"
+  note: p27, Art. 16, marker lost
+- find: "t Fails to cooperate with the Authority during examinations, inspections or"
+  replace: "f. Fails to cooperate with the Authority during examinations, inspections or"
+  note: p38, Art. 34
+- find: "(1). Under no circumstance shall an advertisement made by a Securities Appraisal"
+  replace: "(1) Under no circumstance shall an advertisement made by a Securities Appraisal"
+  note: p81, Art. 119
+- find: "=<—a. Letter of appointment or employment"
+  replace: "a. Letter of appointment or employment"
+  note: p82, Art. 121
+- find: "‘Service Provider to the prospective Appointed Representative;"
+  replace: "Service Provider to the prospective Appointed Representative;"
+- find: "(6) ...set reasonable fees"
+  replace: "(6) set reasonable fees"
+  note: p103, Art. 163
+- find: "» including any charges that may be payable in the future;"
+  replace: "including any charges that may be payable in the future;"
+- find: "Agv="
+  delete: true
+  note: p103, signature scrawl
+- find: "~~ tespectto_any material fact"
+  replace: "respect to any material fact"
+  note: p11
+- find: "~ op icare safeguarded and segregated:"
+  replace: "are safeguarded and segregated;"
+  note: p24 (checked against page image)
+- find: "‘o\\-¢lient(s) and may take"
+  replace: "client(s) and may take"
+  note: p36 (checked against page image)
+- find: "ad IRsponsie for the administration"
+  replace: "responsible for the administration"
+  note: p83 (checked against page image)
+- find: "_the'books of account"
+  replace: "the books of account"
+  note: p29
+- find: "\" céntract;"
+  replace: "contract;"
+  note: p79
+- find: "(S) | advise each client"
+  replace: "(5) advise each client"
+  note: p103
+- find: "Pp. Tax documentations"
+  replace: "p. Tax documentations"
+  note: p18
+- find: "F Commits violations specified"
+  replace: "l. Commits violations specified"
+  note: p38, Art. 34, letter inferred from sequence
+- find: "AND"
+  after: "with the Authority along with the offer documents."
+  delete: true
+  note: p46, stamp noise

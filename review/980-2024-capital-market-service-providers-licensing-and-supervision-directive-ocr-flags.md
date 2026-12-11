@@ -1,0 +1,55 @@
+# OCR review: Directive No. 980/2024
+
+Source `CMSP-Licensing-and-Supervision-Directive-No-980-2024.pdf`, converted 2026-12-11. Check each item against the PDF page, fix the Markdown in `references/directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md`, then tick it.
+
+- [ ] numbering | Art. 2: definition (39) “Net-worth”: number read as nothing
+- [ ] numbering | Art. 2: definition (40) “Nominee Account”: number read as nothing
+- [ ] numbering | Art. 2: definition (41) “Non-Permissible Investment Instrument”: number read as nothing
+- [ ] numbering | Art. 2: definition (42) “Person”: number read as nothing
+- [ ] numbering | Art. 2: definition (43) “Pre-Certification Inspection”: number read as nothing
+- [ ] numbering | Art. 2: definition (44) “Private Limited Company”: number read as nothing
+- [ ] numbering | Art. 2: definition (45) “Proclamation”: number read as nothing
+- [ ] numbering | Art. 2: definition (46) “Public Accountant”: number read as nothing
+- [ ] numbering | Art. 2: definition (47) “Qualifying Capital”: number read as nothing
+- [ ] numbering | Art. 2: definition (48) “Regulatory Authority”: number read as nothing
+- [ ] numbering | Art. 2: definition (49) “Restitution”: number read as nothing
+- [ ] numbering | Art. 2: definition (50) “Securities”: number read as nothing
+- [ ] numbering | Art. 2: definition (51) “Securities Appraisal Firm”: number read as nothing
+- [ ] numbering | Art. 2: definition (54) “Securities Market Maker”: number read as 04
+- [ ] numbering | Art. 2: definition (55) “Securities Portfolio Manager”: number read as 95
+- [ ] numbering | Art. 2: definition (56) “Securities Robo Adviser”: number read as 96
+- [ ] numbering | Art. 2: definition (58) “Senior Executive Officer”: number read as 98
+- [ ] numbering | Art. 2: definition (59) “Services License”: number read as 09
+- [ ] numbering | Art. 9: item ix): read as 'Ix'
+- [ ] numbering | Art. 32: item iii): read as 'li'
+- [ ] numbering | Art. 33: sub-article (5): number read as 'S'
+- [ ] numbering | Art. 118: item iii): read as 'ii'
+- [ ] numbering | Art. 144: sub-article (5): number read as 'S'
+- [ ] numbering | Art. 147: item iii): read as 'li'
+- [ ] p119 | OCR passes disagree on numbers | kept: 1,000,000 10,000,000 100,000 100,000,000 15,000,000 25,000,000 500,000 6,000,000; second pass read: –
+- [ ] p121 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p122 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p123 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p124 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p125 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p126 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p127 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p128 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p129 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p130 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p131 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p132 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p133 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p134 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p135 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p136 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p137 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p138 | rotated page (likely a table) | OCR'd upright; check the layout
+- [ ] p140 | low-confidence number (1,000,000) | `enforcement instructions in a timely manner. to One Million (1,000,000) Birr`
+- [ ] p140 | OCR passes disagree on numbers | kept: 000 500; second pass read: –
+- [ ] p141 | low-confidence number (480,000) | `(KYC documentation and disclosures); (480,000) Bite`
+- [ ] p141 | OCR passes disagree on numbers | kept: 200,000 480,000; second pass read: 200,090
+- [ ] p146 | OCR passes disagree on numbers | kept: 200,000; second pass read: 208,000
+- [ ] p147 | OCR passes disagree on numbers | kept: 500,000; second pass read: –
+- [ ] p149 | low-confidence number (1,000,000) | `supervising Self-Regulatory Organization of One Million (1,000,000) Birr to One`
+- [ ] p150 | OCR passes disagree on numbers | kept: 50,000; second pass read: 90,008

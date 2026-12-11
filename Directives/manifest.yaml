@@ -1,0 +1,142 @@
+# One entry per source PDF. Written by tools/convert_pdfs.py; human-edited fields
+# (status, applies_to, amends, repealed_by, verified_by) are preserved on re-runs.
+# status: in_force | amended | repealed   (drafts are not allowed)
+documents:
+- id: directive-1009-2024
+  number: 1009/2024
+  type: directive
+  title: Directive on Licensing, Operation, and Supervision of Securities Exchanges, Derivatives Exchanges, and the Over-The-Counter Market
+  short_title: Directive on Licensing, Operation, and Supervision of Securities Exchanges, Derivatives Exchanges, and the Over-the-Counter Market No.1009/2024
+  issued: 2024-07
+  legal_basis: NOW, THEREFORE, this Directive is issued in accordance with Article 31(5), Article 32(2), and Article 108 (2) of the Capital Market Proclamation No. 1248/2021
+  status: in_force
+  applies_to: []
+  source_file: Directive-on-Licensing-Operation-and-Supervision-of-Securities-Excahnges-Derivatives-Exchanges-and-the-Over-The-Counter-Market-No.-1009-2024.pdf
+  sha256: 3899fb609ded47cba2eb1df338e395cf127ead47c9e8339e512f54d4d6415ada
+  pages: 53
+  extraction: ocr
+  articles: 72
+  ocr_flags: 12
+  file: references/directives/1009-2024-licensing-operation-and-supervision-of-securities-exchanges-derivative.md
+  verified_by: ''
+  amends: []
+  repealed_by: null
+- id: directive-1030-2024
+  number: 1030/2024
+  type: directive
+  title: Public Offering and Trading of Securities Directive
+  short_title: Public Offering and Trading of Securities Directive No 1030/2024
+  issued: 2024-11
+  legal_basis: Now, therefore, the Authority hereby issues this Directive on the Public Offering and Trading of Securities in accordance with Articles 75, 76, 77, and 108(2) of the Proclamation.
+  status: in_force
+  applies_to: []
+  source_file: Directive on Public Offering and Trading of Securities 1030 -2024.pdf
+  sha256: 7b1a11639b0a5596c15f3d17cae53fefde62acc0332a49cd64b17f083b9388f1
+  pages: 107
+  extraction: ocr
+  articles: 162
+  ocr_flags: 9
+  file: references/directives/1030-2024-public-offering-and-trading-of-securities-directive.md
+  verified_by: ''
+  amends: []
+  repealed_by: null
+- id: directive-1031-2024
+  number: 1031/2024
+  type: directive
+  title: Directive on Recognition and Supervision of Self Regulatory Organizations
+  short_title: Recognition and Supervision of Self-Regulatory Organizations Directive Number 1031/2024
+  issued: 2024-11
+  legal_basis: Now, Therefore, the Authority hereby issues the following Recognition of Self-Regulatory Organizations Directive in accordance with Part Three and Article 108(2) of the Proclamation
+  status: in_force
+  applies_to: []
+  source_file: DIRECTIVE ON RECOGNITION AND SUPERVISION OF SELF REGULATORY ORGANIZATIONS.pdf
+  sha256: 237d5d7e10c8ab6aaf7ada8cee998476588fbbff9bc51bfe697c86e6e1d12253
+  pages: 19
+  extraction: ocr
+  articles: 31
+  ocr_flags: 2
+  file: references/directives/1031-2024-recognition-and-supervision-of-self-regulatory-organizations.md
+  verified_by: ''
+  amends: []
+  repealed_by: null
+- id: directive-1047-2025
+  number: 1047/2025
+  type: directive
+  title: Directive for the Dematerialization of Publicly Offered Securities
+  short_title: Directive for the Dematerialization of Publicly Offered Securities No. 1047/2025
+  issued: 2025-03
+  legal_basis: NOW THEREFORE, the Authority hereby issues the following Directive on the Dematerialization of Securities in accordance with Articles 6/3, 43/3 and 108/2 of the Capital Market Proclamation No.1248/2021
+  status: in_force
+  applies_to: []
+  source_file: DIRECTIVE ON DEMATERIALIZATION OF PUBLICLY OFFERED SECURITIES.pdf
+  sha256: c00be3728eb2ebc9ff1e1601162c5b0a631093d1fce4fb7266dbd29a81be7d9b
+  pages: 21
+  extraction: ocr
+  articles: 33
+  ocr_flags: 16
+  file: references/directives/1047-2025-dematerialization-of-publicly-offered-securities.md
+  verified_by: ''
+  amends: []
+  repealed_by: null
+- id: directive-1150-2026
+  number: 1150/2026
+  type: directive
+  title: Directive on Operation of Collective Investment Schemes
+  short_title: Collective Investments Schemes Operation Directive No. 1150/2026
+  issued: 2026-09
+  legal_basis: NOW, THEREFORE, this Directive is issued in accordance with Article 86(4), 87(1) and (2), 90(3) and 108(2) of the Capital Markets Proclamation No. 1248/2021
+  status: in_force
+  applies_to:
+  - collective-investment-scheme
+  - cis-operator
+  - cis-custodian
+  - investment-adviser
+  - etf-authorized-participant
+  source_file: DIRECTIVE ON OPERATION OF COLLECTIVE INVESTMENT.pdf
+  sha256: 043a795d1fa66da6e6ffc2633d6ed5066e09e5e1596a5fd0b7067dcb3cd45bb1
+  pages: 137
+  extraction: text
+  articles: 176
+  ocr_flags: 0
+  file: references/directives/1150-2026-operation-of-collective-investment-schemes.md
+  verified_by: ''
+  amends: []
+  repealed_by: null
+- id: directive-980-2024
+  number: 980/2024
+  type: directive
+  title: Capital Market Service Providers Licensing and Supervision Directive
+  short_title: Capital Market Service Providers Licensing and Supervision Directive No. 980/2024
+  issued: 2024-01
+  legal_basis: Now, therefore, the Authority hereby issues the following Capital Market Service Providers Licensing and Supervision Directive in accordance with Articles 55(1), 55(9), 55(10), 58(1) (c) and 108 (2) of the Capital Market Proclamation No.1248/2021
+  status: in_force
+  applies_to: []
+  source_file: CMSP-Licensing-and-Supervision-Directive-No-980-2024.pdf
+  sha256: 613ae978ee8cafd8ff66c463d4f4dc0001856c33a6d7de6c454bebbfba61459e
+  pages: 150
+  extraction: ocr
+  articles: 183
+  ocr_flags: 27
+  file: references/directives/980-2024-capital-market-service-providers-licensing-and-supervision-directive.md
+  verified_by: ''
+  amends: []
+  repealed_by: null
+- id: directive-996-2024
+  number: 996/2024
+  type: directive
+  title: Fee Directive
+  short_title: the Capital Market Authority's Fee Directive No. 996/2024.
+  issued: 2024-03
+  legal_basis: NOW, THEREFORE, the Authority hereby issues this Fee Directive in accordance with its rights under Article108(2 of the Capital Market Proclamation No.1248/2021.
+  status: in_force
+  applies_to: []
+  source_file: ECMA-Fee-Directive-No.996_2024-English.pdf
+  sha256: 9eeff20e7dfa7fa1ea56e41a8cd7b580680bdf6c498b0307db700ab01a1583e1
+  pages: 10
+  extraction: manual
+  articles: 21
+  ocr_flags: 0
+  file: references/directives/996-2024-fee-directive.md
+  verified_by: ''
+  amends: []
+  repealed_by: null

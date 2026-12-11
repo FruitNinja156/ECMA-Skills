@@ -1,0 +1,14 @@
+# Corrections to the OCR text of Directive No. 1031/2024 (see 980-2024.yaml for the format).
+- find: "4. Scope of Application"
+  replace: "3. Scope of Application"
+  note: p5, "3" read as "4" (the next article is "4, Prohibition")
+- find: "its function as an SRA)."
+  replace: "its function as an SRO."
+  note: p5
+- find: "srability assessment and penetration tests"
+  replace: "c. Vulnerability assessment and penetration tests"
+  note: p15 (checked against page image)
+- find: "ETHIOPIAN CAPT] RRET AUTHORITY"
+  replace: "ETHIOPIAN CAPITAL MARKET AUTHORITY"
+- meta:
+    short_title: "Recognition and Supervision of Self-Regulatory Organizations Directive Number 1031/2024"

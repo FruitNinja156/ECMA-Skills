@@ -1,0 +1,33 @@
+# Corrections to the OCR text of Directive No. 1047/2025 (see 980-2024.yaml for the format).
+- find: "7. Migration of Shareholders Data to Central Security Depository Issuers Account and"
+  join_next: true
+  note: p9, title continues "Reconciliation"
+- meta:
+    issued: "2025-03"
+  note: OCR garbled the date; page images read "MARCH 2025" (cover) and "DONE IN ADDIS ABABA ON THE 5th DAY OF MARCH 2025" (p21)
+- find: "3/The securities specified under Sub-Article | of this Article and their refated benefits shall not be"
+  replace: "3/The securities specified under Sub-Article 1 of this Article and their related benefits shall not be\ntransferred out of the Special Fund without the approval of the Authority."
+  note: p14, Art. 14; last line hidden by signature (checked against page image; the article says "Special Account" in (1) but "Special Fund" here)
+- find: "D/ LE Securiues Vepusitory shail furnish the issuer with a monthly report on the transactions on"
+  replace: "3/ The Securities Depository shall furnish the issuer with a monthly report on the transactions on"
+  note: p16, Art. 18(3)
+- find: "Unless stipulated in this part, any violation of the provision of this"
+  replace: "Unless stipulated in this part, any violation of the provision of this Directive resulting in a fine"
+  note: p20 (checked against page image)
+- find: "irective resulting in a fine"
+  after: "Unless stipulated in this part"
+  delete: true
+- find: "PART HW: DEMATERIALIZATION"
+  replace: "PART II: DEMATERIALIZATION"
+- find: "d) the status of the dematerialization process up on requ&st. ¥ ae ot hie a"
+  replace: "d) the status of the dematerialization process up on request."
+- find: "personnel, or other relevant authorities as deemed appropria"
+  replace: "personnel, or other relevant authorities as deemed appropriate"
+- find: "ETHIOPIAN CAPITAL MARKET AUTHO"
+  replace: "ETHIOPIAN CAPITAL MARKET AUTHORITY"
+- find: "not less than Birr 15.000 (fifteen thousand)"
+  replace: "not less than Birr 15,000 (fifteen thousand)"
+  note: p20 (checked against page image)
+- find: "additional Birr 5.000 for everyday"
+  replace: "additional Birr 5,000 for everyday"
+  note: p20 (checked against page image)

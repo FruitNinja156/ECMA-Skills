@@ -1,0 +1,77 @@
+# Corrections to the OCR text of Directive No. 1030/2024 (see 980-2024.yaml for the format).
+# Article numbers lost by OCR; the titles appear between the neighbouring articles and in the
+# table of contents.
+- find: "Eligibility for Shelf Registration"
+  replace: "25. Eligibility for Shelf Registration"
+  note: p30
+- find: "Validity of a Shelf Registration"
+  replace: "26. Validity of a Shelf Registration"
+  note: p30
+- find: "Allotment of Securities Offered in the Book Building Process"
+  replace: "70. Allotment of Securities Offered in the Book Building Process"
+  note: p58
+- find: "Definitions and Abbreviations"
+  replace: "79. Definitions and Abbreviations"
+  note: p62
+- find: "Corporate Directory"
+  replace: "80. Corporate Directory"
+  note: p62
+- find: "Business Overview"
+  replace: "86. Business Overview"
+  note: p65
+- find: "Operations and Principal Activities"
+  replace: "87. Operations and Principal Activities"
+  note: p65
+- find: "1/. Adescription of the Issuer’s operations and principal activités, stating the main categories"
+  replace: "1/ A description of the Issuer’s operations and principal activities, stating the main categories\nof products sold or services performed shall be included."
+  note: p65, Art. 87; second line hidden by stamp (checked against page image)
+- find: "Promoter and persons performing such functions, Accept full responsibility for the"
+  replace: "Promoter and persons performing such functions, Accept full responsibility for the\ninformation contained in the Prospectus and, to the best of their knowledge and belief,"
+  note: p61, Art. 77; second line hidden by stamp
+- find: "2... the total amount of the offer"
+  replace: "2. the total amount of the offer"
+  note: p82, Art. 118
+- find: "the plan of distribution including details of persons and processes designated to facilitate the offer"
+  replace: "5. the plan of distribution including details of persons and processes designated to facilitate the offer"
+  note: p82, Art. 118, marker lost
+- find: "or sale, if an"
+  replace: "or sale, if any;"
+  note: p82, Art. 118
+- find: "c. Offer of Securities Made Outside of Ethiopia enn"
+  replace: "c. Offer of Securities Made Outside of Ethiopia."
+  note: p17 (checked against page image)
+- find: "ities utside o ion rt"
+  delete: true
+- find: "guarantee provid ee eng"
+  replace: "guarantee provided."
+  note: p28 (checked against page image)
+- find: "exemption upon which the Offer was made and shal|_be a"
+  replace: "exemption upon which the Offer was made and shall be accompanied by:"
+  note: p101 (checked against page image)
+- find: "mpanied by:"
+  delete: true
+- find: "5/ The business plan shall, at a minimum, cover the 3-year peri | for which financial"
+  replace: "5/ The business plan shall, at a minimum, cover the 3-year period for which financial"
+- find: "2/ This declaration shall not be required of a Company Under Forijati on."
+  replace: "2/ This declaration shall not be required of a Company Under Formation."
+- find: "the securities; Oia kk:"
+  replace: "the securities;"
+- find: "XvViii. |"
+  replace: "xviii."
+  note: p21
+- find: "DIRECTOR GENERAL ETHIOPIAN CAPITAL MA T AUQHORITY"
+  replace: "DIRECTOR GENERAL\nETHIOPIAN CAPITAL MARKET AUTHORITY"
+- {find: "~~ MARK ti yuh", delete: true}
+- {find: "18 mare 2 NY", delete: true}
+- {find: "29 [ —seity", delete: true}
+- {find: "ae entra", delete: true}
+- {find: "X Bie aati i", delete: true}
+- {find: "oO otf Cha NN", delete: true}
+- {find: "et Cita", delete: true}
+- {find: "Se MARKT OO et", delete: true}
+- {find: "whee nites", delete: true}
+- {find: "“Thais ad", delete: true}
+- find: "MANAGEMENT?’S DISCUSSION"
+  replace: "MANAGEMENT’S DISCUSSION"
+- meta:
+    legal_basis: "Now, therefore, the Authority hereby issues this Directive on the Public Offering and Trading of Securities in accordance with Articles 75, 76, 77, and 108(2) of the Proclamation."
